@@ -13,12 +13,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkZzdDZiMWI3UVQtdmYxT0toUXZxMUlmUEpGNVpVZGxxSUhRNTZUZVVyTHFkalRzN05aY0V0WTN4YjNmTFFSSDVaUmJWTjRTLUx4SkxNSzlVNUF3VGNaRDlhN0NmTnVIcEpuVGtJMnUzQ0RlTmplZHc2Z21ZTGUxWGVmNkNCZTNFaDRENzhFRG1BdDEwZllrWFpVWlU2SnhiaHRPOF9lcmZQdmxY?oc=5"
   },
   {
-   "title": "제시카 알바, 전남편에 300만 달러 이어 은퇴연금까지 떼준다",
-   "source": "KNEWSLA",
-   "date": "11.28 14:11",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwdzEtdVJRMjdkNE5aSnZRLWpUdFVnRlM2X2dSZjFMdVlONXVENTlrYTh4ZkgydUJIblVybDVnNTN0OVRVbjZzMFoyMFZqS3NuZVN5Z3BTdWR5THVXTlZQUUpEWGNmbU1f?oc=5"
-  },
-  {
    "title": "“상승장에 갈아탔다 밤잠 설쳤다”…퇴직연금 DB→DC 전환, 속도보다 ‘내 임금곡선’부터 [이보소]",
    "source": "헤럴드경제",
    "date": "11.28 11:00",
@@ -479,7 +473,7 @@
  "retire": [
   {
    "company": "NH농협은행",
-   "count": 10,
+   "count": 9,
    "people": "",
    "latest": {
     "title": "농협은행, 2026년 명예퇴직 실시… 40세 이상 최대 40개월치 임금",
@@ -545,20 +539,8 @@
    "articles": []
   },
   {
-   "company": "롯데",
-   "count": 1,
-   "people": "",
-   "latest": {
-    "title": "하이트진로·롯데칠성 연말 희망퇴직, 인건비 덜어도 '공장 고정비'는 그대로",
-    "source": "폴리뉴스 Polinews",
-    "date": "11.23 18:03",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kYWpnNGdSVlMwRy1RZk9pYVpTNFhLeVRrb2RMTTFoRS1UaXBJUmNtU2s0a2hwTjdBeUpibU93elRIOXlDMm5nUVZvSFJwblBpZ3ZLWG52T2VHQXlSYjctYzNCUlNNMzhpSF9neFNn?oc=5"
-   },
-   "articles": []
-  },
-  {
    "company": "기타 기업",
-   "count": 49,
+   "count": 51,
    "people": "",
    "latest": {
     "title": "[단독] 청소구역 재편에 희망퇴직, 부평구 하청노동자 구조조정 칼바람",
@@ -600,8 +582,8 @@
    ]
   }
  ],
- "retire_updated": "2026-11-29 02:13",
- "news_updated": "2026-11-29 02:13",
- "bids_updated": "2026-11-29 02:13",
- "updated": "2026-11-29 02:13"
+ "retire_updated": "2026-11-29 03:06",
+ "news_updated": "2026-11-29 03:06",
+ "bids_updated": "2026-11-29 03:06",
+ "updated": "2026-11-29 03:06"
 }
