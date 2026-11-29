@@ -277,12 +277,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmV3BfMXlyQzE5YWszZUl2OTlrMVdBcHNENGo2SV9PMzIxeDVjNV9QelJjcFlVdzJ6aVFqUEhHS1d0RGNqckR3Q3E3YU85dFBFRVhrUWMzSzFMdw?oc=5"
   },
   {
-   "title": "한국투자증권, 기업 임원 대상 세무 숏폼 ‘절세전집’ 공개",
-   "source": "인사이트코리아",
-   "date": "11.27 17:02",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZdDhzRFVhdmY4Szh4QzhCdkJJMDl4elhFTzBOdnhLOFhEVUx0eXA2MFViTHJjUDZvSHNNWnM3RWZBRmhzMlF6c0tQMXJiOXVTdkMwcHFKcDFTZWxTVE5FT0Q5c3JMZk5sc1VERUNqc3ZLVTF5XzVV0gF3QVVfeXFMT1l0OHNEVWF2ZjhLOHhDOEJ2QkkwOXh6WEVPME52eEs4WERVTHR5cDYwVWJMcmNQNm9Ic01aczdFZkFGaHMyUXpzS1AxcmI5dVN2QzBwcUpwMVNlbFNUTkVPRDlzckxmTmxzVURFQ2pzdktVMXlfNVU?oc=5"
-  },
-  {
    "title": "석 달 새 12조원 줄었다...증시 추락에 퇴직연금도 '비명'",
    "source": "한국경제",
    "date": "11.27 17:00",
@@ -299,6 +293,12 @@
    "source": "매일경제",
    "date": "11.27 16:55",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbUdMSk55SnNpLTgwVlNsRi01eXJ2anRSM29lV2lPNjRLUHNGTW5RcFNZNFltWmlhN242cXJNbUg1ZHBwa1NlYUc1dTFERVpDdUh2UVhyMVlHUmc?oc=5"
+  },
+  {
+   "title": "한국투자증권, 기업 임원 대상 세무 숏폼 ‘절세전집’ 공개",
+   "source": "인사이트코리아",
+   "date": "11.27 16:40",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92TGVBcGpkcmFubnYtUXV2X0NmSUxBVG1LSDVsT0h0MWFoVzFPOHc5dnVHdC1OQVlDemljajlqc0NOTnZXbkVzVzJpVktqYTc0ZE96cjdKbE8zcW1SOTA4b3gyMDZwODlOYkQtTWVUOWhMRXfSAXdBVV95cUxPWXQ4c0RVYXZmOEs4eEM4QnZCSTA5eHpYRU8wTnZ4SzhYRFVMdHlwNjBVYkxyY1A2b0hzTVpzN0VmQUZoczJRenNLUDFyYjl1U3ZDMHBxSnAxU2VsU1RORU9EOXNyTGZObHNVREVDanN2S1UxeV81VQ?oc=5"
   },
   {
    "title": "\"재직·퇴직전·인출 주기별 세금 이렇게\" 한투증권, 임원대상 숏폼 '리더를 위한 절세전집'",
@@ -642,21 +642,15 @@
   },
   {
    "company": "롯데",
-   "count": 3,
+   "count": 2,
    "people": "",
    "latest": {
-    "title": "롯데손보, 내달 희망퇴직 실시",
-    "source": "서울경제",
-    "date": "11.29 15:32",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpLVVQSWVfa3ZXNHhRN1JJR2F5NlhFcnVXR25tYXREYm5kNG85dzVwUE0tTVZCUTZCT3A0cXU2ZFNrZUFIYlltN3NQUU5WUW1GSUHSAVNBVV95cUxQLVl3UWlHSGoxbDRRSklTa1FVaFN0YW1WRHpqWW5vbURVWkg5NjI0OGZkZVJvbzRkSEt5bmV5Nm1ObTNoaE1ZWWVWS04wOW52RnZ3RQ?oc=5"
+    "title": "[단독] \"조직 재정비 통한 효율화 제고\"...롯데손보, 희망퇴직 등 인력감축 추진",
+    "source": "청년일보",
+    "date": "11.29 08:00",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OWUF0emhWTzZfVnJ3azQ2NFphUlN5aEN2cHpHZTQxekQ1M1lsb3dBSzZNSWxzbVM0dUpNR3RLa19sZUVZOUFNVFJOR0FIZG9uZ0Fzd2FPckpBT2JnYkJTcGV1TXNzeGM?oc=5"
    },
    "articles": [
-    {
-     "title": "[단독] \"조직 재정비 통한 효율화 제고\"...롯데손보, 희망퇴직 등 인력감축 추진",
-     "source": "청년일보",
-     "date": "11.29 08:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OWUF0emhWTzZfVnJ3azQ2NFphUlN5aEN2cHpHZTQxekQ1M1lsb3dBSzZNSWxzbVM0dUpNR3RLa19sZUVZOUFNVFJOR0FIZG9uZ0Fzd2FPckpBT2JnYkJTcGV1TXNzeGM?oc=5"
-    },
     {
      "title": "하이트진로·롯데칠성 연말 희망퇴직, 인건비 덜어도 '공장 고정비'는 그대로",
      "source": "폴리뉴스 Polinews",
@@ -691,7 +685,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 47,
+   "count": 49,
    "people": "",
    "latest": {
     "title": "‘진짜 안 마신다’더니…주류업계 줄줄이 희망퇴직",
@@ -701,7 +695,7 @@
    },
    "articles": [
     {
-     "title": "40대부터 짐 싼다… 금융권 희망퇴직 확대 바람",
+     "title": "[우려 속 정년 연장 본격화] \"40대부터 짐 싼다\" 금융권 희망퇴직 연령 하향 움직임",
      "source": "매일신문",
      "date": "11.29 15:14",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oN3dvNmliME5zQVp5bmpURENHcWVpeVFNSW4xcklsZDZzTnhZRVhwLUJvUG5UTEZFMkdkMUVSWmFod19vQzQzak9UZlJqeUxCb2M1SHYyZlRvdWFHMndhRHd3?oc=5"
@@ -733,8 +727,8 @@
    ]
   }
  ],
- "retire_updated": "2026-11-29 21:10",
- "news_updated": "2026-11-29 21:10",
- "bids_updated": "2026-11-29 21:10",
- "updated": "2026-11-29 21:10"
+ "retire_updated": "2026-11-29 22:29",
+ "news_updated": "2026-11-29 22:29",
+ "bids_updated": "2026-11-29 22:29",
+ "updated": "2026-11-29 22:29"
 }
