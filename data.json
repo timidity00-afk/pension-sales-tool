@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "title": "만기는 잘 알려주는데 갈아타기는 어렵다…퇴직연금 6곳 고객 만족도는?",
+   "source": "이코노미스트",
+   "date": "11.30 07:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DM3N4V2tPX0FZRHFFWTVUTjFWZk0zdFE5dWNwQVRLN2FSUGNFaThBVEFzejhFZGlmUTJlT3RGSGViQ2otc2laODFMLXRJSTNoaFFDUmVRa0UyQ181TEtoSGx3?oc=5"
+  },
+  {
+   "title": "기금형 퇴직연금 '오월동주'…대형사까지 컨소시엄 고민하는 이유",
+   "source": "뉴스퀘스트",
+   "date": "11.30 07:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OaVF1QVByRnhzZzBaMkhFOFI4WktSNUR1WVRYblR1cGRoU0xvS2hlejl4cXVPOHhtQ0p3NnpOeUN4UXIwSnlBRFI4eDFDWUxVZ1hUSjJDZzVfOXR0VHZEUWZ3OWc4NWFfX0NfZ3RVOA?oc=5"
+  },
+  {
    "title": "퇴직연금 영토 넓히는 손보업계, 생보 앞질러",
    "source": "보험매일",
    "date": "11.30 06:06",
@@ -67,12 +79,6 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCNzdHLXNrVkVZX3J1RGlTaWg0bUZ4aUNreHN3QnFrNDZ2TDF3UE5acWRLZk8zd1ExLVdQalllcTFqMVNETHV5SkxxWQ?oc=5"
   },
   {
-   "title": "“내 401(k) 퇴직연금 어디에 투자됐지?”…모르면 손해 볼 수도 > 시애틀 뉴스/핫이슈",
-   "source": "SeattleN",
-   "date": "11.29 19:49",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wY3ZibTgzekxRVDFmaDhPa1NfUnJpSnRXd2lIRVljV0JORjZVSHFZd2JPSWRHbTljSW9vY2duTDVPNGR4NjltWU5B?oc=5"
-  },
-  {
    "title": "[우려 속 정년 연장 본격화] `2037년 65세 정년` 입법 초읽기…임금 개편·양극화 해소 과제",
    "source": "매일신문",
    "date": "11.29 19:49",
@@ -115,12 +121,6 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMOFAtLTc1QTBGRHdKSS01TkFENTBqaVZMVXJ1NG5wM2ljTzd6eTFDSnZhekJDOThhNnJiallmMjl5MzRPcXJhYXptVV9yd3lUN2JjcFRHVVYtMnB3Q00wWTBzTkVrcTBPYlE2UmNWZURNYms?oc=5"
   },
   {
-   "title": "정년 65세 연장 추진…노사 이견 속 청년고용·임금개편 과제",
-   "source": "뉴스투데이",
-   "date": "11.29 15:11",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhUUlISXlFVTF6MkNjRTdndnJrN3hwYkoycEQ5bkdhbHlqSWdXX281QS1lVjR2ZldRNVRlbVpicnVhTlNabS1pdEhjWk10QXhiU3paMTVCUERXZFJTdnc?oc=5"
-  },
-  {
    "title": "연말 퇴직연금 쩐의 전쟁…저축銀, 수신금리 4.5%로 속속 인상",
    "source": "아주경제",
    "date": "11.29 15:03",
@@ -157,22 +157,10 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2T1c0MVNxR1JRYUY2bnl3aDVGeE4zNWZLVnNxbFk2VXhyVkFkcVJITlp0VEVlYW9UY1dha2Q3QlotTGk3YjE3TlZqUzJwcWdhdHh5ODFoT1J5ZTlFTVVtZVlfRVNCQWxrWm12RTVR?oc=5"
   },
   {
-   "title": "“2037년까지 정년 65세로”…노사 합의 없이 與 주도 입법 수순",
-   "source": "중앙일보",
-   "date": "11.29 10:35",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzeUttWUNiclF1elN1WEg3Qzd4NDFIckEzalowMHRVVUl6cFZ6RUJWV2t0Wi1KQk84bExHM0JMbVlBWnRnR0d0RkF1cjg5RFdtNTJqYWJ3?oc=5"
-  },
-  {
    "title": "퇴직연금 사외적립 의무화…스타트업 유동성·DC 운용 '가른다'",
    "source": "동행일보",
    "date": "11.29 10:08",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XRzZZekNweDltbUVuTWpzcWVtVHVEXzlaU1hoMUU2eWQ2T2RaeXdkN19MSTVHMlVhSGNLV1U1clF2SVZSQkRidllhMVpBTXdJMDB1ejh6V0pUWEF3R2ZIU1RNdDlzTDY3?oc=5"
-  },
-  {
-   "title": "2037년부터 정년 65세 가나",
-   "source": "한경매거진",
-   "date": "11.29 09:29",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JRlFrUEVnRnNDaV9SdVIzOE1TM3g5QTAtZENwMUZ5U0JfOEdyX0d3RXF6VHpGUGMyQmx2YkhKTE5iYzFObGF6aGdqWTlIM3FnUUI3ejJIVVhldTFZc0xtQ2lUQmswVHJrYkhlSA?oc=5"
   },
   {
    "title": "고수의 퇴직연금 세 원칙…\"쏠림 방지·분산 투자·목표 수익률 설정\"",
@@ -217,16 +205,16 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBISXhmcmdXS0l4TVBvYVBmZXU0WGJaM0VPdnNWamI4M0N4cWZhcHhMYXRHRXVuMXIwRk5NT3QtN3J6V3J5LTZ0OWJxdUVfYmZVVi1TaVVNUko4WWlub1YwUlJnMkxnVmR0UWRz?oc=5"
   },
   {
-   "title": "한국투자증권, 임원 세무 이슈 담은 1분 영상 '리더를 위한 절세전집' 공개",
-   "source": "비즈월드",
-   "date": "11.28 23:49",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iQUlhTWxPYVJfWV9pX2tUUkc2MTl1US1yc1hrUmoxaURmWWdKYnJlQkhWZXp4MURKc2NtZmIzQklaZXRsc2E3eUdOaUtlRF9LQTdIbDY5ZENpTncxZnk3ZEZ2TTFYOXdaVzA0?oc=5"
-  },
-  {
    "title": "정부, 연금 구조개혁 논의 재개…범부처 TF 1년2개월 만에 가동",
    "source": "쿠키뉴스",
    "date": "11.28 21:37",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mXzlReFp3WlZkVUZFNDNfVUNNTDJibERheFkwTnpmRnNoUnJ4SlhscFUtTmt6SzVzTFB0UU01ZE1HVlB5b203TUdpaFdHdnkycTFTLTZadXBva2FmX0JTc1dYMA?oc=5"
+  },
+  {
+   "title": "하나은행 퇴직연금 MP 구독, 이제 펀드에 ETF까지",
+   "source": "쿠키뉴스",
+   "date": "11.28 20:48",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOdUlab3lNX1ZRUzJyWXhWX0xabmpfbi1XTHZKdlNSZ3VEY2wwTDRnS0c2OFJhMk0waVNET0JyT01STGU5VVUzMDJNLVBibjA4cEFfWlJRY3ZVMmZNdHZyLVNxTQ?oc=5"
   },
   {
    "title": "“상승장에 갈아탔다 밤잠 설쳤다”…퇴직연금 DB→DC 전환, 속도보다 ‘내 임금곡선’부터 [이보소]",
@@ -257,12 +245,6 @@
    "source": "www.edaily.co.kr",
    "date": "11.28 03:06",
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPR0s0MkhEZHVHcWxxbFhubk9PX3I5aFVJdzYycGxCZk9EcnBsaHphQnJtdU1EZ0tqWmxMNEw1ZHhfdTl4TVFGU2kxLUdfWktOUDhSZXlMRGtJdGhqRDFmaWNyLWlsQ2t1VW4tZTk5bzRSZ1pGRHMzaXhxa2FSMTMzajNkeXl0UUlzLTY1M3hJcXV1VE1kVWlIdzZUdENDcTFnSF9LTjdfcDdBZU8zQm5tR00yaC1tUE5oMFcxSDVSUjRWV0tfNFhnNmNMWm9PblBpMlNEclBJSDk5Tk5DVXFDalhlX255WjNpN1c2RWhma0tNZnZRektldDgtWkZLZ0M2cTlBenoxaV9DWXFxa2pLVVNfTVdkOHlhSFp0alRGUjI4NHZhWFRSdDI5cFo?oc=5"
-  },
-  {
-   "title": "한국투자증권, 기업 임원 위한 1분 절세 영상 공개",
-   "source": "코리아리포트",
-   "date": "11.27 22:47",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WVGppQ0FzUnBxWDR0b28zUlBsNjViYXdOM1pTTzdoX3htUXJkelN3WWJmOWxwNk1QVVhsZnJEcDBFM0o2VkJNaU9IWjhYNUNZTy1nTFlfMG1ZTXk0OGlDUWFHdThtbzc1X3JSbFpGY28?oc=5"
   },
   {
    "title": "체불 사업주 대출 막고 퇴직금은 회사 밖에…'월급 지키기' 어디까지 왔나",
@@ -319,12 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbUdMSk55SnNpLTgwVlNsRi01eXJ2anRSM29lV2lPNjRLUHNGTW5RcFNZNFltWmlhN242cXJNbUg1ZHBwa1NlYUc1dTFERVpDdUh2UVhyMVlHUmc?oc=5"
   },
   {
-   "title": "한국투자증권, 기업 임원 대상 세무 숏폼 ‘절세전집’ 공개",
-   "source": "인사이트코리아",
-   "date": "11.27 16:40",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92TGVBcGpkcmFubnYtUXV2X0NmSUxBVG1LSDVsT0h0MWFoVzFPOHc5dnVHdC1OQVlDemljajlqc0NOTnZXbkVzVzJpVktqYTc0ZE96cjdKbE8zcW1SOTA4b3gyMDZwODlOYkQtTWVUOWhMRXfSAXdBVV95cUxPWXQ4c0RVYXZmOEs4eEM4QnZCSTA5eHpYRU8wTnZ4SzhYRFVMdHlwNjBVYkxyY1A2b0hzTVpzN0VmQUZoczJRenNLUDFyYjl1U3ZDMHBxSnAxU2VsU1RORU9EOXNyTGZObHNVREVDanN2S1UxeV81VQ?oc=5"
-  },
-  {
    "title": "시장 규모 빠르게 성장···과제도 산적④",
    "source": "이뉴스투데이",
    "date": "11.27 16:09",
@@ -341,6 +317,12 @@
    "source": "뉴스토마토",
    "date": "11.27 15:13",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fRTVhWkVER0dGT3ZIemtKWFZGWk1QVV9wUEVDVEttRHJHQWZjRWRwMW1WMzEtelBfd2RlT3pqdFUxNDN2QmFjY2lxTXlzUUJlMkIwSnZNbEhyN3JCOElrUA?oc=5"
+  },
+  {
+   "title": "한투, 임원 맞춤형 세무 숏폼 ‘리더를 위한 절세전집’ 공개",
+   "source": "서울경제",
+   "date": "11.27 14:55",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wWVRPLWNKaDFUWF85azA0YmpTUDR1aWVQeEw1MnhNU1BTa2F4TkhkZnJaS1U0TlA4bEoxOTJNelpzXzVISWtOTk1TcXF3Y0k0OXfSAVNBVV95cUxNNTVwTGxnV3EyZGpkZ3RWcnN4cXl5M3lHZVVkaEJ5VjlBTkZyZGRORV9MY25COE9aMzVWT05QaXNqMUZkeUNqSFRnOUotaEhTUGFTYw?oc=5"
   },
   {
    "title": "NH투자증권, ETF로 하는 연금 자산배분 설명한 THE100리포트 발간",
@@ -367,18 +349,6 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZSGNiMk90QmUwWmZ3R0JQLTVMYzdIaUR0MzNmcVNhVlVOVkp2YTcycWk4dnA1Y19abUV2Z0t3OW9VaGtadFVxNHJpY2JQWjBIb1kzVUpfdFRrY2hpMWZaMkpQc255MWRoSjNrcl9B?oc=5"
   },
   {
-   "title": "한국투자증권, 기업 임원 대상 숏폼 세무 콘텐츠 '리더를 위한 절세전집' 공개",
-   "source": "매일일보",
-   "date": "11.27 11:08",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qVDFLRm5FUlNxcmpQSUpONzAtZGNPM2hRSjNEQ2xWRUliREoxQkxfRHAwbXdYTzhrb1lBVHF3dEhzRk12SEpBdXpjN3dsNDB1dEt3Zkw5OUhISGdpeGwtT2pWSk0?oc=5"
-  },
-  {
-   "title": "한투증권, 기업 임원 맞춤 세무 숏폼 ‘리더를 위한 절세전집’ 공개",
-   "source": "글로벌이코노믹",
-   "date": "11.27 11:08",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVlhNcWNyQTV1aG52SEk0Tmdicmo1bEtCV21RSEhEQk9vc045N0NVa2k1TFcwNXFGUVFoN3BQX1BjTlJiaXNvbFVkOWFmUk1SNHZBS2l1MVhOV3I0MUNHVlVUYTlnUmhQNXpSdEdEYnBweDJiQllXSlN0MEZJajJtcHVkNldpSXBR?oc=5"
-  },
-  {
    "title": "NH투자증권 \"연금은 종목보다 자산 비중…ETF로 배분하라\"",
    "source": "주간한국",
    "date": "11.27 10:57",
@@ -401,24 +371,6 @@
    "source": "더트래커",
    "date": "11.27 09:58",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIWVBWOEhrdExnOVZDZTBlaGYwejRNUTNQN0NtNWVmWVQ4UFBkTXVoSlh2QXptMS1HTG9CWm4yMUk2LXFteGRuYzh0T01aTWxLaTByRDU1dzg?oc=5"
-  },
-  {
-   "title": "한국투자증권, 기업 임원 맞춤형 절세 콘텐츠 공개…재직부터 퇴직연금 수령까지",
-   "source": "이코노미사이언스",
-   "date": "11.27 09:47",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtaXZxYW5YUndmUWx1VmFuRXctLS0yaTc2Z2RwaXNOdE5xNnJ3R20zRHJWRUNXYjdZS2hMRzQ0ZHVGSllhWEV2VUs1dGUybGFBWV92eHN6YkJoMnpMV1ZPb01hQ055VkViTU1kcUp3OA?oc=5"
-  },
-  {
-   "title": "선택지 넓어지는 퇴직연금…기업 역량은 제자리",
-   "source": "뉴스퀘스트",
-   "date": "11.27 07:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iT0xjMmtyOXdLZHl6RS1DZWk2V01GeHAzWm9qYWFpM2Rpd056LTBwUGpGa1VOT1NuVnliRENibjEzNmF0dkJ6REI3Q18zemVkR3JXbHJ1X2FSclNpQk9XUWdoMTEtR3pZc3FEYXNYcw?oc=5"
-  },
-  {
-   "title": "퇴직연금 비용 문턱 낮춘 KB국민은행…중소기업·복지기관 혜택 확대 주목",
-   "source": "경인방송 뉴스",
-   "date": "11.27 06:27",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JMjJaSHF3VTFsNlR2OFFxb1ZJeEVwenFZeHk5Q1pqVVJEMU10aWJiTHBHN1pBc3MtcUFHT1piMzVXeklQN3BlbmRDN1FQRS10M3F0bFhVd203OE9RQm9WUnNHX2JmZ2Jt0gFoQVVfeXFMTkkyMlpIcXdVMWw2VHY4UXFvVkl4RXB6cVl4eTlDWmpVUkQxTXRpYmJMcEc3WkFzcy1xQUdPWmIzNVd6SVA3cGVuZEM3UVBFLXQzcXRsWFV3bTc4T1FCb1ZSc0dfYmZnYm0?oc=5"
   }
  ],
  "bids": [
@@ -653,8 +605,8 @@
    ]
   }
  ],
- "retire_updated": "2026-11-30 06:14",
- "news_updated": "2026-11-30 06:14",
- "bids_updated": "2026-11-30 06:14",
- "updated": "2026-11-30 06:14"
+ "retire_updated": "2026-11-30 07:13",
+ "news_updated": "2026-11-30 07:13",
+ "bids_updated": "2026-11-30 07:13",
+ "updated": "2026-11-30 07:13"
 }
