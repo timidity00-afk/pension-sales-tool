@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "\"벌던 돈 30%밖에\"...국민연금이 못 채운 빈자리, 퇴직연금이 메운다?",
+   "source": "머니투데이",
+   "date": "12.01 08:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yUkQzeU5YV2pjVUhlUmRXUHRrRkxLWHlKLXM3SHQ1NlNrbjNQN2w5b1dFaDBJMXpjR2g4Vi1qX19abWRBVU1EeHZMUlM3aGdZUjBLQmZIU0g5OTE2dEZqTXZMNk1YUGwxd0dF0gFwQVVfeXFMTnNUVTVOUTdOZnd0ZjVZNGdCZkRpS01adHlqS085MmVWY1l3QVQtZFhxTExjdm9VdHZhVC05Q3lzUlN3dDQwN2ROcG53VGFFT0Nucm80S2dWSDdsNG44X3BXZ05xNGNCUmh2R0FndEQ0ag?oc=5"
+  },
+  {
    "title": "\"우리가 낸 돈으로\" 국민연금 '입김' 더 세질라...재계 우려하는 이유",
    "source": "머니투데이",
    "date": "12.01 07:30",
@@ -73,16 +79,22 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DYWVqOFF3cGFnNWEyelNOWHdER3hNaTVTaVE1d0NnUmYtM0xPaG5HWXhYRWZZeTk1MFNhRXZyeTIyRjgyNUZYSmdBU2x1WGhxUnk3RmtIVFUyMC04blcxYTBELUFLRjlNYjN2cA?oc=5"
   },
   {
+   "title": "신한은행, 기업형 퇴직연금 수수료 낮춘다",
+   "source": "파이낸셜뉴스",
+   "date": "11.30 18:28",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnNEo5SEV3ZWZYN0JHc0VmSnlmVU5TQzhEYmtRSkVHdjRxaGo1SEh4WXpQUnZtTmIzODVZcVRwa3JLdmVxMDZzRWhXQUVTa3JhbGRNemJVZC16dw?oc=5"
+  },
+  {
    "title": "[금융 게시판] KB국민은행, 대학생 해외봉사단 36명 선발…신한은행·농협은행·수협은행은",
    "source": "라이센스뉴스",
    "date": "11.30 18:25",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OQmxYWFRYZjZoSEwybkt1d3dBYVJ5d1ZwVG9OVi04a2Y5aFdqNVNHWVhNNy1FMFV4NEFtdWNmZHFHSl8zcDZlTVBaclVzakd4aldMREljV0Fwang5cllYOGRlWUZzdGppaTBv?oc=5"
   },
   {
-   "title": "신한은행, '퇴직연금 수수료 인하'…조합·강소기업 할인 폭 넓혔다",
-   "source": "비즈월드",
-   "date": "11.30 17:15",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EMUJsSThaUE02czdhYzJETnZCWFl0anRiN2J1dV9mbGZXUUNEbzdITDA1bzAzbHd1MFVOUlFsWkVHTFA3OGkyU3RHeWwzaVdvZFdmak1mdUVxNWEwVkhrRERaV2EtNzVNVmc?oc=5"
+   "title": "한국투자증권, 연금 가입자 투자성적 비교 서비스 선봬",
+   "source": "인사이트코리아",
+   "date": "11.30 18:10",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04Mm1WRFNOS2hBUXFhRUlPbnkxZWVkOUdkamk4bTIwT1UwTUdwU0hZWHVzcmtCLUV1UndEZDM5MWtSaEFiMUhEU3YtZDZTMXU2WW9lbkRrRUs1Vm1pSFNYX1hadEg4NVotZFhFcE9GYUVWX1HSAXdBVV95cUxOTVpWUnd5ZTFHYVd0NDFCWHRmNFEwekMtaXBqSVZBVW1oVno4SWRvMk15b0VXV0dRR0RGdmpmcjFHWjhwY3V0QkdBU2tuYzJ6bU11S2ZuSmJsZG01clV3aWUzaGthM3g1U3FZdUJDSEFqLTQzYXNPcw?oc=5"
   },
   {
    "title": "한투증권, 또래와 연금 수익률 비교해 주는 '트렌드' 선봬",
@@ -118,7 +130,7 @@
    "title": "\"내 연금 잘 굴리고 있나\"…한국투자증권, 빅데이터로 투자 진단",
    "source": "머니투데이",
    "date": "11.30 16:28",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaVjFfUmxWWE5HTVhqLU02aGNUTlo4UjBxZERpbW56eFVFckhfbXdIYVAtR0NYTWhLdkJsYkpvQ2NMYURrTWJfeHhOWW1BTFYxSXJFaFhjWTRfWkh0MF82MGY3Y3FVdHpQQWo4YWVjeU1RdkV3ZHfSAXtBVV95cUxONUc3WWFCUi1XSVIwbGFWNjF2TlQwekxzb3lNSmdiOWZhM0NCT0tvOGthTkg4S0pRR0NNMDdHMHNnRG9Lc1VLTkhmTzVJc3hhZFlQMWxjNndndktRaDFmTkhTMVU1TDVCRGlGbm1LX3cwOTZqemxIRGdFVjQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pdEFDX2Z3R3ZMWmRSV3oyREQtalFhWXg0Z0NqOWNzZ0pVLXRMRW1IczBjd0xVZG5qYzhqa0JRTDc0NDZndjV3a3YxV2pCQzFBQV9VcF9PZFRMNDdTcUY0TlYxSmItbnpJ0gFuQVVfeXFMTVczRUI4Vm15TS03dTUzcUVPbnBhTEM3RW9MZ2N2aWRjZUtVMFdYYTBtZnlXVHFBWG1aeGtrRUVjTnFsNVNTX0tjQnlJREtzd2pzYklzck8zYktoeFgtN1JFc1ZYaDd6dTBtamM2eGc?oc=5"
   },
   {
    "title": "신한은행, 대형 DB 수수료 최대 56%↓…'관리받는 연금'의 정의",
@@ -130,7 +142,7 @@
    "title": "신한銀, 기업형 퇴직연금 수수료↓…고객확보전 가열",
    "source": "경제타임스",
    "date": "11.30 15:49",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqMThGckxNVF9GbVlQbWgtb3FNdUE4T2tfNXhmWHVUcnl4X251VXBsY0tjSjhvTUtCOUU3aTdUeTJrSU9GRm5CQmdSc01wNlMyTVFNNU5aS2Q?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WOTJCSUc4dWxiYjdnVkF6emVBb1RaRVdzaGV1ekVtWl9ZaUNPSVQtQ1RoeW83SlNQT0IzVTBRR3ZlMkprWnNCZGVhM3N2VUtLU1NF?oc=5"
   },
   {
    "title": "신한은행, 기업형 퇴직연금 수수료 낮춘다…강소기업 최대 50% 할인",
@@ -172,7 +184,7 @@
    "title": "정부는 왜 국민연금에 퇴직연금 문 열었나",
    "source": "머니투데이",
    "date": "11.30 15:25",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15SnpxZG9jcVZWMm1ZR2lXZnRmckpkOS1YcW9sUHdJWlV1UVJsTHgyajIzbmk5RTVqTEZBbXhySDMzVVpaTGNMeFpiaHVpNHU5a2YtaEV6V2hjaXdkSVFvSVUxSkZtaVdhcnE1aVB5SmV2Rkc3cXVha9IBfkFVX3lxTFA3dnFpVndNRGNtZzZFRHkyM2dQcVNJQVgyQnhLNEtVN1cyZG1PbjBxTlc0THpWd3lrbTFzRzBMSDhBT0xhSEJsRlFCQmIzdUtNNkVrbUtXZUdfc1pqWTRITnRHYjBtZUNhcXRMTHZKYWdTZnJScGlNY3RSU0w5QQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUdjFYbENhTHhid2pzLVB1R1c4c19hbzZMaUhhZXhkNFRldmlYTFlyT0FKaUVSb2d4Z2k4bUhJSHM5N2xheG5FNHpuSXhVdHZzT3R6RGdhdUNwMldrMTFtYkoybzI1VXh1V2NBM2Ffa2fSAXBBVV95cUxQVHYxWGxDYUx4Yndqcy1QdUdXOHNfYW82TGlIYWV4ZDRUZXZpWExZck9BSmlFUm9neGdpOG1ISUhzOTdsYXhuRTR6bkl4VXR2c090ekRnYXVDcDJXazExbWJKMm8yNVV4dVdjQTNhX2tn?oc=5"
   },
   {
    "title": "신한은행, 기업형 퇴직연금 수수료 최대 0.26%p 인하",
@@ -239,12 +251,6 @@
    "source": "S저널",
    "date": "11.30 12:27",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fMS1NY3BCNW91MFY2NWZjSHkyUGtZNFc1RjRGaTFTMjNxOFpaNlJxMGJUNGdvU3FiOVNET05TSWtIenRlVDh6aF9Dbnl1SFU4bUVuNE9aOEJKNEh1UUZFamk2a2V4VnlaaVdmXzZ3?oc=5"
-  },
-  {
-   "title": "신한은행도 기업형 퇴직연금 수수료 내린다",
-   "source": "문화일보",
-   "date": "11.30 11:52",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15SzR0ZklITVZfYjZ2LU4yUno1STVJZ2FMM2V6cVNVaGE5YUVhb3IwMC1hWExiMGZBNFBEb3loX0VtXzdUN2EwM0UyaWJZVWoy?oc=5"
   },
   {
    "title": "퇴직연금 '중기 차별' 지적에도…은행, '300억 이상'만 수수료 인하",
@@ -401,12 +407,6 @@
    "source": "뉴스1",
    "date": "11.29 08:19",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xdEhDOFBsdlV0cUZCakJnZi1lbzlqeXlnS2dKT0NaRGswQ0dPeUtIRWNJaS0zQThudjl4WWhxMm5kWFdBQWlxenotdThMYk5Ka05YTTlINzlHTFlPTlBF?oc=5"
-  },
-  {
-   "title": "연말 퇴직연금 자금, 여전채 수급 변수 될까?",
-   "source": "비즈월드",
-   "date": "11.29 05:14",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBISXhmcmdXS0l4TVBvYVBmZXU0WGJaM0VPdnNWamI4M0N4cWZhcHhMYXRHRXVuMXIwRk5NT3QtN3J6V3J5LTZ0OWJxdUVfYmZVVi1TaVVNUko4WWlub1YwUlJnMkxnVmR0UWRz?oc=5"
   }
  ],
  "bids": [
@@ -507,7 +507,7 @@
  "retire": [
   {
    "company": "NH농협은행",
-   "count": 6,
+   "count": 7,
    "people": "",
    "latest": {
     "title": "농협은행, 40세 이상 명예퇴직 받는다",
@@ -529,6 +529,12 @@
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BeFRCNnJCaEt6TG9uVVFMYW9pRFljLTFwT05ZYVBYOHdBMEdSRm91TWlrc2ItYmd6NzlUMFdQUkd3eXlYbG9YbGY2cFJmMW5BckhJaVdVTzZYZw?oc=5"
     },
     {
+     "title": "은행권 연말 칼바람 시작되나...농협은행, 10년 근속·40세 이상 직원 대상 명예퇴직 신청",
+     "source": "생생비즈플러스",
+     "date": "11.24 14:01",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZURxZUdWOHE4SENZWm54bmlkMzJCeUhDa1pkb0FtdzlSNGE2Z215RjRJQW5hdUV4NDlsUXhDYXhQaFo1UUg1QVp2OXo0LVBLN3h6ZmRXd1ZHQk5yOUk2RzFuMS05WmE5c3Jtdw?oc=5"
+    },
+    {
      "title": "농협은행, 40세 이상 명예퇴직 받는다…최대 40개월치 임금",
      "source": "연합뉴스",
      "date": "11.24 13:29",
@@ -539,12 +545,6 @@
      "source": "뉴시스",
      "date": "11.24 13:15",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BNnF5OFRDOWMyQzRBR3E3bUJQR2g5Nk9nRjhkem4yb0RmOWtwT0h3R1BGOTRFeGZQV0JOREg2bVVseWdta2NYY1RZSzZBMExDSUg1S1dxUk42d2ZwbVp6cdIBeEFVX3lxTE9ZbmRtSVFaSWs5WldMOVE1OGdhYURmbGxyM2plRXFLeVczUG0xZ01oS2NGZDdnbjI2SnBUbWJUWHVFb29ITHRpRW1aWE1fY2xSejVXUFJqREJBQzhSM1J2LWo0Nm1Rc2FYNjEwaHYzS1RiU2QtQmVlOA?oc=5"
-    },
-    {
-     "title": "“최대 40개월치 임금 준다”…농협은행, 40세부터 희망퇴직",
-     "source": "디지털데일리",
-     "date": "11.20 17:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fa3ktcVdmVzVRV3NvZm9xZ21kYzdwLWJZNTFjSDdsVTgwQ21PRFpVUVhuYk1UbXNWRVZ6Q05LRkZTRWZLbFR3SlZDdmRTQW5aQ2YybG1OQzIzQUstS0M0SEJR?oc=5"
     }
    ]
   },
@@ -587,7 +587,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 31,
+   "count": 52,
    "people": "",
    "latest": {
     "title": "희망퇴직도 못 하는 국책은행…정년 65세에 인력 운용 부담 커지나",
@@ -609,28 +609,28 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeXNHXzZSbE5fbjFkelVuUzVCYW9Sb1p6cEFmZDJ2WWdoMy1MNUVVbzVEOG1NME12RTM0WTFZaGhnanZfTUQ5Ti1VODZwdVI5UHNzY2piRkFYVm12dEVjSU9PYzlMTU5rbFRNVDRzVjJWSk9OUDVjOGMxOWxOM3hvQQ?oc=5"
     },
     {
+     "title": "[우려 속 정년 연장 본격화] \"40대부터 짐 싼다\" 금융권 희망퇴직 연령 하향 움직임",
+     "source": "매일신문",
+     "date": "11.29 15:14",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oN3dvNmliME5zQVp5bmpURENHcWVpeVFNSW4xcklsZDZzTnhZRVhwLUJvUG5UTEZFMkdkMUVSWmFod19vQzQzak9UZlJqeUxCb2M1SHYyZlRvdWFHMndhRHd3?oc=5"
+    },
+    {
      "title": "위스키 시장 침체에 잇단 희망퇴직…수익성 회복 돌파구는",
      "source": "매일일보",
      "date": "11.29 12:00",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0VEJuTU9TRE0yb0RxdlNWQlhDYTdhZVEwY2lXRDlZOXdMSEU4bzdjTmhuVHRrUVV1Y1RtOXZ3MTlWT19VeUdFTXNBWGptWmEtX3RTRGxoMUZURWo2QkZSSVJrNlI?oc=5"
     },
     {
-     "title": "희망퇴직에도 승진 늘렸다...장인섭號 첫 인사, 영업에 ‘힘’ [2년차 장인섭, 두가지 승부수]①",
-     "source": "이코노미스트",
-     "date": "11.29 06:04",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNZVN5d3U4RHhIUjY0NXdTUnpYNjBib19MNDE5bmlfUUM1U1pWV1RMNTFDcmhqRDJRd0x6ZzhFNHlGMU1YZkFHWGdIbS02R2FGenlTRVpmY011OE5KVmpnNEdn?oc=5"
-    },
-    {
-     "title": "[단독] 청소구역 재편에 희망퇴직, 부평구 하청노동자 구조조정 칼바람",
-     "source": "인천투데이",
-     "date": "11.28 13:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BeWVVcUREV0NjaE9wU19kUXdtOTFnQTVzcEpRd2szajVpbGdhTzluR2N2dmQtZ1YxT2JoWjJmaXQxYXNNS0RhT2o3U1p3UTVmYUQxVWJuclByeTJuUFg4bjVQNGlEeXF6SXBwNjQ0a3g?oc=5"
+     "title": "희망퇴직 계속하더니…주류업계 직원 2년 반 만에 1000명 넘게 줄었다",
+     "source": "뉴스1",
+     "date": "11.29 06:30",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtQXRkeGloQ2VJblZuWnE0bV9PUmNVRHZkcmNmZEI1US0wazA2d1ZrVlg4bFlpOFA5ZW1pY1ltZ2s0R0ozaDdOYWRuajlYT1VYSFlVbFA0emcwLVBFVUlz?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-01 07:54",
- "news_updated": "2026-12-01 07:54",
- "bids_updated": "2026-12-01 07:54",
- "updated": "2026-12-01 07:54"
+ "retire_updated": "2026-12-01 08:46",
+ "news_updated": "2026-12-01 08:46",
+ "bids_updated": "2026-12-01 08:46",
+ "updated": "2026-12-01 08:46"
 }
