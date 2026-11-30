@@ -1,15 +1,9 @@
 {
  "news": [
   {
-   "title": "한국투자증권, 연금 자산·수익률 비교하는 '트렌드' 서비스 출시",
-   "source": "비즈월드",
-   "date": "12.01 03:42",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BZFlwRzBiUFlIOWJLSjY4SGI1Z29FYWlGYjllckJ1eGd4NER5bk1iS2tobjcwSzZiM2xBenUzNVg5VGhleF90ZE9ZdzdkMlFvUVRWUzZPRFlhTVhSUmhpWHRBRGNzd3ROSmc?oc=5"
-  },
-  {
    "title": "퇴직연금 넘보는 국민연금…공공·민간 역할 논란",
    "source": "머니투데이",
-   "date": "12.01 00:54",
+   "date": "12.01 04:09",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaFFfSWFEMXh6enQ4bkZXRGtjVWxlZ25XekwxckZRc0RTeG1wSk16WFZXU3haZ1JOY2o5RTRzcE5uVDBoTzAxQU1MbTlRaW1qaWhhT0xiZHpyS1V6blJKTkoyU1dQU0lo0gFuQVVfeXFMUDdfM29jSGFVMlpjUmVVQUk2Z1hNanI1WkM0TlM0b0R4OFMtY3dnaU5nWUkxNy1wTEp0NWprQlBQOWg5V0JscmZJOFA5VUFPZlVTM1R3OG53eGgzVkFOZlZEWkdkOHVEaUduV1Q5YUE?oc=5"
   },
   {
@@ -31,16 +25,22 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhYVlMVDlHMGowcXRHaW80QlZLd19NZFFaUGVYTDRodWl3cXRBRnhYZzFfdmtDZjY4S1FwNEthNzlGYlpsZ0xXUGV3U1U3OHhaeXhURkpQNXJYSnhnLURxbUpfbE9iZjE4WHlyd2NfOHM?oc=5"
   },
   {
-   "title": "신한은행, ‘신한 의료기기 구매자금대출’ 출시",
-   "source": "우먼컨슈머",
-   "date": "11.30 20:06",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNkVsV3VOQVZhRmlNTm5jT1AtSnhIMHJBcmF5TlJPc2h5ajFac0tqazJQWnduVjFrLWg0Nncyc2NGSXQ5WEwtb3NHX2dfeVZxTUtJd0pVUUZ3MmYyNloyU0lESlBIS2t2QkNn?oc=5"
+   "title": "한국투자증권, 연금자산 또래와 비교하는 ‘트렌드’ 출시",
+   "source": "뉴시안",
+   "date": "11.30 19:09",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DYWVqOFF3cGFnNWEyelNOWHdER3hNaTVTaVE1d0NnUmYtM0xPaG5HWXhYRWZZeTk1MFNhRXZyeTIyRjgyNUZYSmdBU2x1WGhxUnk3RmtIVFUyMC04blcxYTBELUFLRjlNYjN2cA?oc=5"
   },
   {
    "title": "[금융 게시판] KB국민은행, 대학생 해외봉사단 36명 선발…신한은행·농협은행·수협은행은",
    "source": "라이센스뉴스",
    "date": "11.30 18:25",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OQmxYWFRYZjZoSEwybkt1d3dBYVJ5d1ZwVG9OVi04a2Y5aFdqNVNHWVhNNy1FMFV4NEFtdWNmZHFHSl8zcDZlTVBaclVzakd4aldMREljV0Fwang5cllYOGRlWUZzdGppaTBv?oc=5"
+  },
+  {
+   "title": "한국투자증권, 연금 가입자 투자성적 비교 서비스 선봬",
+   "source": "인사이트코리아",
+   "date": "11.30 18:10",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04Mm1WRFNOS2hBUXFhRUlPbnkxZWVkOUdkamk4bTIwT1UwTUdwU0hZWHVzcmtCLUV1UndEZDM5MWtSaEFiMUhEU3YtZDZTMXU2WW9lbkRrRUs1Vm1pSFNYX1hadEg4NVotZFhFcE9GYUVWX1HSAXdBVV95cUxOTVpWUnd5ZTFHYVd0NDFCWHRmNFEwekMtaXBqSVZBVW1oVno4SWRvMk15b0VXV0dRR0RGdmpmcjFHWjhwY3V0QkdBU2tuYzJ6bU11S2ZuSmJsZG01clV3aWUzaGthM3g1U3FZdUJDSEFqLTQzYXNPcw?oc=5"
   },
   {
    "title": "신한은행, '퇴직연금 수수료 인하'…조합·강소기업 할인 폭 넓혔다",
@@ -163,6 +163,18 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YYzNnUlZxOVBXNm1Cd2c5Y29WZldHRjFxbmcxYklCUWFsaVU2OHhGb0FWSnVOdjhIV1RlcVdMalJKeEVHMnROZ2xuTkUydnNlU0xEa2gtM0tXOGMwR21QUFhQaXZKWUtEc3QzZtIBcEFVX3lxTE9EeTRTYWRJbW4wa1pkMlhWMHVmd3lIV3VJU0NZeTNsbnNUa1ZOOE41alQwcFBuSXNTeEYwZFpqcXZGdWNCeWJJemFMendBMGliVUpBdWtjWVlTQVJyVVBXUHVxV3FyYnQ4cmJOQjlweTM?oc=5"
   },
   {
+   "title": "석 달 만에 202조원 줄어든 국민연금…코스피 반토막에 수익률 비상",
+   "source": "경기일보",
+   "date": "11.30 14:04",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ndVk5NHlySzV6b0hrOXVMa09sNnlLQ0o4b2FhT2JaNUhFQ2RnNzBrZDFWclNEN0F1cGhKdExBVkZQRFhJbzE4eDNicC15a2JZSjhvTnBuZG02U1k?oc=5"
+  },
+  {
+   "title": "KB자산운용, 변동성 장세에 배당펀드 제안…예상 배당수익률 3%대",
+   "source": "매일일보",
+   "date": "11.30 13:58",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FNWJ0LW41LVVHZXdldmdFUFVaV2cxYzRFWjhQMDhsZ2dDQVQ5TmVKellDLW1UV241VklCYWEwb3QyOXNraENodW96ZWhwSDRPdEJhNVVRZVdiNkVNN1R2VHkwdTE?oc=5"
+  },
+  {
    "title": "\"내 연금, 또래보다 얼마나 모았을까\"…한투증권, '트렌드' 출시",
    "source": "뉴스1",
    "date": "11.30 13:43",
@@ -185,12 +197,6 @@
    "source": "비즈니스포스트",
    "date": "11.30 13:11",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13YV9rUFhoUmpPcTNjdUhIajZZN1RiV1ZmcFhrUU5vMDN6bXNSTTZPX19QVjJGY29fbXppUW95dmZZV2U0NnJ5U3VoUjJuNUVoX2M3d29qc1pCM2o4Zk1DWjBVdVo0VnpzcmstaW1DMl9EMWs?oc=5"
-  },
-  {
-   "title": "한국투자증권, 데이터로 연금 운용 진단…‘트렌드’ 서비스 선봬",
-   "source": "팝콘뉴스",
-   "date": "11.30 12:42",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40ck1Qd3h1TllnUGxZQmpwamRHbTN5czBUNmo1VkMzcFFEMEl6dXNOZ2N1TzR4U3EtNWVDaHhWZUlFVWtXRnE4OEJkeFRNYWlPcXBycXB1NW1ueXRVM2FlR0F2dW9IbkNYV2piX2x30gFyQVVfeXFMT1JMVFpRbGl4VmFjNDN1dkwwVDIyUFdoQ1I0RWVzNHIyLVUyNEppeGNZOWJqQUpsU25iVmVSaTU2SC1oMllhZTNfWjE3ZEpVZ1RZOGk2TlRUUUFNQWhRQjdPTWJxUFJZQ1EzNGkxNHczLV9B?oc=5"
   },
   {
    "title": "[은행] NH농협, 2027년 경영전략 수립·AI 기반 업무 및 고객서비스 혁신…신한, 기업형 퇴직연금 수수료 최대 0.26%포인트 인하…우리다문화장학재단, 대학 장학생 교육…KB국민, 대학생 해외봉사단 선발…더케이저축은행, 창립 54주년 연탄 1만장 기부",
@@ -226,7 +232,7 @@
    "title": "신한은행, 기업형 퇴직연금 수수료 인하…\"운영 부담 경감\"",
    "source": "연합뉴스",
    "date": "11.30 11:35",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yLUc2NFNYZ2ZQZjJjZHE3T0dBejNqSTZ2eXpqWTByQ3M4TmR1NFgwcHZDUkZhUDJ6cWttQkV0RGgtWmpxUkZnandRQWU5cHRJRjJtUUZYZFlyOWxMdnlUX9IBYEFVX3lxTE0yLUc2NFNYZ2ZQZjJjZHE3T0dBejNqSTZ2eXpqWTByQ3M4TmR1NFgwcHZDUkZhUDJ6cWttQkV0RGgtWmpxUkZnandRQWU5cHRJRjJtUUZYZFlyOWxMdnlUXw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yajhTd2ZJNEdLUnNWcTZGY1BvN1cyS21sNUlTMzhYSWNzS3RiMVNqVFFiWWh2UVF4c2hiYnpiMWtNMTlPVzU5ME82dnY5SWdyVG5qRkN6cHV3d1HSAWBBVV95cUxNMi1HNjRTWGdmUGYyY2RxN09HQXozakk2dnl6alkwckNzOE5kdTRYMHB2Q1JGYVAyenFrbUJFdERoLVpqcVJGZ2p3UUFlOXB0SUYybVFGWGRZcjlsTHZ5VF8?oc=5"
   },
   {
    "title": "“DB 수수료 최대 0.26%p 깎고 강소기업 반값 할인”… 신한은행, 기업연금 판 흔든다",
@@ -593,7 +599,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 55,
+   "count": 51,
    "people": "",
    "latest": {
     "title": "희망퇴직도 못 하는 국책은행…정년 65세에 인력 운용 부담 커지나",
@@ -602,12 +608,6 @@
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjE2SkpaQUh1cndsRzBpa0NKVk5jekZuejlKZ0o1dUVKLVlHYmhzdEVEMWtuVkZEQmIxNFM4VGhKQzhZdDJHR2tFRU5BWFRUdGVSV1BWYXk3LXpuWVpEcWUzSVU0NnQwc3hLakp6b3Rqa0ZVNF9LODBPTFA0eXhvSw?oc=5"
    },
    "articles": [
-    {
-     "title": "무알코올·저도주에… 희망퇴직 ‘쓴맛’",
-     "source": "서울Pn",
-     "date": "11.30 00:55",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50S1dNRDJPZE9lOUxPX1dCWkxvZEVWS1VPR0lvNmNZNFd0c0REMkJYZnZYcWFteFhNUGRmZ3BKNGU5TXRiTzNRQzFGRHFOcWFvWFotZ25kLUs1bzl1TmF2TTdDSFAtajJ2RHBHeVphMm1XV2NiTk40QQ?oc=5"
-    },
     {
      "title": "‘진짜 안 마신다’더니…주류업계 줄줄이 희망퇴직",
      "source": "서울신문",
@@ -631,12 +631,18 @@
      "source": "뉴스1",
      "date": "11.29 06:30",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtQXRkeGloQ2VJblZuWnE0bV9PUmNVRHZkcmNmZEI1US0wazA2d1ZrVlg4bFlpOFA5ZW1pY1ltZ2s0R0ozaDdOYWRuajlYT1VYSFlVbFA0emcwLVBFVUlz?oc=5"
+    },
+    {
+     "title": "희망퇴직에도 승진 늘렸다...장인섭號 첫 인사, 영업에 ‘힘’ [2년차 장인섭, 두가지 승부수]①",
+     "source": "이코노미스트",
+     "date": "11.29 06:04",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNZVN5d3U4RHhIUjY0NXdTUnpYNjBib19MNDE5bmlfUUM1U1pWV1RMNTFDcmhqRDJRd0x6ZzhFNHlGMU1YZkFHWGdIbS02R2FGenlTRVpmY011OE5KVmpnNEdn?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-01 03:49",
- "news_updated": "2026-12-01 03:49",
- "bids_updated": "2026-12-01 03:49",
- "updated": "2026-12-01 03:49"
+ "retire_updated": "2026-12-01 04:55",
+ "news_updated": "2026-12-01 04:55",
+ "bids_updated": "2026-12-01 04:55",
+ "updated": "2026-12-01 04:55"
 }
