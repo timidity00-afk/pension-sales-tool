@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "title": "퇴직연금 넘보는 국민연금…공공·민간 역할 논란",
+   "source": "머니투데이",
+   "date": "12.01 00:54",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaFFfSWFEMXh6enQ4bkZXRGtjVWxlZ25XekwxckZRc0RTeG1wSk16WFZXU3haZ1JOY2o5RTRzcE5uVDBoTzAxQU1MbTlRaW1qaWhhT0xiZHpyS1V6blJKTkoyU1dQU0lo0gFuQVVfeXFMUDdfM29jSGFVMlpjUmVVQUk2Z1hNanI1WkM0TlM0b0R4OFMtY3dnaU5nWUkxNy1wTEp0NWprQlBQOWg5V0JscmZJOFA5VUFPZlVTM1R3OG53eGgzVkFOZlZEWkdkOHVEaUduV1Q5YUE?oc=5"
+  },
+  {
+   "title": "“수수료 깎고 전문가도 붙여드릴게요”… 퇴직연금 5조 뺏긴 은행, 방어전 치열",
+   "source": "서울신문",
+   "date": "12.01 00:52",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HWjNEbzlZUFI4SlNvSGtUajlpZERxcnVlV2hiM0dtZ0NTeWNndktJaUtNZTBrblRBRDUwMXFJX3RoOGlEay1nMml4UVpJdVBUdFBOeEpsd1NncG9STlB1OXZ3WTBldG9CVlc5VExMRlhRN21ManNEVHFn?oc=5"
+  },
+  {
    "title": "국민45만명, 국민연금깎이고도 앞당겨받는다 > 뉴스 | 대구경북일보",
    "source": "대구경북일보",
    "date": "11.30 21:04",
@@ -35,12 +47,6 @@
    "source": "라이센스뉴스",
    "date": "11.30 18:25",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OQmxYWFRYZjZoSEwybkt1d3dBYVJ5d1ZwVG9OVi04a2Y5aFdqNVNHWVhNNy1FMFV4NEFtdWNmZHFHSl8zcDZlTVBaclVzakd4aldMREljV0Fwang5cllYOGRlWUZzdGppaTBv?oc=5"
-  },
-  {
-   "title": "“수수료 깎고 전문가도 붙여드릴게요”…퇴직연금 5조 뺏긴 은행, 방어전 치열",
-   "source": "서울신문",
-   "date": "11.30 18:16",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xdFRqcndPNl9XbXZxQlRQNlNaZU5QSUh6VFBCNXN0Rk02YW8yWkx3c1U4Qll3cVRuRjlnbXlSS3ZrZEYwLUNpdklNekhrd2FkWWtxczgzVQ?oc=5"
   },
   {
    "title": "신한은행, '퇴직연금 수수료 인하'…조합·강소기업 할인 폭 넓혔다",
@@ -161,12 +167,6 @@
    "source": "머니투데이",
    "date": "11.30 15:05",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qOEFKUU1HOXNzSmQwUFItQm9JdHNuQ05Ca1VVSEF2UlRmcUlGRGVrYU40Y0dPRUlxM2FtYThwMEhKOFFoaXVOejRsMGdVbW9NU3pYYzlXY1JzNzBHWWlSUGcwQlk2QThi0gFuQVVfeXFMTnFObmdlbWR6Z1lUWWpER2lnQ3UwS3Bfa3AwTFlOWFdTaExSTDktaWtrOVVydTFqblk4NzNraFcxUWNXbWJaeVBKT003eXNSRm1wb1pUMl9FZHpTbklyaGxWSUpaX3d3VE1mREQ4RUE?oc=5"
-  },
-  {
-   "title": "퇴직연금 넘보는 국민연금…공공·민간 역할 논란",
-   "source": "머니투데이",
-   "date": "11.30 15:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaFFfSWFEMXh6enQ4bkZXRGtjVWxlZ25XekwxckZRc0RTeG1wSk16WFZXU3haZ1JOY2o5RTRzcE5uVDBoTzAxQU1MbTlRaW1qaWhhT0xiZHpyS1V6blJKTkoyU1dQU0lo0gFuQVVfeXFMUDdfM29jSGFVMlpjUmVVQUk2Z1hNanI1WkM0TlM0b0R4OFMtY3dnaU5nWUkxNy1wTEp0NWprQlBQOWg5V0JscmZJOFA5VUFPZlVTM1R3OG53eGgzVkFOZlZEWkdkOHVEaUduV1Q5YUE?oc=5"
   },
   {
    "title": "미래에셋생명, 81개 기업 대상 퇴직연금 운용 세미나 개최",
@@ -349,16 +349,16 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZY1lQOGYtNEpaTy02VjBMQ3JDMWVVMndGVnJ1cFRNdFRBSFFSdmd0WmFnRDd2T0lXc0I3S3A4MnpfWm4yTlNiMHVja2dlblZOckYxTmN2OVRDUQ?oc=5"
   },
   {
-   "title": "조용히 18조로 큰 TDF…美선 이미 ‘퇴직연금 핵심’",
-   "source": "쿠키뉴스",
-   "date": "11.30 04:29",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKZ1FuYUhwWWNpU1k5RTdNWWZaai1yS1RHVzh2VVZERF9vc2Fpb3lfaC15NTBRTlFubkJIaUhGNFFscXJYcjRjZlVwQ0kwRG1vdGFNTW5vYVlQQnZrcXFPQ3kzOA?oc=5"
-  },
-  {
    "title": "연금학회, ‘퇴직연금 기능강화’ 추계학술대회",
    "source": "보험신보",
    "date": "11.30 00:00",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNMlZNYXNxcUF4TjQ0c1pOQVFOWG51VDR3YUZOUF92ZWxobFAzTDhTOGU4djhycEt0OXN4dkpYOUxIRWM2YzlKbnRTaWVMUU5mb0UzTUpuUmtMYVcyN1hZTm1kQTdRQmVSbTB3?oc=5"
+  },
+  {
+   "title": "퇴직연금 사외적립 의무화…스타트업 유동성·DC 운용 '가른다'",
+   "source": "동행일보",
+   "date": "11.29 10:08",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XRzZZekNweDltbUVuTWpzcWVtVHVEXzlaU1hoMUU2eWQ2T2RaeXdkN19MSTVHMlVhSGNLV1U1clF2SVZSQkRidllhMVpBTXdJMDB1ejh6V0pUWEF3R2ZIU1RNdDlzTDY3?oc=5"
   },
   {
    "title": "\"퇴직연금이 퇴직했다\"…DC형 갈아탄 개미 노후자금, 급락장에 '휘청'",
@@ -557,7 +557,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 54,
+   "count": 53,
    "people": "",
    "latest": {
     "title": "희망퇴직도 못 하는 국책은행…정년 65세에 인력 운용 부담 커지나",
@@ -599,8 +599,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-01 00:32",
- "news_updated": "2026-12-01 00:32",
- "bids_updated": "2026-12-01 00:32",
- "updated": "2026-12-01 00:32"
+ "retire_updated": "2026-12-01 01:48",
+ "news_updated": "2026-12-01 01:48",
+ "bids_updated": "2026-12-01 01:48",
+ "updated": "2026-12-01 01:48"
 }
