@@ -1,10 +1,28 @@
 {
  "news": [
   {
+   "title": "하나은행 ‘고용노동부장관상’… 4회 연속 퇴직연금 평가 우수",
+   "source": "경인일보",
+   "date": "12.02 19:49",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tR0hma3A3NDNNTkVsRkRZSjZqc21Cd1hQSlk2VWlPblJEbkNSQlRNYmF2OWFlU2JNVDNJblBYZ0ZFcFdPNkV3OFdrRGdDVUM0cVE?oc=5"
+  },
+  {
+   "title": "신한은행, 퇴직연금 AI 음성봇 상담 확대...IRP·DC 상품 변경 시뮬레이션 제공",
+   "source": "우먼타임스",
+   "date": "12.02 18:54",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaZlBWdnRkRmtfT0R5al92UHBvdVphbDBaZUl4U0M4U290SUREbm1YZmx2bXB2Zm9zS1Z0d2FIZmhMVTYyNmxfMXdtT3A5QWhRX2RpTEpPb0dHOTJrbnhTbVJvc1BMclF2SHh5NFJhcnbSAXRBVV95cUxPdG9zR1VXOFdRcXRFYXdKRVpqejQzYk8yaTM0X0UzQjloS0xfbEdVaHV3M0tkYmllTVBYTk1FdGUzdEZHbkplMVZkczR1VnM2ZzA1OTAxNFlKQ25helJDV0tkazhlN1I2aGR1UkhBMHNYY2xOeQ?oc=5"
+  },
+  {
    "title": "NH투자증권, 고용부 퇴직연금 평가 3년째 우수…장관상 수상",
    "source": "뉴스락",
    "date": "12.02 17:54",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jYlRZSFpwdHJfZExja1pqU0lNNFBNTzJUQVdlV0VqTXZyUjZlMUVhdURlcVVHdFNwUEZIb2lvYXJ4YklnaGJRMXpOV2Ixa2ZwRkJ1QkRyZlRLTkVKRUc3VWVLeFZ6bmJuZkxOUg?oc=5"
+  },
+  {
+   "title": "AI가 노후자금 굴리는 시대…은행권 퇴직연금 자산관리 경쟁",
+   "source": "포쓰저널",
+   "date": "12.02 17:44",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rVzhvcDlzQ08wX3lFUWU1NnVwTE9VQ3dTYW93VjJ6UjBYZE1IY3NOYlcydmxCbUxaVDZoNWZlUTM3dWxiTWdhaTRwa0pHVzN2YTZNZDBaY0pPUHpoRmpYYTFkbXM?oc=5"
   },
   {
    "title": "NH투자증권, 퇴직연금 우수사업자 3년 연속 선정…고용부 장관상",
@@ -17,6 +35,18 @@
    "source": "팍스경제TV",
    "date": "12.02 17:30",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zTDJYbU9Xa2s5eTMwcktsNmRRYlVqemNxdy1vQ3N0WHlYVXlCWEpiUHlSNl95TmJuaFUyakNiOWxTWnNXZjBFaGY3Ty05YVpBdS1HWG5idkx3Z28xaUx2czc3VjFiRlU?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇 기반 퇴직연금 자산관리 기능 강화",
+   "source": "팝콘뉴스",
+   "date": "12.02 17:26",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGZVluT0dDc2g1VUwxRk5SVzRzcGxzZzBLb0VsNGVZX1VpNGs4TUY0NmNvTDdidmhOdGh3NFBhUU9QMU52T0hwbm5NZnl0Q29YMDBOeDNWbno5WGxIckc1dVFYVlN4S0toWnoxLWxvNNIBckFVX3lxTFB0WE1hdGI3TzhkUHJYSnVxWjRJbVZ6WGZ3cVdkdTRUbV9rLUlNNTdQM0VVSC1jS2tTczREakozbjlENl9GellKbENxWTZsVWc2Q3RaSjdyM1dCOGpyQlMxc2wwSXJDVDVIX2lrcURNcW5DQQ?oc=5"
+  },
+  {
+   "title": "하나은행, 퇴직연금사업자 평가 은행권 1위…4년 연속 고용노동부장관상 수상",
+   "source": "폴리뉴스 Polinews",
+   "date": "12.02 17:18",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0TVJtWWdWV2JicWl0RUk1dHA4RnByTHlwUktIMjltbUxLRVJZaTR4aTc3RXh4aEY2YXNOQU1KVWlmVlJzVTFSVkR0b1M2RHNva0xrTFhYbTIxdWgxZFltODEzSUVSdVoxVnVsWERn?oc=5"
   },
   {
    "title": "신한은행, AI 음성봇 기반 퇴직연금 상담 확대…상품 변경 시뮬레이션 제공",
@@ -41,12 +71,6 @@
    "source": "뉴스투데이",
    "date": "12.02 16:58",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5Zi1tQU9ZRjBEcXp6bVZZd1FfUEpsbmpkQVhQZlBoM1QzUVVnZVdtWHVUbUw0NzRpMlNHOVZ2SWtIekZWUTEtVWx3X3diVmpKbU5ZNXJpNnpURk5NVkE?oc=5"
-  },
-  {
-   "title": "교보생명·하나은행·NH투자증권, 퇴직연금 업권별 우수사업자 선정…종합평가 상위 8곳 발표",
-   "source": "알파경제",
-   "date": "12.02 16:56",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11SXlkY3VlZW51YjVkMnoteElRcVdkWFVBWThDRUJBNzJEZHlNZC14UmVsTjh0QVBGVVZJR0xIRFNmUEN3N1hOVHRiNkg2RDdISTVERkhBbU41VFRqc2ZlY1VNUmMybkVYcWJOd1BR?oc=5"
   },
   {
    "title": "퇴직연금 상담도 AI에게…신한은행, 음성봇 서비스 확대",
@@ -112,7 +136,7 @@
    "title": "신한은행, AI 음성봇 퇴직연금 상담 확대…상품 조회·변경까지 지원",
    "source": "더팩트",
    "date": "12.02 15:41",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaUC16bGxNV3VZQndicUIzM003LXlRQ1pZbGx3UzFoWUhDV1UzNG9ZSmY5WWxHREJkejR4NXpmM3YyclUxT2dHTlNKY2RoUHJqRjQwetIBVEFVX3lxTFBaUC16bGxNV3VZQndicUIzM003LXlRQ1pZbGx3UzFoWUhDV1UzNG9ZSmY5WWxHREJkejR4NXpmM3YyclUxT2dHTlNKY2RoUHJqRjQweg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iWTRwZWVvNUlhSUV0dWI1dmR0ZXZDQ0FIeFNSOEdteEZLbTI0eDRSSG1UUmNPdjZ5Q2QtUmFSbnhuSC1aT3p5Qm11YzZ2M1lOR2haU0hnUXdLd9IBVEFVX3lxTFBaUC16bGxNV3VZQndicUIzM003LXlRQ1pZbGx3UzFoWUhDV1UzNG9ZSmY5WWxHREJkejR4NXpmM3YyclUxT2dHTlNKY2RoUHJqRjQweg?oc=5"
   },
   {
    "title": "NH투자증권, 3년 연속 퇴직연금 우수사업자 선정",
@@ -123,20 +147,14 @@
   {
    "title": "하나은행, 퇴직연금사업자 평가 4년 연속 우수…은행권 유일",
    "source": "파이낸셜투데이",
-   "date": "12.02 15:25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xcnFsZ1RFdkNuT0RlNU5lZGp1QXVERHRZZXdaMUFfZWpaYkVWVVhNbS1vM3VPNUY5TUxiTFExTkh6ZG5rRE5SazBlZWdoWTE2Q2g0b0RCNjBsSE41bUhTcXpHNDZ1UHFiU2owR0NB0gFuQVVfeXFMT3FycWxnVEV2Q25PRGU1TmVkanVBdUREdFlld1oxQV9lalpiRVZVWE1tLW8zdU81RjlNTGJMUTFOSHpkbmtETlJrMGVlZ2hZMTZDaDRvREI2MGxITjVtSFNxekc0NnVQcWJTajBHQ0E?oc=5"
+   "date": "12.02 15:22",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SOXhtR2VmaC10cFozaXBCWExzUXcyOHpqWTR0M2hqNnE2UW9vOTg3NXFtX3VlUHZGcFFldFZKS3M0QmNhTmFpNDRhdmEzT0MyMEdQMS1xSUtTVFRuM1lLdVdYSlZncDliT0HSAW5BVV95cUxPcXJxbGdURXZDbk9EZTVOZWRqdUF1RER0WWV3WjFBX2VqWmJFVlVYTW0tbzN1TzVGOU1MYkxRMU5IemRua0ROUmswZWVnaFkxNkNoNG9EQjYwbEhONW1IU3F6RzQ2dVBxYlNqMEdDQQ?oc=5"
   },
   {
    "title": "NH투자證, 퇴직연금 경쟁력 3년 연속 ‘우수’",
    "source": "스트레이트뉴스",
-   "date": "12.02 15:23",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uUE04M3gyZXBPUFlZTXpZaVZITmxOY203TzA5SmhqX0ZCd3gtQTZvTHRKdzktU0I0YlU2Nmd3NkpYZWdpcFZiRFVhcEIwSjZOMGFCVkd1c1RQYkhKazRfa3doWnBud2p5SEdEczNfM1p2X291MEhj0gF3QVVfeXFMT25QTTgzeDJlcE9QWVlNellpVkhObE5jbTdPMDlKaGpfRkJ3eC1BNm9MdEp3OS1TQjRiVTY2Z3c2SlhlZ2lwVmJEVWFwQjBKNk4wYUJWR3VzVFBiSEprNF9rd2hacG53anlIR0RzM18zWnZfb3UwSGM?oc=5"
-  },
-  {
-   "title": "하나은행, 은행권 최초 4년 연속 퇴직연금 장관상",
-   "source": "한스경제",
-   "date": "12.02 15:10",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11QVhUVk8yR1plR0FnX2ZyMUNNTkUwdzA3cy1tejJnNkNJS3ZWTkxRUlFWZFBEVHFHLU8yWlFkNjczS1pVMVZtbE5JbzltNnkya2NVUi05Mld3VHVmanZrM1Q0OEFYZl9SX00w0gFvQVVfeXFMTm16UTZ4RVY1NnAydFY2dTU5ZzFkS3JjTzRaTWZEZzJnT0hCdVJva1JDZEZaTTNYVlpMb29EVGtUNE90WFZlTFE0clB0WHpQY2V6SEhWMjQwelBDOEZOdDNjWUdfVHBNTEZVUGRvVlRR?oc=5"
+   "date": "12.02 15:17",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HbUpnLUxpQVdINGh1eEZXUDMtOFMxUldJclVKOUhvUzNJQmlVTEo0VkxlcDZROG5yZDBnQ0YzeDdVMXJYQTRhc01pQ09JS1M0X0VSenNxSzEzQU5QV2xOX2llX3MtZFNnbS04YVdvamUwMlHSAXdBVV95cUxPblBNODN4MmVwT1BZWU16WWlWSE5sTmNtN08wOUpoal9GQnd4LUE2b0x0Snc5LVNCNGJVNjZndzZKWGVnaXBWYkRVYXBCMEo2TjBhQlZHdXNUUGJISms0X2t3aFpwbndqeUhHRHMzXzNadl9vdTBIYw?oc=5"
   },
   {
    "title": "신한은행, AI 음성봇 활용 퇴직연금 맞춤형 상담 서비스 확대",
@@ -169,18 +187,6 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJldzQzX2xVZVI5NEl3TV9DZnJiU096aEswZFMtUktqbXhxNzZSNHdUSlRzWEVIUk05MnlWSjNBenczdGkzVGlrbEdLQ3hMeUYxLW5MZWFoY3kzc2xmQXFUNWk5Q0h0TG5NNHhiRUlwV0JqRHhMdzVxNmdMVFBSNw?oc=5"
   },
   {
-   "title": "신한은행, AI 음성봇 퇴직연금 상담 확대…차별화 전략은?",
-   "source": "초이스경제",
-   "date": "12.02 14:47",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96UnA4SlVNa2JiSk92VEJ4elJudkt5MHh1Y2s1YUlVWk5MaGx6YkdmdXdYanQxTTlwQWdha1dNaGd2VTAtdVJ3N3JON1lfYTVkUy1SdmwwM3NfaG9aTDVxeHgzS19GMlpFQ01ldkFJRUVhMkXSAXNBVV95cUxPelJwOEpVTWtiYkpPdlRCeHpSbnZLeTB4dWNrNWFJVVpOTGhsemJHZnV3WGp0MU05cEFnYWtXTWhndlUwLXVSdzdyTjdZX2E1ZFMtUnZsMDNzX2hvWkw1cXh4M0tfRjJaRUNNZXZBSUVFYTJF?oc=5"
-  },
-  {
-   "title": "하나은행, 4년 연속 퇴직연금 우수사업자 고용노동부장관상",
-   "source": "www.ebn.co.kr",
-   "date": "12.02 14:39",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42eElib0xOcnpkN19BV3piLXB4dHJXVUV2N2NBMHNBV3F1QmRxVWVLVUE0ZUN1VWlUQXkzcUF2VWxtUERTY3ZyNEFyMGtBSzF1TlBYTmd3cFB0VzhoUFhuTWoySVZjSGN4?oc=5"
-  },
-  {
    "title": "461억 돌려줬는데 더 쌓였다…잠자는 퇴직연금 1710억",
    "source": "시사통신",
    "date": "12.02 14:32",
@@ -199,22 +205,16 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fa3B0ejJ4Sl9Ic2ppNWYwbUJGRTRyLUxFNkN0Wl9FLUxPbmlITG1SUGhCN25UYjVDTVA4QUdvWFlPX0xlaXlIajBTVWh4N2JVUk9xVVU4aW8yLVBFdk0zQ0NVV2R0clpBUFRLclZ3dl9jZTQ?oc=5"
   },
   {
-   "title": "신한은행, AI 음성봇 활용 퇴직연금 자산관리 서비스 강화",
-   "source": "뉴스퀘스트",
-   "date": "12.02 14:06",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81a0d1Z2w3aFFyUTZsSFlNZWJ6N3VnVGtudE1qMk8zbk00aUFQXy1ZVXFjQzdMTlJ2TFhoQmdVajRtNUJIN2Z2SDYxS1J6NlA5YURsejV5TXJUTmt0U2E0MkZWQTJucFJyVFBBQlZCdw?oc=5"
+   "title": "교보생명·하나은행·NH투자증권 퇴직연금 우수상…아이엠증권 특별상",
+   "source": "글로벌에픽",
+   "date": "12.02 13:59",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBia2pGbUVUSmtIcl8tUGxNcEpHam9UM056Z0NMZ1gxZmpQaVM3cHFhcjRaWC1KWTBReFdUcHEwN25WVllXMU5RaVRrWVFEVzFkeW9qWlROYXdIa19qek1ranVYNTM0MmVJVnpnNW1fZGdhdzMyTEdiTEVDUnI?oc=5"
   },
   {
    "title": "고용노동부, 객관적인 평가로 퇴직연금사업자의 역량을 높이고, 퇴직연금의 신뢰를 더하겠습니다.",
    "source": "OTN뉴스",
    "date": "12.02 13:54",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vVzNzemJrX3FLOWVaemhSTWJhcUNVcm9IYm12ejZzVGlOQmp4NVRtc25BdmZFZ2hNUmgtRXpyQkphbjh5SFRWbHJWR2pZNGwtb2ZqRWVfZE5ja19rNUJHdDcwZEJIbFh4?oc=5"
-  },
-  {
-   "title": "“내 퇴직연금에 뭐 들었지?”…신한은행 AI 음성봇에 물어보세요",
-   "source": "The PR 더피알",
-   "date": "12.02 13:53",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsT1BQUFM2SUh2OGY4UlR2ZFZWckQ1M1Vqc2RoWVRrX0hCQ3J5RlpGbTFqcGhCTmEwd0dSVzBEMjZwckNDRWRROHEtN0FZdEZwU1JRbnhJcVBvYzdnMFRHN3RHTmVQR0RCTEHSAW5BVV95cUxQMUloR054b3M3OTFVbVFtS0pVZjluQWNJVWJjb0hqMjhTdV9PUHQ2aWdDa2tuV1p6STY4UlZDM2pGNEY2dU5Bb29BbUpxLWFLQlpBUlpLSHFQZTJhSUpPMWVseHRUY3Jwc3piYlZxUQ?oc=5"
   },
   {
    "title": "신한은행, AI 음성봇으로 퇴직연금·ISA 상담 서비스 강화",
@@ -229,22 +229,16 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KX3JwbExCdXhvV3kwOGVONXZqWmtLd3FGT3FoOWhPNEtuc3pnWFVrMVZSdmw4UWZjSmtQQjBZdy1tWUdBUkh0eUZweXEwRVpDUGRUazN1dFVCbmcybjhZ?oc=5"
   },
   {
-   "title": "신한은행, 퇴직연금 AI 음성봇 확대…연말·연초 리밸런싱 수요 정조준",
-   "source": "글로벌에픽",
-   "date": "12.02 13:45",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XZlNGWkY3MjFtRkh2S01xNlc0d09RZVN3d2pnYXdNbkc0aVNmcFV0QkN0RXBkdVVodzRZWTRQaGFCWEtITkZoVWFIM1JnS3pTNnpnSHY3bDZFeTRJYWJTMG1zVWUtZ0M1c0tidmhoWGFtMG5kblBRT28xcHA?oc=5"
+   "title": "하나은행, 4년 연속 퇴직연금사업자 평가에서 고용노동부장관상 표창",
+   "source": "뉴스락",
+   "date": "12.02 13:40",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXSk8tZGtZZXhWS0dyR21nMjNxYmFzSC1rTl9pc2NqRldWSEdQRnBEYThFai1aR0J6aE5HV3JrekVBbHZvRGJyU0dNS1Zrd1pSSWNBVGQ1T280R1IwRTdfakNqZVQ5Mkkzd25wbg?oc=5"
   },
   {
-   "title": "하나은행, 은행권 첫 4년 연속 퇴직연금 우수사업자 뽑혀…AI 지원 '호평'",
-   "source": "초이스경제",
-   "date": "12.02 13:43",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HWHQ3UGFodGRRX3NKbFp2TVBnNFl3a3A5QTdNZ0QwOVpydXZfSDJ2UWVPU2EyU1ZWcDhLS0lUdWVhTUdNQzY2NThGcEdIMHBZaTUxRURfRlAxWVdKVWxRUTUzWnVESER6Wl9acjY1ZVrSAXNBVV95cUxNRVFpSVlzQ3czQ1Jsc1Qxb2dzOFlDUzZjRHdDV1dFbFFRNm1XenRYUUVhZnhleDdrZktOcWlkVi1HbTZqSjFRUnpsUmZfZC1zNUR5Sk1vR1JiVVdsalJ3UUc5Z2lzbGxVanY3Ny04ZUZKbUd3?oc=5"
-  },
-  {
-   "title": "하나은행, 퇴직연금사업자 평가에서 고용노동부장관상 수상",
-   "source": "CNB뉴스",
-   "date": "12.02 13:31",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93NTNsSmJjYk1nbnJFd0NlLWJObGlvTWVlOU1DVkE2WDhfWHdTbnRVZlJRZ2RucGxGNXowS2dBMFZSS1NQMVhxQXl3UC1GUGk5QU1QZWRhWEFBQWVrSHpLZkRaenpPeTVvbkZz?oc=5"
+   "title": "하나은행, 퇴직연금 평가 4년 연속 우수사업자 … 은행권 1위",
+   "source": "워크투데이",
+   "date": "12.02 13:16",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4UnJYNVo4T09GUFYxUHUtQ0VrbXBnUHlaNUJLRnczemhCalFqSmZsWHJkR3dYWTdEemJwYVh5VzFRcTE3djZZU0hlTjFzajVUTEtEUTlmSGxBTzQxaEpGZ3FwaFJHbnUzR3JpZQ?oc=5"
   },
   {
    "title": "하나은행, 퇴직연금사업자 평가 4년 연속 우수사업자 선정",
@@ -277,12 +271,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbjhfRXItN0w1UC1JbDB5bzMzVF9rZmJiV0dxZXdtcVhodG1GVE9RSVptZUZWSjVMX2tSdkRBUzJ4cVhoZXNmOE52V0gtZzNxcDgxb2hzZlhEdw?oc=5"
   },
   {
-   "title": "교보생명·미래에셋증권 등 8곳, 우수 퇴직연금사업자 선정…비결은?",
-   "source": "초이스경제",
-   "date": "12.02 11:49",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRaXk0Y2tXQkxDLUUxbnF1UGlUTE5TTW41aHMzYmdQbGVDczRTQVMtXzI2dm5yMURzX2ZNOFF5OEZITFROZnZzU2J3QlpNenpUQnFLNmw5NENKOFpnZk1xYkEtY0hZNkVhaEZhZGtmMG3SAXNBVV95cUxQUEZCMWZmNWJPT3J1NVpjZ1RxaldWQTVHUHJiNmtTc0dKWFpJd1l6dWN4anhBal81Yl9XVm9JbHlOTEpGZGZQc2NTMWJySkxwZWZ6VC1rbEhFcVNEelUxR19DSk1MV05HWm5ybkhlTWVyc3I0?oc=5"
-  },
-  {
    "title": "퇴직연금 우수사업자에 교보생명·하나은행·NH증권·아이엠증권",
    "source": "연합뉴스",
    "date": "12.02 11:30",
@@ -292,7 +280,7 @@
    "title": "퇴직연금 운용·수익률 따져보니…교보생명·하나은행 등 상위권",
    "source": "머니투데이",
    "date": "12.02 11:30",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Dbmd1Yk5qV1MxRlhqS0VzTFBiWXRaLVRvU2dzOGpiVGpDU01jU0JpVUJsZzVpWmlnU2g2OW1nb1lJVzdQeU5IZS1sdkxydXI4c19yTTRfOWZJQ3dHaDNFaXlwT2lwY2VYbldFcWc1UXrSAXBBVV95cUxPQ25ndWJOaldTMUZYaktFc0xQYll0Wi1Ub1NnczhqYlRqQ1NNY1NCaVVCbGc1aVppZ1NoNjltZ29ZSVc3UHlOSGUtbHZMcnVyOHNfck00XzlmSUN3R2gzRWl5cE9pcGNlWG5XRXFnNVF6?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vT3RmU0pYWmtieHo2VEVNeGdIdzJtd3MzbE1ESmJRczZhbHVNMXlKNEV6Nms1WmFrc0UtRlFPdnNIc1RudG5DSmktU1lrOVRVVWlsQkZYYjlUMWRLZEZlNFU5eTB0dEwtajc00gFwQVVfeXFMT0NuZ3ViTmpXUzFGWGpLRXNMUGJZdFotVG9TZ3M4amJUakNTTWNTQmlVQmxnNWlaaWdTaDY5bWdvWUlXN1B5TkhlLWx2THJ1cjhzX3JNNF85ZklDd0doM0VpeXBPaXBjZVhuV0VxZzVReg?oc=5"
   },
   {
    "title": "퇴직연금 고객 쟁탈전..은행은 수수료 인하, 인뱅은 시장 진입",
@@ -317,12 +305,6 @@
    "source": "아웃소싱타임스",
    "date": "12.02 09:51",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpSU42OHVrU3NKLUJMYWFWR0poR0xvVEtSQ2RtS2RaaFF0NUVEblppREloeWppZktkU2ZQZGZRNjJoUThDckJIcEU0OTlLc1k3ZXlCVTE4MnhRMVJ6bXpzQmp0VmhiNDlZampHQU12QnZ2dw?oc=5"
-  },
-  {
-   "title": "\"우리가 낸 돈으로\" 국민연금 '입김' 더 세질라...재계 우려하는 이유",
-   "source": "머니투데이",
-   "date": "12.02 09:49",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53TDlUcU93VER3TmxidWtsTXZCa3FIcGp1TXMzanBaaVgxTGRFY19yRTB3cWNGbVUzbEJub0toT3BpcmVBSlZCWk12LVhIcU5ZSkRTSDhuWC1acjBYR3BUQzZyVjRLb19NMnByc9IBckFVX3lxTE40cVVtcjdOb3I2OHlfdDdCRXlhSElaNjhwU0M3UURxRUN5bnVvSGJlSnR4bHB0R0xzSTU5Y0ZQM0U3YkVYQk9zS2xYOVN4RkhfWkF2UUhRR2g3VFpHQVNmSHFXeDdQWGg5Z2lHblJBcWd3dw?oc=5"
   },
   {
    "title": "10년 만기 퇴직연금 내놓은 삼성화재…장기자금 유치 나선다",
@@ -453,7 +435,7 @@
  "retire": [
   {
    "company": "NH농협은행",
-   "count": 4,
+   "count": 5,
    "people": "",
    "latest": {
     "title": "농협은행, 40세 이상 명예퇴직 받는다",
@@ -475,6 +457,12 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUcUpCa0MxemZjWmM3b3QzcFlrSDRuamdmS2FtZ2E4aXE3cjNEUVNNd3dsLXVvYV9xR2dERGRfOS1relBQcmNYX3NGRXpJWlBBWEhnal8tSGFBMnpTRG1ydnRmNlBVTWJpN0E?oc=5"
     },
     {
+     "title": "은행권 연말 칼바람 시작되나...농협은행, 10년 근속·40세 이상 직원 대상 명예퇴직 신청",
+     "source": "생생비즈플러스",
+     "date": "11.24 14:01",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZURxZUdWOHE4SENZWm54bmlkMzJCeUhDa1pkb0FtdzlSNGE2Z215RjRJQW5hdUV4NDlsUXhDYXhQaFo1UUg1QVp2OXo0LVBLN3h6ZmRXd1ZHQk5yOUk2RzFuMS05WmE5c3Jtdw?oc=5"
+    },
+    {
      "title": "“최대 40개월치 임금 준다”…농협은행, 40세부터 희망퇴직",
      "source": "디지털데일리",
      "date": "11.20 17:00",
@@ -484,7 +472,7 @@
   },
   {
    "company": "롯데",
-   "count": 2,
+   "count": 4,
    "people": "",
    "latest": {
     "title": "롯데손보 정상화 칼 빼든 신한금융…내달 희망퇴직·중장기 인력 30% 감축 전망",
@@ -498,12 +486,36 @@
      "source": "서울경제",
      "date": "11.29 15:32",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpLVVQSWVfa3ZXNHhRN1JJR2F5NlhFcnVXR25tYXREYm5kNG85dzVwUE0tTVZCUTZCT3A0cXU2ZFNrZUFIYlltN3NQUU5WUW1GSUHSAVNBVV95cUxQLVl3UWlHSGoxbDRRSklTa1FVaFN0YW1WRHpqWW5vbURVWkg5NjI0OGZkZVJvbzRkSEt5bmV5Nm1ObTNoaE1ZWWVWS04wOW52RnZ3RQ?oc=5"
+    },
+    {
+     "title": "[단독] \"조직 재정비 통한 효율화 제고\"...롯데손보, 희망퇴직 등 인력감축 추진",
+     "source": "청년일보",
+     "date": "11.29 08:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OWUF0emhWTzZfVnJ3azQ2NFphUlN5aEN2cHpHZTQxekQ1M1lsb3dBSzZNSWxzbVM0dUpNR3RLa19sZUVZOUFNVFJOR0FIZG9uZ0Fzd2FPckpBT2JnYkJTcGV1TXNzeGM?oc=5"
+    },
+    {
+     "title": "롯데쇼핑, 백화점 호실적에 이자보상배율 개선…4분기 금리·희망퇴직 비용은 '변수'",
+     "source": "청년일보",
+     "date": "11.19 17:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83djlTTlBKSnFTZ0pmTEFfOXlVdkFsLXZsYncyNExMdzRHRnN2cnZQZng0TElSdUhja2RmM2kzaVpiUUNGVFlveTFDbWFQYzFpM25pMXU3ZHFXY3JnZDV1YUhQdmNxWDg?oc=5"
     }
    ]
   },
   {
+   "company": "우리은행",
+   "count": 1,
+   "people": "",
+   "latest": {
+    "title": "[단독] 우리은행 정진완 2기 닻 올렸다...희망퇴직·정기인사 착수",
+    "source": "중앙이코노미뉴스",
+    "date": "12.01 15:19",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oS0ZpZDNZZ0JGbjVkTTRGMnZ2LUNBY0RjY3d2dzhReUtfZ3g1dzFJbW1NNXRIVDZTc0lFWUNlckhKaDdwZkN0VGFHcnZfNmxTMFlCM2NOcEphdGhVdUlFVUtjMFpTUVViZFBzQXVtYmxtZw?oc=5"
+   },
+   "articles": []
+  },
+  {
    "company": "기타 기업",
-   "count": 37,
+   "count": 46,
    "people": "",
    "latest": {
     "title": "70년대생 행장에 86년생 희망퇴직…금융권 세대교체 ‘가속’",
@@ -545,8 +557,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-02 18:28",
- "news_updated": "2026-12-02 18:28",
- "bids_updated": "2026-12-02 18:28",
- "updated": "2026-12-02 18:28"
+ "retire_updated": "2026-12-02 20:44",
+ "news_updated": "2026-12-02 20:44",
+ "bids_updated": "2026-12-02 20:44",
+ "updated": "2026-12-02 20:44"
 }
