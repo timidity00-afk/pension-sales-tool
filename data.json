@@ -1,34 +1,202 @@
 {
  "news": [
   {
+   "title": "[증권 & Now] NH투자증권, 퇴직연금 우수사업자 3년 연속 선정 등",
+   "source": "www.ebn.co.kr",
+   "date": "12.02 15:51",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40Z0Q3T3AzSHd5UGlENFlCN0huMk9kOUhUUGZ6RnNUcWxZSkZhTmlFSDJkV0ZCSGMtQVRobjh1eUhHYzNWdW5aRjVBSTBVUXFQS2hCV0FPTDRjeVBqSUhnZDg2MXgteTk0?oc=5"
+  },
+  {
+   "title": "“3년 연속 퇴직연금 우수사업자 선정”…NH투자증권, 고용노동부장관상 수상",
+   "source": "디지털데일리",
+   "date": "12.02 15:46",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CYmdYelJlLUR5MklSOUJ0eDdZSGs0UjlHTWg0eHZnbktHVDJtUXRzdTBJTGdLejhsRmxNVHV0U2N4b2FnbUl4S3JMbUVSQW1QLTRYVnJEcW5EQlp2WW41a0VHZ24?oc=5"
+  },
+  {
+   "title": "NH투자증권, 퇴직연금 우수사업자 3년 연속 선정…증권업계 유일",
+   "source": "뉴스핌",
+   "date": "12.02 15:43",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wVDA4ZkFSQnFfbXcybE1PWmc2dWpxdjRxbFEwQW1fV2NlYWEtX1RCakdZTDNTTUxjZWFKYWJLdHZEUWlqcDAtZmMwXzFqLURTdk9RVDdPSndHQWhF?oc=5"
+  },
+  {
+   "title": "신한은행, 퇴직연금 상품 조회·변경 상담에 AI 음성봇 활용",
+   "source": "열린뉴스통신",
+   "date": "12.02 15:42",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRlp1ZEhfeS1yZWlKa0FLY1B0VV9EdTE2TTdKRDlIUXVjSTBzWW5hNC1DUW1GMmREVWFqajVRZ0oxSFNnblA5QjJkeU9sQmxuU0l1LUk0NnJuaVgxN3Noa2RrVDg3dw?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇 퇴직연금 상담 확대…상품 조회·변경까지 지원",
+   "source": "더팩트",
+   "date": "12.02 15:41",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iWTRwZWVvNUlhSUV0dWI1dmR0ZXZDQ0FIeFNSOEdteEZLbTI0eDRSSG1UUmNPdjZ5Q2QtUmFSbnhuSC1aT3p5Qm11YzZ2M1lOR2haU0hnUXdLd9IBVEFVX3lxTFBaUC16bGxNV3VZQndicUIzM003LXlRQ1pZbGx3UzFoWUhDV1UzNG9ZSmY5WWxHREJkejR4NXpmM3YyclUxT2dHTlNKY2RoUHJqRjQweg?oc=5"
+  },
+  {
+   "title": "NH투자증권, 3년 연속 퇴직연금 우수사업자 선정",
+   "source": "뉴시스",
+   "date": "12.02 15:26",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tWi11a2hVaS1PUnVpOTdQN2ZsUlZVQ1NXLWtDUmxDNGJFVGlaQ1lobzZOZHNCcnRNNmMyM01oa0VZWmJuLS1kYTJMWndqTTlaOG44VnE4OUNhWVBKbGVJatIBeEFVX3lxTE83Q0h6TGx0OU1hUDdhMzAzMHJjYjU1eDZiN0dWS1ExZTJhRHYzb3hPNW91ZWExcWo1UlJTcTd6cmJvOXlxMXVMd3hqS0o5dkY4RjQtOE83WVB0eV9xbFVuMVlaNlVyR0JhdS1CTDVOaGdoR1J3QkVZWg?oc=5"
+  },
+  {
+   "title": "하나은행, 4년 연속 퇴직연금사업자 평가 '우수'…고용부장관상",
+   "source": "아시아경제",
+   "date": "12.02 15:22",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlM3VvVVlyd0hkRnlXSkRnMGtVYkVJZDlxOC1KS3hnZnlVUVgwaUZ5LU5BWXRIVGlJVU53YldHa2tQLUVYVlZmdEdhR1ZUb2gyaU5FVFd3cDgtOS1FcmlDTmdFaDV3bFdIa0RN?oc=5"
+  },
+  {
+   "title": "하나은행, 퇴직연금사업자 평가 4년 연속 우수…은행권 유일",
+   "source": "파이낸셜투데이",
+   "date": "12.02 15:22",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SOXhtR2VmaC10cFozaXBCWExzUXcyOHpqWTR0M2hqNnE2UW9vOTg3NXFtX3VlUHZGcFFldFZKS3M0QmNhTmFpNDRhdmEzT0MyMEdQMS1xSUtTVFRuM1lLdVdYSlZncDliT0HSAW5BVV95cUxPcXJxbGdURXZDbk9EZTVOZWRqdUF1RER0WWV3WjFBX2VqWmJFVlVYTW0tbzN1TzVGOU1MYkxRMU5IemRua0ROUmswZWVnaFkxNkNoNG9EQjYwbEhONW1IU3F6RzQ2dVBxYlNqMEdDQQ?oc=5"
+  },
+  {
+   "title": "NH투자證, 퇴직연금 경쟁력 3년 연속 ‘우수’",
+   "source": "스트레이트뉴스",
+   "date": "12.02 15:17",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HbUpnLUxpQVdINGh1eEZXUDMtOFMxUldJclVKOUhvUzNJQmlVTEo0VkxlcDZROG5yZDBnQ0YzeDdVMXJYQTRhc01pQ09JS1M0X0VSenNxSzEzQU5QV2xOX2llX3MtZFNnbS04YVdvamUwMlHSAXdBVV95cUxPblBNODN4MmVwT1BZWU16WWlWSE5sTmNtN08wOUpoal9GQnd4LUE2b0x0Snc5LVNCNGJVNjZndzZKWGVnaXBWYkRVYXBCMEo2TjBhQlZHdXNUUGJISms0X2t3aFpwbndqeUhHRHMzXzNadl9vdTBIYw?oc=5"
+  },
+  {
+   "title": "하나은행, 은행권 최초 4년 연속 퇴직연금 장관상",
+   "source": "한스경제",
+   "date": "12.02 15:12",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5telE2eEVWNTZwMnRWNnU1OWcxZEtyY080Wk1mRGcyZ09IQnVSb2tSQ2RGWk0zWFZaTG9vRFRrVDRPdFhWZUxRNHJQdFh6UGNlekhIVjI0MHpQQzhGTnQzY1lHX1RwTUxGVVBkb1ZUUdIBb0FVX3lxTE5telE2eEVWNTZwMnRWNnU1OWcxZEtyY080Wk1mRGcyZ09IQnVSb2tSQ2RGWk0zWFZaTG9vRFRrVDRPdFhWZUxRNHJQdFh6UGNlekhIVjI0MHpQQzhGTnQzY1lHX1RwTUxGVVBkb1ZUUQ?oc=5"
+  },
+  {
+   "title": "하나은행, 퇴직연금 평가서 은행권 1위…4년 연속 장관상",
+   "source": "미래경제",
+   "date": "12.02 15:12",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWWREeEMtck1tY1psN0tmVzk5eXdxb1hwcHdkUXdQZW5RcDJxSnQxVGtHREFoLUNUTFh1NlUyTG1LRFZmdTBfdUJKR1lYT1d1QVJTaVJtYUZEYUM1dWVXMjlSOERKa0xzMWo3eQ?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇 활용 퇴직연금 맞춤형 상담 서비스 확대",
+   "source": "오피니언뉴스",
+   "date": "12.02 15:05",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JYU91WGc2UHhDTzJmMlROcFc0ZVJlR1N6dlg0T1p1bXpWRGJvQTJiN2FaUW56RkJMaEhaRktWd3JRclR0VjY3eER6WmRkeEF4R1hNQ0l3RklwRFN4aE92cjJVaTg5THZWUVhFc0xSaElTZw?oc=5"
+  },
+  {
+   "title": "은행권 최초 ‘4년 연속’ 왕좌… 하나은행, 퇴직연금 평가서 장관상 거머쥐었다",
+   "source": "스마트경제",
+   "date": "12.02 15:03",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45QlFUaDFwRFNUUGJ6Ny0xUjZ3M0NjR2Y3TFRhZGd6RjBQYWdlZFo0azh6SDVfVm9VSklvYllfZnNPUFhCQmFma0hwWURwUThOR0hXSnRCdWtsejk2VWdYZ25SVHNUbmVzQS1ILUtmYW4?oc=5"
+  },
+  {
+   "title": "“퇴직연금 갈아타기, 이제 전화 한 통이면 끝”… 신한은행, AI 음성봇 서비스 전면 확장",
+   "source": "스마트경제",
+   "date": "12.02 15:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kUDJEUUdfdzZ5OHB1NzFBYVZKRnFidS15Z055eTloWXBFYmJHZXF6RVJzaEY2MGdtSkVHaGNhajZLd3p3ODlQY3Bnc0Jmb3lUYXN2QmVoWjR0T1lmNV9xaXdHUUp0aXNBdXF2akVPbmY?oc=5"
+  },
+  {
+   "title": "퇴직연금사업자 39곳 평가…교보생명·하나은행·NH투자증권 우수상",
+   "source": "뉴스후플러스",
+   "date": "12.02 14:58",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DWTJKcjRodDV1TjJ6ZXV5aTBaeHFpQTJ5dDQ2WTNpeE1SYlB0X3Z0OURGNG1TYXFCYlhocFRsTGQxN2N4Sm1GenhiQzFBSkhRQlRONHlBNlNOVFhqamEwcmNoa2lsQTZmck05eERR?oc=5"
+  },
+  {
+   "title": "NH투자증권, 고용부장관상 수상…3년 연속 퇴직연금 우수사업자",
+   "source": "이데일리",
+   "date": "12.02 14:51",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJldzQzX2xVZVI5NEl3TV9DZnJiU096aEswZFMtUktqbXhxNzZSNHdUSlRzWEVIUk05MnlWSjNBenczdGkzVGlrbEdLQ3hMeUYxLW5MZWFoY3kzc2xmQXFUNWk5Q0h0TG5NNHhiRUlwV0JqRHhMdzVxNmdMVFBSNw?oc=5"
+  },
+  {
+   "title": "461억 돌려줬는데 더 쌓였다…잠자는 퇴직연금 1710억",
+   "source": "시사통신",
+   "date": "12.02 14:32",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XaVRIMGFkUjBGMXVJczZtY2YwWmVFdnBnNGJVLU5GOU5RNXdHTFNST1U1WFRGMXJFME5ZZnJQcFVib2hPWHhQdlU5aklRT29lbDhaWWJXWkRJTk9LdVA2akpJUS1GNmvSAWtBVV95cUxPX2FWeWZ3NnBiVlplWlFMM0JQNUxsSkVLOGl2VVVIYlR0RzFodHhPZFdjMThuR3dDdkt5cGRDVmNMNTdmaW5pT1BVeGo5Nm1DX3d0OHAyU0NDc0pURFZ2blp3WVlJQnlYbG5tMA?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇 퇴직연금 자산관리 확대",
+   "source": "국제뉴스",
+   "date": "12.02 14:27",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1aGpaU005ck1wS1FRbWRwSmx4SENvbURLOXRKT0hTMHJNSE8wNXJ3aWNBMWkySDg0MGwwNDR0a0ZIZWRpV2VxWS1pVF82YlVCcjhYdXhna052eTlKSTEtTzU2SkZSTC1jT3JsN0JR?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇으로 퇴직연금 상품 변경 상담",
+   "source": "Chosunbiz",
+   "date": "12.02 14:26",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0VEYm8yT01pWTA4bl9jMk1LcWdfb0x4SWwySnhTdFBoY0RwbUJ2dldIaDdiaGd6TDF3dFp1cUZQaUdQZ2ZXVkozRmoyamRGWVc3S2VMYWN5Xzl0OXdsaFBYc25pVzNXQk44Ry12b0l5STJWTE4tT1gzNEFQbkhPYtIBlAFBVV95cUxNUmd6WWttRXNOR0FYLVJUeTYtWkZRY1Y1TFZ4emk0bDBpSnVpVkgyclMtTTEtLXhYTEZtbUFIZmUzMFd2NFM5NEZ1SXpva1VMbS1NdUItdkQ5eUN1Mkh2cVFpLVp0MnBmYWpjcGFYekNld21iQlJ0MHJLSVlNMHM4THlhMlVhWVp4enQyOEVDNWxXQUdK?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇 퇴직연금 상담 확대…차별화 전략은?",
+   "source": "초이스경제",
+   "date": "12.02 14:10",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QVDFERjFVWlpuMnBZOHJoR05RRGlpRUFfRGQ1SnhiaXNaeW1qbFNUTWwzLURUdFlpN1d5NGJUeWNhV1BZNTJjWDVoNzRLc1ZlMEh4Mi1idFlDeEdvUTgxYjkzUUE3ZEd4V185dmF6VWzSAXNBVV95cUxPelJwOEpVTWtiYkpPdlRCeHpSbnZLeTB4dWNrNWFJVVpOTGhsemJHZnV3WGp0MU05cEFnYWtXTWhndlUwLXVSdzdyTjdZX2E1ZFMtUnZsMDNzX2hvWkw1cXh4M0tfRjJaRUNNZXZBSUVFYTJF?oc=5"
+  },
+  {
+   "title": "하나은행·NH투자증권·교보생명, 퇴직연금 우수사업자 선정",
+   "source": "소비자가 만드는 신문",
+   "date": "12.02 14:07",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fa3B0ejJ4Sl9Ic2ppNWYwbUJGRTRyLUxFNkN0Wl9FLUxPbmlITG1SUGhCN25UYjVDTVA4QUdvWFlPX0xlaXlIajBTVWh4N2JVUk9xVVU4aW8yLVBFdk0zQ0NVV2R0clpBUFRLclZ3dl9jZTQ?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇 활용 퇴직연금 자산관리 서비스 강화",
+   "source": "뉴스퀘스트",
+   "date": "12.02 14:06",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81a0d1Z2w3aFFyUTZsSFlNZWJ6N3VnVGtudE1qMk8zbk00aUFQXy1ZVXFjQzdMTlJ2TFhoQmdVajRtNUJIN2Z2SDYxS1J6NlA5YURsejV5TXJUTmt0U2E0MkZWQTJucFJyVFBBQlZCdw?oc=5"
+  },
+  {
+   "title": "객관적인 평가로 퇴직연금사업자의 역량을 높이고, 퇴직연금의 신뢰를 더하겠습니다.",
+   "source": "서울Pn",
+   "date": "12.02 14:03",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0dDBESlVzaUw1UE5MVVVqVkhZSGVyQk0yeWRUa2phajJSZU10aG5fS3I1Q05GVXJndHpNZDN0WldqS3htT1RVYmpfbEl2bHF1cXVvT2gyNzBxXzNwVXJ4WVFR?oc=5"
+  },
+  {
+   "title": "하나은행, 퇴직연금 평가 4년 연속 은행권 1위",
+   "source": "더트래커",
+   "date": "12.02 13:59",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82cldoODZpdXJtX3BBdVZFVHdHdFF5RG83M21SckVKR2VJX3lkbXM4VXhOTUw5VHBBRUsza0VSbGxoTGw3M2EwZ2JBYmhYc0pPcEFzdkd5eGU?oc=5"
+  },
+  {
+   "title": "교보생명·하나은행·NH투자증권 퇴직연금 우수상…아이엠증권 특별상",
+   "source": "글로벌에픽",
+   "date": "12.02 13:59",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBia2pGbUVUSmtIcl8tUGxNcEpHam9UM056Z0NMZ1gxZmpQaVM3cHFhcjRaWC1KWTBReFdUcHEwN25WVllXMU5RaVRrWVFEVzFkeW9qWlROYXdIa19qek1ranVYNTM0MmVJVnpnNW1fZGdhdzMyTEdiTEVDUnI?oc=5"
+  },
+  {
+   "title": "하나은행, 퇴직연금 은행권 ‘최우수’…운용상품·서비스 부문까지 3관왕",
+   "source": "SR타임스",
+   "date": "12.02 13:55",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pc3BiaTg5WE1vNmpRVjB0UDdDRldBbGRpamJHX01NbmxoeWFSLXBKRUljMWdkTUZNN3ZkME1TbENZeGU4bVU2Q2gtU2pqcWRJQzQyQ1JrLXdoMG9xNXVEbHhXbmt2SDdxN1Vz0gFrQVVfeXFMTWlzcGJpODlYTW82alFWMHRQN0NGV0FsZGlqYkdfTU1ubGh5YVItcEpFSWMxZ2RNRk03dmQwTVNsQ1l4ZThtVTZDaC1TampxZElDNDJDUmstd2gwb3E1dURseFdua3ZIN3E3VXM?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇으로 퇴직연금 상담 확대…시니어 대상 ‘AI 이음 페스티벌’도",
+   "source": "SR타임스",
+   "date": "12.02 13:55",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53OEt6WUltblRkQjlTLU9fT1BCLVJsclM5SUlXajdZVFlicFRySVpfT3RpVnJ3WXBTRzdhYXN0dmxBb0dzRlN6bUxwenRvRmd5QjFFRGRlSThnS0p4eV9VRXVaYnZTc1RDb0NB0gFrQVVfeXFMTnc4S3pZSW1uVGRCOVMtT19PUEItUmxyUzlJSVdqN1lUWWJwVHJJWl9PdGlWcndZcFNHN2Fhc3R2bEFvR3NGU3ptTHB6dG9GZ3lCMUVEZGVJOGdLSnh5X1VFdVpidlNzVENvQ0E?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇 기반 퇴직연금 상담 서비스 확대…상품 변경도 음성 안내로 지원",
+   "source": "Queen 이코노미퀸",
+   "date": "12.02 13:54",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFWFlOZWduZmtiWnhZOXJ2ZnNMT3VFY3dvSGFReTU1djR3Sk9NTVpNUFdpaFN2WjRFaTI1cFNnLTM0SHEtWWoyaDRzd0ZXNmpDcHZYS3FYZzJXOTZNVTlYLUVvSkNiMHgt?oc=5"
+  },
+  {
+   "title": "신한은행, AI 음성봇으로 퇴직연금·ISA 상담 서비스 강화",
+   "source": "뉴스드림",
+   "date": "12.02 13:53",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hVmNiQkFjOTh3NHVtT19RMmVxWU9IZEVxRTh4WWVQZGEwSmFLdG9BTGpsZDM5Z2QtZWhvTENWdmEycU41TVNDWTVMRVN1cEpJRmEyb3kzbGMyVlU5NFRodVF5dWRUb1BnLVNN0gFuQVVfeXFMTU5qTWV6U1FXUG9Ud2c5RGhEbjd3MmpqUU5kVTc5bkI4UTV2Q0ctdzQwWDFEbGlzU2dXZW1iVGlfMFZvVDlIc3FMUHVyZTlIMDk5dmh1N1Fxc0tkM2JRVGw1Zzhld0xGNDlraS0zRUE?oc=5"
+  },
+  {
+   "title": "하나은행, 은행권 첫 4년 연속 퇴직연금 우수사업자 뽑혀…AI 지원 '호평'",
+   "source": "초이스경제",
+   "date": "12.02 13:50",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FUWlJWXNDdzNDUmxzVDFvZ3M4WUNTNmNEd0NXV0VsUVE2bVd6dFhRRWFmeGV4N2tmS05xaWRWLUdtNmpKMVFSemxSZl9kLXM1RHlKTW9HUmJVV2xqUndRRzlnaXNsbFVqdjc3LThlRkptR3fSAXNBVV95cUxNRVFpSVlzQ3czQ1Jsc1Qxb2dzOFlDUzZjRHdDV1dFbFFRNm1XenRYUUVhZnhleDdrZktOcWlkVi1HbTZqSjFRUnpsUmZfZC1zNUR5Sk1vR1JiVVdsalJ3UUc5Z2lzbGxVanY3Ny04ZUZKbUd3?oc=5"
+  },
+  {
    "title": "[변화하는정부] 잊힌 퇴직연금 1710억원…노동부·금융당국, '미청구 퇴직연금 찾아주기 캠페인' 실시",
    "source": "kjtimes",
    "date": "12.02 13:47",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KX3JwbExCdXhvV3kwOGVONXZqWmtLd3FGT3FoOWhPNEtuc3pnWFVrMVZSdmw4UWZjSmtQQjBZdy1tWUdBUkh0eUZweXEwRVpDUGRUazN1dFVCbmcybjhZ?oc=5"
   },
   {
-   "title": "음성 안내로 퇴직연금 상품 교체까지 한 번에…신한은행, AI 음성봇 자산관리 확대",
-   "source": "더페어",
-   "date": "12.02 13:43",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKUzNCT3hONG44d09yNHFjOGxkS0RJa1lMQ1FFT2twX2NCQ2tNeUxicHpNXy1Gdmo5MGR3ZUdzY0Q1X3FJa3pJckt1UjRncGUxY0pwRTREU3QtOF9ldnh5Q1VmQ1R5N3duSGp5VTRpSDDSAXRBVV95cUxOYXowbDktWXd6YjVBbDhUV3N4cmM1dGp0TXFwZ0huLUtzRjhiVWxIdnU4c0d1eDJBeDBJYnl2N0xCOFJvTW9ibEFHVXVzRDJoeXBnWUdTWVNyWldPUzNfRG9VenlJZVpRdEJVeDdHdXpxYjRFNA?oc=5"
-  },
-  {
-   "title": "하나은행, 은행권 유일 4년 연속 퇴직연금 우수사업자…고용노동부장관상 수상",
+   "title": "신한은행, 퇴직연금 AI 음성봇 확대…연말·연초 리밸런싱 수요 정조준",
    "source": "글로벌에픽",
-   "date": "12.02 13:40",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PU08ycEpQbFBhbnFhSjhJYlpwREZoY2x3N000cU9wMnloUlFiNkRWZkpETFh2Q0FaOTFYOWZBdVBXdzF3YnVWeE53bzVpei1XVjB5NUFHcGZLNkkwdlRhU1NhOFpuLU1xVnY3TnlKXzBTcjRVcHpnZjZfT3A?oc=5"
+   "date": "12.02 13:45",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XZlNGWkY3MjFtRkh2S01xNlc0d09RZVN3d2pnYXdNbkc0aVNmcFV0QkN0RXBkdVVodzRZWTRQaGFCWEtITkZoVWFIM1JnS3pTNnpnSHY3bDZFeTRJYWJTMG1zVWUtZ0M1c0tidmhoWGFtMG5kblBRT28xcHA?oc=5"
   },
   {
-   "title": "“손님의 노후를 지켜주는 든든한 파트너” 하나은행, 은행권 최초 4년 연속 퇴직연금사업자 평가 우수사업자 선정 및 고용노동부장관상 수상",
-   "source": "내외일보",
+   "title": "하나은행, 은행권 최초 4년 연속 퇴직연금 우수사업자 선정",
+   "source": "뉴스웍스",
    "date": "12.02 13:38",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PMkdPQ1h6SE9XSXlpTUUxMzFGQ2Z3R2hTTUpaTEgzSDNNUk5qU0d3Z2U1bVFXT2Z4RVc4WndVWjV0TVhmcFFxVDJwRVdzY2RQMEtFZjZfRHlYRExqRFBvZ1g1YnM1Y3RabTFwY3dWQQ?oc=5"
-  },
-  {
-   "title": "신한은행, AI 음성봇 기반 퇴직연금 자산관리 서비스 강화",
-   "source": "Korea IT Times",
-   "date": "12.02 13:32",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51Tk9GNW5mOEwxMUpOczM5bmlrM1JKOXNORl9ZcEpNQzU0eVlkZHB4Q0J4bkJ2X3Y0ZF96V3JBdV9XbllsQmV0dW9qYUZZdUFfWWZVVUZLeEZQR19iNE9qLWN3UXBuNmFNUEpXZlQ2Wmw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XNFBFc0ZaYmZCc2ZtMU9vSDVySjBPS1E4aWFkMDBacVB4Unh3MllGRG1Qa3I3blRJS0JTV3c5dGhpWTNFUXNRY1JkcVNnT2FNbGhvVUNFeTFycklRSmM3c1RnMTFGbC16MkpCNVU0UdIBc0FVX3lxTE1zcTBCMFY1ZExXUzYxTlFGWFBmbzM2S20xN2NwTHJRcXNyTUVyNnpSQWFCV181SG5YQzUxTUZyU3FHQ2dGOERiQWV0ODg3QzRLckhTc3FjdV9qNVZKQnNhRDFyekZ5WXFSZG15WEdDQ2FmYk0?oc=5"
   },
   {
    "title": "하나은행, 퇴직연금사업자 평가에서 고용노동부장관상 수상",
@@ -43,22 +211,10 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhQXVRU0d6b0lfd3FyOGdSNXpnRUxybXVpbndnTUM2bW9ISjJfZElqLTI4R0xvbVJ1TW12a2d0Z1E3VC1NYnphZG96a0RaYVprbWdMZG12c3ZQMnN0V0dmamU3T1pwUQ?oc=5"
   },
   {
-   "title": "퇴직연금 우수사업자 어디?…교보생명·하나은행·NH투자증권 등 4곳",
-   "source": "SBS Biz",
-   "date": "12.02 13:15",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zQVN6RUxyLU1kNkU0clJhTnBDSGdrN3VVVThiS3laYWJudmpBb096MDN6Q1BYa2h0N3ZMd2NHT2JSVHRmX2Z6cl94aVctYzAwT0w40gFYQVVfeXFMUFF6TElHaDIzZ0dpM3BxTkVfT0cxMlA5NjBpN3NuSlEyY2RNMFpCTW5CYjNQQXBLTlEtbE1uZ1FsR1RlWHQzSFJVVXo1NWhUUzlBOUljUVkxWA?oc=5"
-  },
-  {
    "title": "하나은행, 퇴직연금사업자 평가 4년 연속 우수사업자 선정",
    "source": "BBS불교방송",
    "date": "12.02 13:15",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42X2x1cFhQZUZmaWhQMFV6RDdxTEVFbjJYT1ZQdUNXeUxkUjZQMXd0Sm5pN1JWdzNQaWt3dy1SODZobldDT25tU1c5VnpGclAwSE9meFVzeXVnaGdqN3RlR202Mi1mY2VNWWNz?oc=5"
-  },
-  {
-   "title": "교보생명·미래에셋증권 등 8곳, 우수 퇴직연금사업자 선정…비결은?",
-   "source": "초이스경제",
-   "date": "12.02 12:37",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQRkIxZmY1Yk9PcnU1WmNnVHFqV1ZBNUdQcmI2a1NzR0pYWkl3WXp1Y3hqeEFqXzViX1dWb0lseU5MSkZkZlBzY1MxYnJKTHBlZnpULWtsSEVxU0R6VTFHX0NKTUxXTkdabnJuSGVNZXJzcjTSAXNBVV95cUxQUEZCMWZmNWJPT3J1NVpjZ1RxaldWQTVHUHJiNmtTc0dKWFpJd1l6dWN4anhBal81Yl9XVm9JbHlOTEpGZGZQc2NTMWJySkxwZWZ6VC1rbEhFcVNEelUxR19DSk1MV05HWm5ybkhlTWVyc3I0?oc=5"
   },
   {
    "title": "은행권, AI 금융혁신부터 녹색금융·퇴직연금까지 경쟁력 강화",
@@ -73,6 +229,12 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wXzRNZUQwNEhaN0xNTS13Z2lzQXEycE9GUThoSVI1VHFhWG1vdHZud2pHR0ZVOGcwUEtnaXBybXJzeWU2dmVLSHlWUk5QVUpWQ1NYbXJBejl1OGlfVV9vcXo2N0VNUnRRUmxaOC1tWHM?oc=5"
   },
   {
+   "title": "하나은행, 은행권 최초 4년 연속 퇴직연금사업자 평가 우수사업자 선정 및 고용노동부장관상 수상",
+   "source": "프레스뉴스",
+   "date": "12.02 12:17",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wcnNsM1MxUEJRbFNERVBjR3JfQUdQbEE1Q0pMeWlLZHd2cTRKejJZanhKMEJIbjdvaHJzZVRlXzBVQl9OcVFDUlAtVU1Kc0J6bEt4MUF2TGl2V3dBQ2VzMnhibXoybzhsSmpVcHZjNEZSZw?oc=5"
+  },
+  {
    "title": "하나은행, 퇴직연금 경쟁력 '은행권 1위'…최초 4년 연속 우수사업자 선정",
    "source": "뉴스퀘스트",
    "date": "12.02 11:56",
@@ -85,6 +247,12 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbjhfRXItN0w1UC1JbDB5bzMzVF9rZmJiV0dxZXdtcVhodG1GVE9RSVptZUZWSjVMX2tSdkRBUzJ4cVhoZXNmOE52V0gtZzNxcDgxb2hzZlhEdw?oc=5"
   },
   {
+   "title": "교보생명·미래에셋증권 등 8곳, 우수 퇴직연금사업자 선정…비결은?",
+   "source": "초이스경제",
+   "date": "12.02 11:49",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRaXk0Y2tXQkxDLUUxbnF1UGlUTE5TTW41aHMzYmdQbGVDczRTQVMtXzI2dm5yMURzX2ZNOFF5OEZITFROZnZzU2J3QlpNenpUQnFLNmw5NENKOFpnZk1xYkEtY0hZNkVhaEZhZGtmMG3SAXNBVV95cUxQUEZCMWZmNWJPT3J1NVpjZ1RxaldWQTVHUHJiNmtTc0dKWFpJd1l6dWN4anhBal81Yl9XVm9JbHlOTEpGZGZQc2NTMWJySkxwZWZ6VC1rbEhFcVNEelUxR19DSk1MV05HWm5ybkhlTWVyc3I0?oc=5"
+  },
+  {
    "title": "삼성화재, 원리금보장형 퇴직연금 확대…10년 만기 상품 추가",
    "source": "뉴스저널리즘",
    "date": "12.02 11:40",
@@ -94,7 +262,7 @@
    "title": "퇴직연금 우수사업자에 교보생명·하나은행·NH증권·아이엠증권",
    "source": "연합뉴스",
    "date": "12.02 11:30",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NQmc5bTFhbXFHT2ZVa1pKVEljU29kalBRUDJXRmVMS1BTRGFnbGZFQjJhSWxPM19yYktKY3FmR0d3ZkFuVjh6dTFveXhPUEpBTElCQ0ZTRHE4SjVSSEVOTNIBYEFVX3lxTE5NQmc5bTFhbXFHT2ZVa1pKVEljU29kalBRUDJXRmVMS1BTRGFnbGZFQjJhSWxPM19yYktKY3FmR0d3ZkFuVjh6dTFveXhPUEpBTElCQ0ZTRHE4SjVSSEVOTA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50NmNIVDJ2LW5RUFE5d2p0b1Vic0NSSklmNTkyVmxWaDRHU0lzVFJ4TkVqczRyQklyc3FTQ005cHVGM0ZJNDVTSmRoRUJZRFNGLWxmMHM0bEtCbFnSAWBBVV95cUxOTUJnOW0xYW1xR09mVWtaSlRJY1NvZGpQUVAyV0ZlTEtQU0RhZ2xmRUIyYUlsTzNfcmJLSmNxZkdHd2ZBblY4enUxb3l4T1BKQUxJQkNGU0RxOEo1UkhFTkw?oc=5"
   },
   {
    "title": "퇴직연금 운용·수익률 따져보니…교보생명·하나은행 등 상위권",
@@ -133,22 +301,10 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qOWdvOUlwYkNDaHE1LThnTjczaUNLTF9xM2VxUXFvNkpvS2NfT2Z1VktRdjVadGtURmFtMnZCY0tEYU1HUEc5c0pRQnFEeG1IX3c?oc=5"
   },
   {
-   "title": "신한투자증권, IRP 신규 계좌 98% 증가…연말 연금 납입 수요 확대",
-   "source": "베이비타임즈",
-   "date": "12.02 10:55",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HcGtFdXFqMzN2c0N0SVBweUZERjRneVZDMVAxY2VmWEN1ZVZFb3loeVhZN203a2Roa3VLb1R0VFBfTEpHYU96X0xjYVZ4Z3I0NlFPM0dWcGp3S3NTcGlhTlNGYjNYamR4THJuWQ?oc=5"
-  },
-  {
-   "title": "“국민연금만 믿다간 큰일 나겠네”…노후 공백 덮치는 ‘삼중고’",
-   "source": "매일경제",
-   "date": "12.02 10:55",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1keTIxZXVFRlNPR1kxamVLSTVxb3JyemRSblo1ZlN1aDVLNjRWSkFxOTV1VXhQNnpyX3JkcVFUdGtRSXltWXFDVHJWaFJKNGd4NDlKcQ?oc=5"
-  },
-  {
-   "title": "신한투자증권, IRP 신규 계좌 1년 새 98% 급증…연말 절세 수요 몰려",
-   "source": "디지털데일리",
-   "date": "12.02 10:50",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzUHZXeGNOV09mM2VxTmpnRjQydUJjS3EyUjBqQXQtN2ZZTjNVYl9zc1hDM0FkRWlEOFVWWFh4aU1FZ2o1XzktcE5rRExMc0RKb2R5bFRxN1JEOXVwVzVkV2w1LVM?oc=5"
+   "title": "대신증권, 퇴직연금 고객 잡는다…배당·주주환원 펀드 투자 지원",
+   "source": "금융경제신문",
+   "date": "12.02 11:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NQ3haM3NCRGViSXpqcEQ4UUlxZmtoMzE4bkowcFBka0NzT0pHZ29QUFBIOWI5dE45Tjh5SjNEMF8wMVBBZGFBVVBxV2VQQ3VCWW5IOEJFbjh4cFd4d2dEODVTYkNzNlFGLWFoV9IBb0FVX3lxTE9QbnNvRjlZSHRXQm9Va05DeFNYR1NVZHNhdl9SRlNEb2FBZGEyWmNiM0p0OEFweEQ4ZGRhT2pMMTMzN0ZINm0wcklGTlJCVGRsd1ZzQm5OWjJhLWxtMzlxR09UZncwNkJQT0wtVWE4NA?oc=5"
   },
   {
    "title": "대신증권, 퇴직연금 고객 혜택 강화…펀드 매수 이벤트 개최",
@@ -193,12 +349,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBid3JHbnM2RXhmalA4ZlRHUEdxcWlOQjN2eS1XaHY1LVIteGxLZnp5Rk9OYVUxdXMtQTh2VVpzWTVYc2wwbTEwMTNOLXFjb1RYNG5BdTZtV2V1cHJvOGw4btIBYEFVX3lxTFBid3JHbnM2RXhmalA4ZlRHUEdxcWlOQjN2eS1XaHY1LVIteGxLZnp5Rk9OYVUxdXMtQTh2VVpzWTVYc2wwbTEwMTNOLXFjb1RYNG5BdTZtV2V1cHJvOGw4bg?oc=5"
   },
   {
-   "title": "IRP 신규 계좌 2배 늘었다…연말정산 앞두고 챙길 절세 전략은",
-   "source": "마켓인",
-   "date": "12.02 09:10",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56bXBwSlZPTDdhbjlmcWRvakY2czRqc0RKcmpVcWVmRXhhVlNTUThXcWRoSzZqckM1Rk5ia3pka0tqY0U1M2dkejh6ZnlteGNtSGEwLWNlOTgyVmZ5WE9QNHQ5NERIWGxTSkZKQnpPd0cyMVE?oc=5"
-  },
-  {
    "title": "美 퇴직연금에 비트코인 담기나…401(k) 적립 구조 주목",
    "source": "디지털투데이",
    "date": "12.02 09:08",
@@ -221,12 +371,6 @@
    "source": "한국금융경제신문",
    "date": "12.02 07:54",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Tmc1ZHBlT0d4cThtSUFqOWhQOFhUa1RveHQzbHoxMkpqLTRDYk9NODJNNDBGeVZiNk1iVlo5XzkySmM3U0FocFl4SE1JcXlvcXhSM1o3UmQ1cjdlNzJ0LUVNUldQTFprbDJwQtIBcEFVX3lxTE5pQ2FHcVlXY2VEVlhXZkY4NGF6bjZRSXQ2Q0tNeHN4RXJwaWRoLUdMQzBzLUs3dkpBV0NZVTN1WTRhWU0xRUxybnlWaGUyZVhUTGlnOE0xbmJpMjd6MEo3SmxYYjdoMDI5NGt4aG90anM?oc=5"
-  },
-  {
-   "title": "퇴직연금 미청구 적립금 조회…7만6108명 1710억원 아직 남아",
-   "source": "CBC뉴스",
-   "date": "12.02 07:35",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4a0diZ1JBRUN0QktrTmxiV3JBTndDYVozeFJjM1p0QklzMXN0U3E2MkJLd1l4UlNqWlh2ZVd3bXMteU5tVXhOOXVyd1luVDdHaEZzdjE0OGJvZjRvT3NBZG9RbDN5UlRM?oc=5"
   },
   {
    "title": "국민연금 기금형 퇴직연금 참여, 가입자 이익 기준으로 판단해야",
@@ -265,28 +409,10 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PeVhVMDFTUjBabWFzSERZNWo2X1hZSVE4b3RJNnU1UEV2WEpESHoyejFJZ194MjJRaG1PNEVldGk4bzdGa0RvTlNFc3poU3VwTU1oVWhuMjd4RlFnQUdBNzhFeGdHS1dxMmdiaGdzbw?oc=5"
   },
   {
-   "title": "연금저축계좌 만들고 1000만원 이상 옮기면 최대 60만원 상품권",
-   "source": "조선일보",
-   "date": "12.02 00:36",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdEdDdWhTNjQ4SlJNRzNBOTB3bGFSNmJSbWRZTHdhT3FJc3BPelBLUkpDNTdTWUJBOE56eDhPMWNNV0M0Q3hsRHRhQkNZUk9EdXJzRHVKeGhnUEdjUFA5cWhCbVAwSzJmSU9DS1V5MzF0UVV6ak5pSVZTZ3hTTENONUpNQUVvT0hSTk9SZDFn?oc=5"
-  },
-  {
-   "title": "연금저축 납입, 세액공제 챙기고… 개인연금 인출, 금액·시기 따져봐야",
-   "source": "조선일보",
-   "date": "12.02 00:36",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGl5SUZvbThQdUZ5eXRrbWppRUhDb0xDN1cxOVhiYzlYc2Y5NEYtRngzYW44dGRwMjJUWlFnZ2U5dVo1TnBhOWcyazIyYzBlSnlhOW5UVnRYbzM3ci12MnpHME9ZbnZUcDVSMHdhRWtMaDZZUzBGdzJRRDFzamRIak5WZlVkSDE1aktCdzJ3?oc=5"
-  },
-  {
    "title": "7만6000명이 안 찾아간 퇴직연금 1710억원",
    "source": "조선일보",
    "date": "12.02 00:35",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdVZDTVpxV1lxbnNRUnlDXzQ1NXlUb0x1c0xLbmtTUUxGcnpOdEh3SWlfTjFMVnBYaEFvSUVBOU9zYmliY25OQmVuSDlld1hfeThuWG10aW9zRGRBM19VOGN1aTViRWM0cDloUWFoSnlvbkV2Ui1ZdGs4bExrLXd3eVVqMTZuS1pLU0hBLWpR?oc=5"
-  },
-  {
-   "title": "1인당 224만원…안 찾아간 퇴직연금 1710억, 모바일로 확인해보세요",
-   "source": "한겨레",
-   "date": "12.01 22:16",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPVmUwWlpPekpIUEJGcWx0QnFxcEZ2UmRCUkFyX3d1SGJWellZSDI2Y0xoUlQwenhhR0N2cXRXNWl0dWtfNXZuVkxNcVhQaVJJZUg2eU1wNU5JVlJwU3E0OFV6NUE?oc=5"
   },
   {
    "title": "“내 퇴직연금 225만원이 잠자고 있다”…주인 못 찾은 퇴직연금 1710억",
@@ -295,118 +421,10 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTQ3hNdk1xenFjYkFrZHZmMkc5OXpEbVlfRnRUZDhQR1NULUF5M3ptLVAtWlZnbC1PaUtYTHJKS1BYZUJieTd6cWR1WVFjSUFM?oc=5"
   },
   {
-   "title": "'3년 연속 증가액 1위' 하나은행, 퇴직연금 판도 흔드나…국민은행 턱밑 추격",
-   "source": "위키리크스한국",
-   "date": "12.01 17:25",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WN2xhN0RtMTgzZ05EeFl1MTNHbzhuWUd2UVJDbGVpMkozMEFXclY0ZEpvdnYyUlVabWRybUlGTF9PVjN0bVotUnh2OTZNclVQWHdUV1JsMnU5SC1rU0Y5VEx3NnpCSHI0Nk15VXJnem4?oc=5"
-  },
-  {
-   "title": "미래에셋증권, 법인 특화영업·AI 자산관리로 퇴직연금 1위 굳힌다",
-   "source": "시사오늘",
-   "date": "12.01 17:14",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOMy1hdUR1MFdWZURBT3RxN3lhNWJSaDJTOWpxb1ZpU013dmRpSzdmbXF5RFJiTlgtNzhDS1ZKOWxUUjAyLXBHcGt0UnN0Z29mOWczZnA4blJwb2VfUFM1bzNqZkdNaFhncjk0?oc=5"
-  },
-  {
-   "title": "\"회사가 망했다고 퇴직금 그냥 날리나\"…'몾 찾은 1710억', 챙겨준다",
-   "source": "전자신문",
-   "date": "12.01 16:52",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42a2Q0SUJ6clB1Ry1ua3kxcTMxMHlIQndlS2JjNkx4b0pNNU5QV3psT3NsWU9udUE5d05GODdhRDJRdGhuU1BCMEF3aE45Zw?oc=5"
-  },
-  {
-   "title": "주인 못 찾은 퇴직연금 1,710억 원 … 정부, '찾아주기 캠페인' 나선다",
-   "source": "뉴데일리 경제",
-   "date": "12.01 16:33",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWk9XUnJBeXUwaVMteXFURWJBUnRVbThVYXRQRlJGYzBDZVpnWW9SREx2ZDAzYWs2WHZ1cEtBcnp2bnFlelBobG1hcjM0REhwb0oyd1BQMHMyamNsczNOUld6WjZMLUYwUXFXU0V3THItYWZKRDZUQ0thakxMVnhmN9IBgAFBVV95cUxNWk9XUnJBeXUwaVMteXFURWJBUnRVbThVYXRQRlJGYzBDZVpnWW9SREx2ZDAzYWs2WHZ1cEtBcnp2bnFlelBobG1hcjM0REhwb0oyd1BQMHMyamNsczNOUld6WjZMLUYwUXFXU0V3THItYWZKRDZUQ0thakxMVnhmNw?oc=5"
-  },
-  {
-   "title": "연 4%대 퇴직연금 어디가 유리할까··· IRP 수수료 부담 '0%' 금융사 14곳",
-   "source": "그린포스트코리아",
-   "date": "12.01 16:30",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtVUFQUkhiVDFyd2ZaYmxnUURENzVSM2h3TjdzOHZJS1oxelpxd2RoTEJ5cHJJY1NjckFyX2JFQlRkZWRQUUJyMFo2MndPVm5xVEN6TldHeXR1T1ZHZVlwZTJCTUd1WUVSVzFQUThjTHpJLVpsX2fSAXpBVV95cUxOakYwdFJUdk9BTVlMNUVpRExXWnR0TnkwVmpYWGVGLWU4NmFRR181amRRakFLaTk2VkRncjVZVHJmLW9XVHJCd3JwODRhNDF5VWV2QzFBZkowS0ZTQWhFZi1UYWNjYVI5SlVpMmRnT193NzhnZlM3NW5MQQ?oc=5"
-  },
-  {
-   "title": "토스뱅크, 퇴직연금 정기예금 출시… 퇴직연금사업자 대상 공급",
-   "source": "S저널",
-   "date": "12.01 16:27",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiQlFSeFpHSVdDQ1U0bFh4VjhJR1FxNEtwS2Eyb21sQ2Z1X2h5eHU3SDktUk9xVGtqSFJuUkJOTVhUWkZCcERIWnR4MkVFUVM4S09pY2trT2dxZ3dDaS1qM1RLalBXbTRPTkpVeWJ3?oc=5"
-  },
-  {
-   "title": "찾아가지 않은 퇴직연금 1710억원…노동자 7만6000명 수령 안내",
-   "source": "기호일보",
-   "date": "12.01 16:09",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sUzZkX3o4RnZoM1k1cnYxV1VSQ3FKT1ExNTNJT25sR2o1SXdoS2hENEdVOElkU0ZRMDNWYTZncngxR3R0bHNkX1NwUmplXzRzWlFkQnU5MzlxenNEYUtRcENFNm1xMW1qNlBnZ3Jraw?oc=5"
-  },
-  {
-   "title": "옛 직장 문 닫았다면 퇴직연금 조회부터…조회만으론 돈 안 나온다",
-   "source": "녹색경제신문",
-   "date": "12.01 16:04",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpdWJRM192UklGZmptemhyd2hOenJUZWYzU0xDUFJSSFFnd3BlMm9mc3kzb2RSTERCNjB6cHE4WUI4UmVxOHlUMEI2ckZsV1BJcndqbEI4TzY4eGRPbTZmQ0oyOVpzS1Ay?oc=5"
-  },
-  {
-   "title": "461억 돌려줬지만…미청구 퇴직연금 1710억원",
-   "source": "코리아리포트",
-   "date": "12.01 16:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zclEtb1dUNmxvYmo2TnUwaThpMWIwTmo4Ni1pREIyR2RrSnAzdF9iOWh5cVFDQVVZWnIwbGtEZUZ1b0paaHlYVUdTZjExTEpSUWdfOUwzVEpmMlZ1Ri04Zk13aDMyMjV5RmdVVlJSdk8?oc=5"
-  },
-  {
-   "title": "회사 문 닫아도 받을 수 있는데…주인 못 찾은 퇴직연금 1710억 원",
-   "source": "한국일보",
-   "date": "12.01 15:59",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwR1VhaGV4aWdKX3hzQkJCRGFhYWZBTVR3eW5pWTZRZHpFeGNoa2IwdklNTzRKdngyV0xOZW1iZjA3cy11NFkyZ1hhZEpiUzV5OFRhOXBfbEhwS1RfME9pUWRkOURYLTVUZkhzb1o2cWtUM0HSAXNBVV95cUxQMEdVYWhleGlnSl94c0JCQkRhYWFmQU1Ud3luaVk2UWR6RXhjaGtiMHZJTU80SnZ4MldMTmVtYmYwN3MtdTRZMmdYYWRKYlM1eThUYTlwX2xIcEtUXzBPaVFkZDlEWC01VGZIc29aNnFrVDNB?oc=5"
-  },
-  {
-   "title": "“혹시 내 돈도?” 폐업해 못 받은 퇴직연금 1천710억원…앱으로 찾는다",
-   "source": "경기일보",
-   "date": "12.01 15:23",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdEFnbWdrNFZfc1FlcmZkRE1OQ0R2QmZGLUd4bFNpRkNmT3RzLUM4VFRtYk4yeVQ0eUV4aDB1Ym5PcTBoRWNaMHRGY2xhRVdGV2dOV3E3M0x0S0E?oc=5"
-  },
-  {
-   "title": "잠자는 퇴직연금 1710억원…비대면 청구 길 열렸다",
-   "source": "투데이신문",
-   "date": "12.01 14:59",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1ZkY0LU9UNmxjSUxIVDRvV0E5d2RzcHpPUjEwQUtNRGRVZngzQTE3V29OOXNsOUw1Xy11NnMwTjE0UmFQUEt3aGhCdUlDajBIUWszR0lodGVldHBSYkRDNGM5emdleVdTcDgwSWQ4QdIBb0FVX3lxTFA1ZkY0LU9UNmxjSUxIVDRvV0E5d2RzcHpPUjEwQUtNRGRVZngzQTE3V29OOXNsOUw1Xy11NnMwTjE0UmFQUEt3aGhCdUlDajBIUWszR0lodGVldHBSYkRDNGM5emdleVdTcDgwSWQ4QQ?oc=5"
-  },
-  {
-   "title": "“안 찾아간 퇴직연금 1710억원”…7만6000명 아직 못 받았다",
-   "source": "디지털데일리",
-   "date": "12.01 14:54",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xZWpBTlN1ajhTZE9fdTBfRGlwMmhGTHI1aEx3NHdlNXpNaGg1MlIwMjlEMlVMX01NS1JFbkZudlNHU1Q5U2pHN0lRekpnTEUzdzJzeDdXR0pBalAzandmMzBmUFo?oc=5"
-  },
-  {
-   "title": "내 퇴직연금 어디 있지? 7만 6000명이 못 찾은 1710억 원, 온라인으로 조회하는 법 💰",
-   "source": "뉴닉",
-   "date": "12.01 14:46",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tMno0eTdmQnJER1pRTmxHUTNHbVhuem9USzRjMFg1dDF3ckEzMFhSazNQZEdmcVM3TTJkMWZaSFhfNXR5SkdBcUZNSnRSTUdXeVFR?oc=5"
-  },
-  {
-   "title": "몰라서 못 찾은 퇴직연금 1710억…영업점 안 가도 청구한다",
-   "source": "진일보 | 전남일보",
-   "date": "12.01 14:06",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04ek1JbkM2OHRWTUFoOFBVcDZsdzM4MDh4UnhUX0c0SkNxdW10S1owSG9MTjBObHFXaE9NTXktQ2cxY3QzcEpKRFVTNWxtWnRtYXZjVTBjcGRJMnhvVndic1VMcVJCRkpDZlc0VUVDSQ?oc=5"
-  },
-  {
-   "title": "주인 못 찾은 퇴직연금 1710억원…1인당 평균 225만원",
-   "source": "프라임경제",
-   "date": "12.01 14:00",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03YjZkZDdSUlJudGt2SnpFcmNmX0NWaU53d3pzUDM5aFRXVGI5TnNlUmpnTk43cXRrN0x3b1FaaTJ3aEFBVS0ydGlHeTI3X1ByWDNFWl9KVzJzLTBHckJOdGczT0hnazIwRTlzQjJ3Ynl6Zw?oc=5"
-  },
-  {
-   "title": "못 찾아간 퇴직연금 1710억 원, 내 몫도 있을까…지금 찾아가세요",
-   "source": "간호사신문",
-   "date": "12.01 13:47",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OTnpZaWFZREtnTndwd1g3YUQxLUpKZk9teU5YR2hyQm53d1hjZHA1WlNqb2JiRVY4djEwYnBOTERycEkydVV0RzlCX1FETmlkNF82R0ktOXBobnBaeVFMRFRwM0xULWRtbmI5RWNn?oc=5"
-  },
-  {
-   "title": "미수령 퇴직연금 1710억원...7.6만명 몰라서 못 찾아가",
-   "source": "금융소비자뉴스",
-   "date": "12.01 11:15",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hR3VsalFoUkJTV3p6YjZaaUVVd1hpX2RMY0FXQmU3YXFNOFF5VFV5YkhxNmxIMkxGcEJvS191Y1R2YXFQLUVxS0MzSEo0Mkw3RFVKOU5tQ2ItcVVzQTBnX0pMS2pHMEFmZVE?oc=5"
-  },
-  {
-   "title": "[그래픽] 잠자는 퇴직연금 1710억…1인당 평균 225만원",
-   "source": "뉴시스",
-   "date": "12.01 11:01",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iRmtkODExak5KOGN1Q25rbFRHNnVXOENjTU1TU0NHdlloalB0bWtGcDFHRjVmVmNPQ29EendTQlF4amFqOWtwelktX1RReHhHNms5Wm44T0xuazNXNUNzRA?oc=5"
+   "title": "1인당 224만원…안 찾아간 퇴직연금 1710억, 모바일로 확인해보세요",
+   "source": "한겨레",
+   "date": "12.01 17:15",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPVmUwWlpPekpIUEJGcWx0QnFxcEZ2UmRCUkFyX3d1SGJWellZSDI2Y0xoUlQwenhhR0N2cXRXNWl0dWtfNXZuVkxNcVhQaVJJZUg2eU1wNU5JVlJwU3E0OFV6NUE?oc=5"
   },
   {
    "title": "“회사 망했는데 주겠나” 미수령 퇴직연금 1710억원…온라인으로 찾아가세요",
@@ -415,46 +433,10 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NTE5qanhIOXpIem5yS1ZLTF8ydmFsQVJVLUViNFBudHpzQUoxOHhybGkwb0g4aGFFRVR6NUpGZFIydDdxTHlPb08wMjNMNEF2NWh3LXlkUl9ad9IBX0FVX3lxTFBGamwzeGMzQVJ3Uy1tWlNhMElleW5MTHB0RVJnVXpHR3VmeHN3YUJJaks1OFA1YlVsQnRJSlhUak5tVWd3clVqdFVXVVpEYlV2cTNNQ2JrVUl3bEIxbkQ4?oc=5"
   },
   {
-   "title": "토스뱅크, 퇴직연금 정기예금 공급…1년 만기 연 3.75%",
-   "source": "연합뉴스",
-   "date": "12.01 10:43",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NVGxuVEZrVkNTWkZ1OURLcl9VcG5ZZGxGZW5mUlVNWl9BQmtBRG1ZVVVIQ2JPaUFSa1dBNzJHTXVndEFtY3pMWUNvU0hRSEZOVmVLd09DRTFUMGZYRlFVaNIBYEFVX3lxTE9NVGxuVEZrVkNTWkZ1OURLcl9VcG5ZZGxGZW5mUlVNWl9BQmtBRG1ZVVVIQ2JPaUFSa1dBNzJHTXVndEFtY3pMWUNvU0hRSEZOVmVLd09DRTFUMGZYRlFVaA?oc=5"
-  },
-  {
    "title": "\"잊고 있던 퇴직연금 찾아가세요\"...7만 6,000명, 1,710억 원 미수령",
    "source": "KBC광주방송",
    "date": "12.01 10:41",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OdGN2R0s4cjZOR0R5UUdjbmlUMnJxMWhYbjY4ZnhoUHI0WjhfT1FWbE9nR1J2VWtmSktsRlQxRzB1OXFhQ1hQYVlqRmpoODdfbmluYjMyWVU1akJodEtIaA?oc=5"
-  },
-  {
-   "title": "‘폐업·도산’ 회사에 두고 온 퇴직연금…아직 1710억원 ‘쿨쿨’",
-   "source": "조세일보",
-   "date": "12.01 09:48",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sRXlTN1pEdGVKMEV6Y21OYkF0enRhRlkzT2t2MXJkTlZjWlZzN0FfSlB3eGRZaThycWZrRVV1MXlsZGlWZDk1SFlNTXdvSEF4NlVHNUlWbDVMemI4UVdSVmptVEVCS05kSXc?oc=5"
-  },
-  {
-   "title": "“못 받은 퇴직연금 찾아가세요”…대규모 환급 캠페인 실시",
-   "source": "대한경제",
-   "date": "12.01 09:43",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DbjJ5YVZYY1pybVU5clFteHZOdThjNlZ2N1hKMHlPUlFvMzJ6ZWxCa0pZbHNSWlVPU3Y2WHRzMkxlZ2ZYZW9aVkxlbWh4ejNad3dGa0tSY3g4WmJsOXJRVWNBTEZHQkctbjJTOFV2R0JPcktL?oc=5"
-  },
-  {
-   "title": "“변동성 큰 증시… 퇴직연금, 생애주기 맞춰 자산 배분하는 TDF 활용을”[기고]",
-   "source": "문화일보",
-   "date": "12.01 09:22",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qQlJkWmd2QmpnZW1yXzBqNTZEUk9XTG53MWw1LTUyNTFkNG5RbGpnLVdpYWtrVlR1YVRJbjFWdWY2RjF6U2VqRU41UUdTZ21Z?oc=5"
-  },
-  {
-   "title": "못 찾아간 퇴직연금 1710억원…내 몫 확인하려면",
-   "source": "경북매일",
-   "date": "12.01 09:13",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ldUdkYnktd0czNWE0OURPM0VPQ0hFSE9BOUdndUZGd1FRRzBadV8yRlFoV1FZNDdXV2dCS21RSlpWeG1FUzhiRjJfbTBUVFVOSWUzQXg4eVdtQQ?oc=5"
-  },
-  {
-   "title": "\"잠자는 퇴직연금 1710억 찾아가세요\"…미수령 7.6만명 전자 고지",
-   "source": "조세금융신문",
-   "date": "12.01 09:11",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QWHlLb25iS2ZiLWRGdTc3TEtFUnIwLWtRUmY3el82NVVkTzVGR1BJelZGbXFqelZ6RzVzd0dwTGZLNldrOXdmcmJ6VHZjRENvNlV1cDl2V0hCU2I3Q2p0aUpoOA?oc=5"
   },
   {
    "title": "\"몰라서 못 찾은 퇴직연금, 1천710억원이 남아 있어요\"",
@@ -467,60 +449,6 @@
    "source": "연합뉴스",
    "date": "12.01 09:00",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWeDllNDJlb2ZTRmk2NmptdXk2d3Vhclh3cVItdkV4dWJtVFJ4elZCTWo5V2RaMFBrYVhrN3FGT2tpZnpSN3VtVWhOcy1qb0E2VW5yXzBKc2dpdmvSAWBBVV95cUxNRF9vUGZXY1A0UHlEZDhEZnNSaFZjZWFheHpzblNOU29mTTVXam1QVU1HbFU1SjM1S1V4Q3FPdF80b1h1QlJoakI4MnhOd1NrcnhoWGhMX1gySUN1MWxJSGg?oc=5"
-  },
-  {
-   "title": "회사 문 닫았는데…못 받은 퇴직연금 찾는 방법은?",
-   "source": "비즈워치",
-   "date": "12.01 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1YmdidDl2NmVBcU94bGJ4OFU4N1puUXNjTUZTTlFGLXE0cHR2Mm8xaUlFemtrSmwzVnFtcWRjOTNTZUxmSmJXcDZXMkw2S0U4cF9ick84NEh6NmtleS1EeVVpZkdBMV9SX0E?oc=5"
-  },
-  {
-   "title": "'1700억' 퇴직연금 못 받은 7만6000명 찾는다",
-   "source": "뉴스핌",
-   "date": "12.01 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fcHY1X1VIZUNsYlBFcUxFejQ4aWR0MkpjZzJnNk5HRXc4MURsMTZFUHFlaHpqOWt1TGtpakdLNGxDTWFxTWxjRWs3VmszR2FPcmcycVctQWVPcWFD?oc=5"
-  },
-  {
-   "title": "돌려줘도 쌓이는 퇴직연금…7만6000명 1710억원 못 찾아",
-   "source": "뉴스핌",
-   "date": "12.01 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DRGNhR0VyczNKV2RRN3ZQd2FXdlVWYzIzSlVIMmFKaHkzVDUtWDBWMW9uZGN5M1ZERUFFYWR5NTk2emFRbXNOcXgtRGkzWHpRY3Q2YXV6TG9vcFBk?oc=5"
-  },
-  {
-   "title": "회사 문 닫아도 퇴직연금 남는데…7만6000명 못 찾아",
-   "source": "뉴스웍스",
-   "date": "12.01 09:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLQjlncWpQMUdCUlVPOXJlQTB1NmdsMlBnWXZyazljdFpyUTVzVWl3Z1JsUkd0ZHV2U21hb3lxMDlELW5EdGN2WmNFMGhZUkFlOUtNekZhSXZRaEJBWjhGMWxBV0FrdFMwRndKa1JYa9IBc0FVX3lxTFBLdHVEQXZLYlpzUGhhckE4NmZobEZ0ZWpGUHFSd0tTZmtiZXRjOEJxbUFMZV8tYnBoNTdKaWc3T3JpZ2Y0VWZGbl8yM3Y3bVp6RVVCLVFJdzM4WUZEbVhyMXdMeUoxdlJGbUJlemRfekVJREE?oc=5"
-  },
-  {
-   "title": "\"벌던 돈 30%밖에\"...국민연금이 못 채운 빈자리, 퇴직연금이 메운다?",
-   "source": "머니투데이",
-   "date": "12.01 08:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVFU1TlE3TmZ3dGY1WTRnQmZEaUtNWnR5aktPOTJlVmNZd0FULWRYcUxMY3ZvVXR2YVQtOUN5c1JTd3Q0MDdkTnBud1RhRU9DbnJvNEtnVkg3bDRuOF9wV2dOcTRjQlJodkdBZ3RENGrSAXBBVV95cUxOc1RVNU5RN05md3RmNVk0Z0JmRGlLTVp0eWpLTzkyZVZjWXdBVC1kWHFMTGN2b1V0dmFULTlDeXNSU3d0NDA3ZE5wbndUYUVPQ25ybzRLZ1ZIN2w0bjhfcFdnTnE0Y0JSaHZHQWd0RDRq?oc=5"
-  },
-  {
-   "title": "\"수익률 18%\" 국민연금, 퇴직연금도 잘 굴린다?...상품 구성 뜯어보니",
-   "source": "머니투데이",
-   "date": "12.01 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PSmdibnRVUWdkSWw4cVladVBEQnVVbXk0c0RycWtBa3kybkdXQVVKWm0xeWxLNE5jdFFOYnR2QXFjOC1RajEwaVpxdE9uMUpCd2tRaGtPWEozLUZrc3NoRi1vVEdSTWVu0gFuQVVfeXFMTkZoc3JfWnlZR0xwZkluN1U1YkpPbGUzcGd3NEMzOTQycXh1dWRsZjVQMDVVemNaNTVKVmxHXzNRM0tDT3ZSbmVlOGpYTHAzSVM2aEpNNzJIc3FVa1FMU1l6aTVETml5N1BHZGd0SXc?oc=5"
-  },
-  {
-   "title": "퇴직연금 수급계좌 84%가 일시금…운용 아닌 '수령'이 문제",
-   "source": "머니투데이",
-   "date": "11.30 15:15",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nNFYzZWhQZWw2cTVGNk02Q2ZiS2VuNHFzTnNsOVhyS0M2eFFFN202SUdlQm9kUnlzWmJ6YnNPS2VmV3lSSGh1aHNkUU9uczlseVA5am5HMzVqZ2hLanNPeWRzRmNieUxz0gFuQVVfeXFMUE9zX3VJVU5jeGtudFY3Yk1LeWZPSmlVMy1EdTJsdXEyS21paVRYMm9rOGxIVkxJRnZreVBtODdjSWVHLWUzaEozSUVsUE5SWDNVa0Yxa2VtV3pFYnI5UTJBdUZfdDBFMEpBd1R5SWc?oc=5"
-  },
-  {
-   "title": "국민연금 수익률 18% vs 퇴직연금 6%...공공이 더 잘 굴린다?",
-   "source": "머니투데이",
-   "date": "11.30 15:05",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qOEFKUU1HOXNzSmQwUFItQm9JdHNuQ05Ca1VVSEF2UlRmcUlGRGVrYU40Y0dPRUlxM2FtYThwMEhKOFFoaXVOejRsMGdVbW9NU3pYYzlXY1JzNzBHWWlSUGcwQlk2QThi0gFuQVVfeXFMTnFObmdlbWR6Z1lUWWpER2lnQ3UwS3Bfa3AwTFlOWFdTaExSTDktaWtrOVVydTFqblk4NzNraFcxUWNXbWJaeVBKT003eXNSRm1wb1pUMl9FZHpTbklyaGxWSUpaX3d3VE1mREQ4RUE?oc=5"
-  },
-  {
-   "title": "신한은행, 기업형 퇴직연금 수수료 인하…\"운영 부담 경감\"",
-   "source": "연합뉴스",
-   "date": "11.30 11:35",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yajhTd2ZJNEdLUnNWcTZGY1BvN1cyS21sNUlTMzhYSWNzS3RiMVNqVFFiWWh2UVF4c2hiYnpiMWtNMTlPVzU5ME82dnY5SWdyVG5qRkN6cHV3d1HSAWBBVV95cUxNMi1HNjRTWGdmUGYyY2RxN09HQXozakk2dnl6alkwckNzOE5kdTRYMHB2Q1JGYVAyenFrbUJFdERoLVpqcVJGZ2p3UUFlOXB0SUYybVFGWGRZcjlsTHZ5VF8?oc=5"
   }
  ],
  "bids": [
@@ -638,9 +566,9 @@
     },
     {
      "title": "농협은행 올해 명예퇴직 신청…40세 이상 대상",
-     "source": "한국경제",
+     "source": "TradingView",
      "date": "11.24 15:57",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BeFRCNnJCaEt6TG9uVVFMYW9pRFljLTFwT05ZYVBYOHdBMEdSRm91TWlrc2ItYmd6NzlUMFdQUkd3eXlYbG9YbGY2cFJmMW5BckhJaVdVTzZYZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUcUpCa0MxemZjWmM3b3QzcFlrSDRuamdmS2FtZ2E4aXE3cjNEUVNNd3dsLXVvYV9xR2dERGRfOS1relBQcmNYX3NGRXpJWlBBWEhnal8tSGFBMnpTRG1ydnRmNlBVTWJpN0E?oc=5"
     },
     {
      "title": "은행권 연말 칼바람 시작되나...농협은행, 10년 근속·40세 이상 직원 대상 명예퇴직 신청",
@@ -701,7 +629,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 48,
+   "count": 50,
    "people": "",
    "latest": {
     "title": "70년대생 행장에 86년생 희망퇴직…금융권 세대교체 ‘가속’",
@@ -743,8 +671,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-02 13:52",
- "news_updated": "2026-12-02 13:52",
- "bids_updated": "2026-12-02 13:52",
- "updated": "2026-12-02 13:52"
+ "retire_updated": "2026-12-02 15:59",
+ "news_updated": "2026-12-02 15:59",
+ "bids_updated": "2026-12-02 15:59",
+ "updated": "2026-12-02 15:59"
 }
