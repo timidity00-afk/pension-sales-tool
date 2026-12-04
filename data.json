@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "KB국민은행, 고용부 주관 퇴직연금사업자평가 우수사업자 선정 … 적립금 11조원 돌파",
+   "source": "워크투데이",
+   "date": "12.04 21:47",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzRE5pb3VkdjR5SkJkSEJfcWljSExwc3lBN0p6dHgyZ1NLVEl2NHRhTmxvUzl1aW42ZHo3TUdFZ2hMTWk5by1ycDc5bnFDS09BZWktckRBOUdrYmhYa19ZNThtZVFiOE1CUzl3MQ?oc=5"
+  },
+  {
    "title": "산업은행 퇴직연금·뱅킹 시스템 외부접근…고객정보 유출 가능성",
    "source": "뉴시안",
    "date": "12.04 20:13",
@@ -301,10 +307,10 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yWGVnRUFyaHV6RklGU1dRTzRoQlZCMTZBWFVQWFlvM19oQ09haS1wVk8yN3RwNFBOdlI2YUpLd3BhcHZKcHctSTVUNnk0T1lvcnhDa05iTUJjejlNRzZydGlLMXpnUkhrajJHME1pU2xtdw?oc=5"
   },
   {
-   "title": "따져보니 3.4배 차이... 은행 창구서 만든 '퇴직연금' 함정?",
-   "source": "법률방송뉴스",
-   "date": "12.03 16:58",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1dm9BeEpLMUxKSnlOVXpubUUzNjN3REc2WkVsbG41a09mNW1zRGpxNUtaUnhvYzREYmktMUxlZjltVU91VGxtZWp1eGstVVNqUTBlVWpPTGJ2ZGVoMHVBWXExaHg?oc=5"
+   "title": "한화자산운용, 기금형 퇴직연금 시장 ‘정조준’…수탁법인 설립",
+   "source": "마켓인",
+   "date": "12.03 15:25",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94QXFlbFpjamVJMUIzR1IySktkSFdDSVl2UmZ3c1p6MFZYUVNaVXo3MWJDUmRqcGdwZ0tyUWxNZUhRMy1wZWZxT2NwMi1kVlFNUlpUdEZia2kyYld3Vm1vVHBWR3p1bGcxcmZLMDYwN2R3WFE?oc=5"
   },
   {
    "title": "퇴직연금 IRP 온라인 전환 전면 확대…5000만원 맡기면 연 11만원 절감",
@@ -416,42 +422,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803949&bidPbancOrd=000"
   }
  ],
- "notes": [
-  "희망퇴직 현황 갱신에 실패해 이전 내용을 보여줍니다."
- ],
+ "notes": [],
  "sample": false,
  "retire": [
-  {
-   "company": "NH농협은행",
-   "count": 4,
-   "people": "",
-   "latest": {
-    "title": "농협은행, 40세 이상 명예퇴직 받는다",
-    "source": "TradingView",
-    "date": "11.24 17:18",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUQVRoM0RGc0tYMHFCdENJbEo1LTdhVkhhbVhpZy1PM3Fjcndxem9Kd0s2ZGJ6Zi1JUy13MDBYY3Vyc0tSRnYtdlItb1JmRGVPeWtfb3JPZWg1ZjVqZFNNTEdaWURZWXo2?oc=5"
-   },
-   "articles": [
-    {
-     "title": "은행권 연말 칼바람 시작되나...농협은행, 10년 근속·40세 이상 직원 대상 명예퇴직 신청",
-     "source": "생생비즈플러스",
-     "date": "11.24 17:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZURxZUdWOHE4SENZWm54bmlkMzJCeUhDa1pkb0FtdzlSNGE2Z215RjRJQW5hdUV4NDlsUXhDYXhQaFo1UUg1QVp2OXo0LVBLN3h6ZmRXd1ZHQk5yOUk2RzFuMS05WmE5c3Jtdw?oc=5"
-    },
-    {
-     "title": "농협은행, 40세 이상 명예퇴직 접수…최대 40개월치 임금 지급 - 머니투데이",
-     "source": "머니투데이",
-     "date": "11.24 15:57",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LeV9qdG85MURncDlHR1laZEVqdUhOUEJ6elZxVUJEdV91WG5kall0MzJyZjJTTmhOSXZ3YVVYa056Vno1dWc2VDdrLWlWUXJzcVpMdnpTWTJxY0RvVHVBTG53SHBOU3B5UWNPbFFIY2hPZDZkVUJBSdIBfkFVX3lxTE96V29raW51emNfZjFFZlhzZlM1dDRsZVJRdzlmRWJ4WU9yT3liYlZjNlk2ZHFkQVl6TFNUNDFiRWVRdHpya0V2U0hva2JsYm5pdnhLY01SUWRWZ0huakstbGpGZVByM3BlMWZwak10ZjZ3dUV0bmNucndiU2VsZw?oc=5"
-    },
-    {
-     "title": "농협은행 올해 명예퇴직 신청…40세 이상 대상",
-     "source": "TradingView",
-     "date": "11.24 15:57",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUcUpCa0MxemZjWmM3b3QzcFlrSDRuamdmS2FtZ2E4aXE3cjNEUVNNd3dsLXVvYV9xR2dERGRfOS1relBQcmNYX3NGRXpJWlBBWEhnal8tSGFBMnpTRG1ydnRmNlBVTWJpN0E?oc=5"
-    }
-   ]
-  },
   {
    "company": "롯데",
    "count": 3,
@@ -478,16 +451,29 @@
    ]
   },
   {
-   "company": "LG전자",
-   "count": 1,
+   "company": "NH농협은행",
+   "count": 3,
    "people": "",
    "latest": {
-    "title": "LG전자, 하위 고과 C등급 20% 강제 할당 논란…과거 저성과자 희망퇴직 대상 포함",
-    "source": "스트레이트뉴스",
-    "date": "12.03 16:41",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wNDhHWjUzbHdPeFRTakpLWXhUdkhjc2dYeEdPNFlJdkJvclNTRnJzeGRtSVVxREVONmd1NTAwaGhVdEVFS09KdmNuX2IyenQ1SzhCa0tTWTNTQXVXVHdTN3FvX2lYTm1IQlBKWDFnc2JpbUZ5bTZz0gF3QVVfeXFMTnA0OEdaNTNsd094VFNqSktZeFR2SGNzZ1h4R080WUl2Qm9yU1NGcnN4ZG1JVXFERU42Z3U1MDBoaFV0RUVLT0p2Y25fYjJ6dDVLOEJrS1NZM1NBdVdUd1M3cW9faVhObUhCUEpYMWdzYmltRnltNnM?oc=5"
+    "title": "농협은행, 40세 이상 명예퇴직 받는다",
+    "source": "TradingView",
+    "date": "11.24 17:18",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUQVRoM0RGc0tYMHFCdENJbEo1LTdhVkhhbVhpZy1PM3Fjcndxem9Kd0s2ZGJ6Zi1JUy13MDBYY3Vyc0tSRnYtdlItb1JmRGVPeWtfb3JPZWg1ZjVqZFNNTEdaWURZWXo2?oc=5"
    },
-   "articles": []
+   "articles": [
+    {
+     "title": "농협은행, 40세 이상 명예퇴직 접수…최대 40개월치 임금 지급 - 머니투데이",
+     "source": "머니투데이",
+     "date": "11.24 15:57",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LeV9qdG85MURncDlHR1laZEVqdUhOUEJ6elZxVUJEdV91WG5kall0MzJyZjJTTmhOSXZ3YVVYa056Vno1dWc2VDdrLWlWUXJzcVpMdnpTWTJxY0RvVHVBTG53SHBOU3B5UWNPbFFIY2hPZDZkVUJBSdIBfkFVX3lxTE96V29raW51emNfZjFFZlhzZlM1dDRsZVJRdzlmRWJ4WU9yT3liYlZjNlk2ZHFkQVl6TFNUNDFiRWVRdHpya0V2U0hva2JsYm5pdnhLY01SUWRWZ0huakstbGpGZVByM3BlMWZwak10ZjZ3dUV0bmNucndiU2VsZw?oc=5"
+    },
+    {
+     "title": "농협은행 올해 명예퇴직 신청…40세 이상 대상",
+     "source": "TradingView",
+     "date": "11.24 15:57",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUcUpCa0MxemZjWmM3b3QzcFlrSDRuamdmS2FtZ2E4aXE3cjNEUVNNd3dsLXVvYV9xR2dERGRfOS1relBQcmNYX3NGRXpJWlBBWEhnal8tSGFBMnpTRG1ydnRmNlBVTWJpN0E?oc=5"
+    }
+   ]
   },
   {
    "company": "우리은행",
@@ -502,27 +488,45 @@
    "articles": []
   },
   {
-   "company": "기타 기업",
-   "count": 35,
+   "company": "IBK기업은행",
+   "count": 1,
    "people": "",
    "latest": {
-    "title": "코카콜라음료마저...3년 연속 희망퇴직 By EBN",
-    "source": "Investing.com 한국어",
-    "date": "12.04 19:38",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XRWg4S01GZWpJdmlvV0VDSFltMlRlRXlvRWpGdHZES0pfdXJtMGZqS0poNUp2SGoxTjh1Ri0yRkxHT1lqY1dVZEIwR3VuQ0stemdZcnBMYjlIaU9DLXVpRXpyMjYteWx4TEdyMU5ONFU?oc=5"
+    "title": "기업은행, 총인건비제 규제로 올해도 희망퇴직 없다",
+    "source": "뉴스핌",
+    "date": "11.27 16:14",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xQjlaRUlZSUN3M3NIZEpoM21NOWhIbVlRUWdXbmtnWUNGeEdMcTYzdEhpNFdqMG5GdElEV3g1b2gzWFdVWktfUjJDcERWem1nbGpjQW92WEwyNEhh?oc=5"
+   },
+   "articles": []
+  },
+  {
+   "company": "기타 기업",
+   "count": 30,
+   "people": "",
+   "latest": {
+    "title": "코카콜라, 3년 연속 희망퇴직…만 45세 이상 전 직군 대상",
+    "source": "뉴시스",
+    "date": "12.04 19:57",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YLUpncmxCYjN3eFpkWmh6eEJVMG54NmVmVHJYdWEyanRpS2QwelFTOHFfakZLQ1BTY09KOUl3NVpSa3Qxc1ZtVEhuTGFLY1FrTm5tYU5uaG9mWl84dGhOTdIBeEFVX3lxTE1sTS1oS0F4aHh1dFhTVHZ5aEpkWVI2OUUxeWJBV3lnWnp1ZFphYUFtdG5pbVVxN2JqaWs2Z2xweWp6QmxMQklPLWNNc0pPYmN1X3pIZ1B2QUVFQm11VzlYSEU2Rm8xNmpLRnk1UDcybHN4YXBIZUU4Sw?oc=5"
    },
    "articles": [
+    {
+     "title": "코카콜라음료마저...3년 연속 희망퇴직 By EBN",
+     "source": "Investing.com 한국어",
+     "date": "12.04 19:38",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XRWg4S01GZWpJdmlvV0VDSFltMlRlRXlvRWpGdHZES0pfdXJtMGZqS0poNUp2SGoxTjh1Ri0yRkxHT1lqY1dVZEIwR3VuQ0stemdZcnBMYjlIaU9DLXVpRXpyMjYteWx4TEdyMU5ONFU?oc=5"
+    },
+    {
+     "title": "코카콜라음료마저...희망퇴직 돌입, 3년 연속",
+     "source": "www.ebn.co.kr",
+     "date": "12.04 19:35",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOcGx6WUwwTG56UEdpZ24xNjREd0RwazJXMEdheGpObzg2TkhzQktUT1pUYzlZanVlZmNQdjVJamtJMzc2UF93OWl4YzVSOWpZcS1vTlFtenlzaFdFc2pzYjVTZG9nSmNj?oc=5"
+    },
     {
      "title": "코카콜라음료, 희망퇴직 실시… \"시장 환경 변화 대응\"",
      "source": "매일일보",
      "date": "12.04 19:28",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tdDBXR0ZEa0p0TDYwM1Q4a0xkbFRvaGJvaWxSbHJYRHFtd1NpY0w3Z2ZsUFVRUmp4c21VczdtaTl2dHZEVVo2d1p0WnBaR1YxQkF6Wl9pYUtKWnh5bFFjWEZoUkQ?oc=5"
-    },
-    {
-     "title": "코카콜라음료, 3년 연속 희망퇴직… 만 45세 이상 전 직군 대상",
-     "source": "Chosunbiz",
-     "date": "12.04 19:26",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWJKaC0yT1RhamthS0ltLXhjQ01yVFF2bmV1X0llaW8yRS10Z1hnNWR5aGJmMXVqTm5UYzNnMS1COGZKSDJJcDRDUzZLNThnQ256VEV0bGtHM3BmYlYtQkJYV0QxZjhvaGJoM2N5bGpIa0U2THlzM3RlbE1MQkhxek1FSEw4QQ?oc=5"
     },
     {
      "title": "코카콜라음료, 3년 연속 희망퇴직…전직군으로 확대",
@@ -535,18 +539,12 @@
      "source": "뉴스웨이",
      "date": "12.04 17:53",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZWUFRV0MyZHBjQkJxajBrOWRtWnhZOG9XQk5kc1M2ZmgwUTAzTzc3cG8zZ2tzNi1kamlZeC1jdzVJb0VRdVYyUXM2UU1TdVB0ZWRlWXRPcnNnWVFpOHdSTGw1alpoZGFoZnc?oc=5"
-    },
-    {
-     "title": "전남광주통합특별시의회 최선국 의원 공립 중·고교 교원 명예퇴직 수당 58.4%(92.9억) 감액",
-     "source": "일간투데이",
-     "date": "12.04 12:59",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85Z256NWN2UHJTOWJqMEg1eDkwTlF6RzVpaUhRaUVOOHJVMmRyb0JWLUFFaFRPdldvcjFSU1lCRjNzd1l1TGYxYUdhWm1US0lQSDZiZjRWUVZpM2ZJRmJ3dkpIeVVsMkFvNHRN?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-04 19:45",
- "news_updated": "2026-12-04 20:49",
- "bids_updated": "2026-12-04 20:49",
- "updated": "2026-12-04 20:49"
+ "retire_updated": "2026-12-04 21:57",
+ "news_updated": "2026-12-04 21:57",
+ "bids_updated": "2026-12-04 21:57",
+ "updated": "2026-12-04 21:57"
 }
