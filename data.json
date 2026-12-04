@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "산업은행, 퇴직연금·뱅킹에 비정상 접근…정보유출 우려",
+   "source": "전자신문",
+   "date": "12.04 22:18",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NVGQ2X0VRM214QmRNTnNzMVR3VUhudDQwWjJvcVotdFdjX0tySTN4Q0RLSnNJb1NzVzRiZnp1VnpIWmlIWE5EcExjWFZTdw?oc=5"
+  },
+  {
    "title": "KB국민은행, 고용부 주관 퇴직연금사업자평가 우수사업자 선정 … 적립금 11조원 돌파",
    "source": "워크투데이",
    "date": "12.04 21:47",
@@ -151,12 +157,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLU1pQ05WNDJpNy1YWXYzYVFfd0x5Vld6NkNuSVBDVkNxN05hcVhpUGRielJWV1JYc2JCc0hfTkhRS190UEV4TmNva25EUk05MS01VF9ucnBEQ0FkbXY3RVoxY1pQQ2s4OW93VnZmTTBmUVBFRVk2Q1QwSElOOEZlMnFycWcxbGZPclNqZnlR?oc=5"
   },
   {
-   "title": "[현장] 김재현 상명대 교수 “퇴직연금 의무화, 중퇴기금이 영세사업장 담을 ‘큰 그릇’ 돼야”",
-   "source": "CEO스코어데일리",
-   "date": "12.04 16:44",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XMnFaZkVfQ2wwbEdiaUd6a3lwUDNQeUd3Nzh3d2RjWUxrTkdVZG16RTBPMVNGZjAzcEI1N0w4VTJJWGhXaGxZN2ZtaC1SX3lpSldmY05MUFBPMks1d3cxazFUckJjUW9D?oc=5"
-  },
-  {
    "title": "KB국민은행, 퇴직연금사업자 평가 우수사업자 선정…디폴트옵션 경쟁력 입증",
    "source": "퍼블릭타임스",
    "date": "12.04 16:30",
@@ -281,12 +281,6 @@
    "source": "비즈워치",
    "date": "12.04 09:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DTnV3ZEQ2SkgzTnd5elBWRXVOVVltMzl0TVhzN09CMVJHbUFtY1FPMXlic0FMZGFTQ3djdXI2SEYtSGhJVDRZOG1BNC03NGNOSHF2ZXZIT3JHTVdhWWtBVmpoUWhTdW1kUmc?oc=5"
-  },
-  {
-   "title": "한화생명, 퇴직연금 디폴트옵션 안정투자형 상품 수익률…전체 사업자 1위 기록",
-   "source": "데일리매거진",
-   "date": "12.04 08:20",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nOEVsaDhyU1J6MWpFa1V3VXNzbUtWajJtR0JFcUMzbFFQN1ZldzFHQ0IyWUVjemRmM3V5aGVLMTE3MUlfUHZBUmZBdWRyWFprREJ3Y1ozUDZKbS1TYUxOMWw2cGgxNHA5QzBWbmZ3NWd3T3J3M29rNkxhVQ?oc=5"
   },
   {
    "title": "500조 퇴직연금, 75%는 원리금보장 상품에…“안전은 죄가 없다” [이병희의 연금술사]",
@@ -488,18 +482,6 @@
    "articles": []
   },
   {
-   "company": "IBK기업은행",
-   "count": 1,
-   "people": "",
-   "latest": {
-    "title": "기업은행, 총인건비제 규제로 올해도 희망퇴직 없다",
-    "source": "뉴스핌",
-    "date": "11.27 16:14",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xQjlaRUlZSUN3M3NIZEpoM21NOWhIbVlRUWdXbmtnWUNGeEdMcTYzdEhpNFdqMG5GdElEV3g1b2gzWFdVWktfUjJDcERWem1nbGpjQW92WEwyNEhh?oc=5"
-   },
-   "articles": []
-  },
-  {
    "company": "기타 기업",
    "count": 30,
    "people": "",
@@ -543,8 +525,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-04 21:57",
- "news_updated": "2026-12-04 21:57",
- "bids_updated": "2026-12-04 21:57",
- "updated": "2026-12-04 21:57"
+ "retire_updated": "2026-12-04 23:06",
+ "news_updated": "2026-12-04 23:06",
+ "bids_updated": "2026-12-04 23:06",
+ "updated": "2026-12-04 23:06"
 }
