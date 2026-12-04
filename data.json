@@ -440,12 +440,14 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803949&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다."
+ ],
  "sample": false,
  "retire": [
   {
    "company": "NH농협은행",
-   "count": 4,
+   "count": 5,
    "people": "",
    "latest": {
     "title": "농협은행, 40세 이상 명예퇴직 받는다",
@@ -465,6 +467,12 @@
      "source": "TradingView",
      "date": "11.24 15:57",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUcUpCa0MxemZjWmM3b3QzcFlrSDRuamdmS2FtZ2E4aXE3cjNEUVNNd3dsLXVvYV9xR2dERGRfOS1relBQcmNYX3NGRXpJWlBBWEhnal8tSGFBMnpTRG1ydnRmNlBVTWJpN0E?oc=5"
+    },
+    {
+     "title": "은행권 연말 칼바람 시작되나...농협은행, 10년 근속·40세 이상 직원 대상 명예퇴직 신청",
+     "source": "생생비즈플러스",
+     "date": "11.24 14:01",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZURxZUdWOHE4SENZWm54bmlkMzJCeUhDa1pkb0FtdzlSNGE2Z215RjRJQW5hdUV4NDlsUXhDYXhQaFo1UUg1QVp2OXo0LVBLN3h6ZmRXd1ZHQk5yOUk2RzFuMS05WmE5c3Jtdw?oc=5"
     },
     {
      "title": "“최대 40개월치 임금 준다”…농협은행, 40세부터 희망퇴직",
@@ -494,6 +502,18 @@
    ]
   },
   {
+   "company": "LG전자",
+   "count": 1,
+   "people": "",
+   "latest": {
+    "title": "LG전자, 하위 고과 C등급 20% 강제 할당 논란…과거 저성과자 희망퇴직 대상 포함",
+    "source": "스트레이트뉴스",
+    "date": "12.03 16:41",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wNDhHWjUzbHdPeFRTakpLWXhUdkhjc2dYeEdPNFlJdkJvclNTRnJzeGRtSVVxREVONmd1NTAwaGhVdEVFS09KdmNuX2IyenQ1SzhCa0tTWTNTQXVXVHdTN3FvX2lYTm1IQlBKWDFnc2JpbUZ5bTZz0gF3QVVfeXFMTnA0OEdaNTNsd094VFNqSktZeFR2SGNzZ1h4R080WUl2Qm9yU1NGcnN4ZG1JVXFERU42Z3U1MDBoaFV0RUVLT0p2Y25fYjJ6dDVLOEJrS1NZM1NBdVdUd1M3cW9faVhObUhCUEpYMWdzYmltRnltNnM?oc=5"
+   },
+   "articles": []
+  },
+  {
    "company": "우리은행",
    "count": 1,
    "people": "",
@@ -507,15 +527,21 @@
   },
   {
    "company": "기타 기업",
-   "count": 31,
+   "count": 39,
    "people": "",
    "latest": {
-    "title": "세아제강, 희망퇴직 접수···철강 업계 인력 감축 번지나?",
-    "source": "스틸데일리",
-    "date": "12.04 05:12",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fVUNDMVRPRG54NTBERndXa2ZXdXB0NVRTY2dxcnZHTTJDMGs3VHg5YjdSTjM0U1NUVnU1U2FDd1dFSWNHV3FObWYtVURXeGhfclZtaHVkekRJNUEzblFBNUEzcnUzSG10dFJGOUxUcHR5dXQt0gF0QVVfeXFMT19VQ0MxVE9Ebng1MERGd1drZld1cHQ1VFNjZ3FydkdNMkMwazdUeDliN1JOMzRTU1RWdTVTYUN3V0VJY0dXcU5tZi1VRFd4aF9yVm1odWR6REk1QTNuUUE1QTNydTNIbXR0UkY5TFRwdHl1dC0?oc=5"
+    "title": "전남광주통합특별시의회 최선국 의원 공립 중·고교 교원 명예퇴직 수당 58.4%(92.9억) 감액",
+    "source": "서울뉴스통신",
+    "date": "12.04 11:54",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kNjRKQUFYd2lhMzF2LUROOHFrNDYtX3hFdzAyaTllT3BSYUpkcjRoZXBwNGtDbEQ0ZG5jZkx4ajJsSFpRdklKZFpFZjc2cGxWdVUyVHh2MDZpVTBaeVNia3RLc082TzRqR1g4?oc=5"
    },
    "articles": [
+    {
+     "title": "세아제강, 희망퇴직 접수···철강 업계 인력 감축 번지나?",
+     "source": "스틸데일리",
+     "date": "12.04 05:12",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fVUNDMVRPRG54NTBERndXa2ZXdXB0NVRTY2dxcnZHTTJDMGs3VHg5YjdSTjM0U1NUVnU1U2FDd1dFSWNHV3FObWYtVURXeGhfclZtaHVkekRJNUEzblFBNUEzcnUzSG10dFJGOUxUcHR5dXQt0gF0QVVfeXFMT19VQ0MxVE9Ebng1MERGd1drZld1cHQ1VFNjZ3FydkdNMkMwazdUeDliN1JOMzRTU1RWdTVTYUN3V0VJY0dXcU5tZi1VRFd4aF9yVm1odWR6REk1QTNuUUE1QTNydTNIbXR0UkY5TFRwdHl1dC0?oc=5"
+    },
     {
      "title": "은행권 연말 희망퇴직 '몸값' 높아진다",
      "source": "www.ebn.co.kr",
@@ -539,18 +565,12 @@
      "source": "웹이코노미",
      "date": "12.01 17:14",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tUkFfRmJoMm1qNXVrM0t4TzgyMGtkVi1FbG51WEcyZ0NKSWVReEVxQU5YTDFjZzZEWUVpMVdkdVJrdGJnZm8zR0NiMTMwQ3c0YVdKUDdrRzJOWG5RSERlQUtGQnJUS0d5RzhsQ1F3YUZnUQ?oc=5"
-    },
-    {
-     "title": "희망퇴직도 못 하는 국책은행…정년 65세에 인력 운용 부담 커지나",
-     "source": "이데일리",
-     "date": "11.30 16:28",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONjE2SkpaQUh1cndsRzBpa0NKVk5jekZuejlKZ0o1dUVKLVlHYmhzdEVEMWtuVkZEQmIxNFM4VGhKQzhZdDJHR2tFRU5BWFRUdGVSV1BWYXk3LXpuWVpEcWUzSVU0NnQwc3hLakp6b3Rqa0ZVNF9LODBPTFA0eXhvSw?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-04 10:33",
+ "retire_updated": "2026-12-04 12:31",
  "news_updated": "2026-12-04 10:33",
- "bids_updated": "2026-12-04 10:33",
- "updated": "2026-12-04 10:33"
+ "bids_updated": "2026-12-04 12:31",
+ "updated": "2026-12-04 12:31"
 }
