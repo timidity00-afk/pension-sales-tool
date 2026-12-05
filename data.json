@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "\"국민연금공단, 기금형 퇴직연금 사업자 참여해야\"…국회 토론회서 노후소득보장 해법 모색",
+   "source": "컨슈머타임스",
+   "date": "12.05 16:57",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxT3hLTFh1SkVScFpkdXN4ZWNUZWtFVm9PUDdLNE9Db3pucm95ZkVZU29ReXpwdzlvcDF2bGYtRTNubXQ0ek8yQzQ0NGhhRS04eVZ2Vm5Oc1NPOU5qcUw2NWlFREdDX2NlUWc?oc=5"
+  },
+  {
    "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성",
    "source": "한겨레",
    "date": "12.05 16:08",
@@ -29,6 +35,12 @@
    "source": "글로벌뉴스통신GNA",
    "date": "12.05 11:40",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pSXRLMXI2d1k3YVpCakM2czhYYWpjcm16UmRTdXFlM05QdkRtRDlrdUQ4eVlxOU1tVEx1VVd0Ym42T0cwTmJDSWh0N1pvMDZiekZuTmpFdk9pNmdUSVVSaXY4YWlPTkFld2dNRzBBUzFlMHFE?oc=5"
+  },
+  {
+   "title": "산업은행 퇴직연금·뱅킹 시스템 해킹, 고객 개인정보 유출 가능성은? 🔐",
+   "source": "뉴닉",
+   "date": "12.05 10:21",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10TkRkaC1TbFlsbmNmTUY4eFhoNDZKbkhxdkhkc1N4eDg3MWdVdXRBTnNHZ0VqakFBRy0wRFkta2JhN1MxTVZJSXlUN0U1VGxJd3FJ?oc=5"
   },
   {
    "title": "KB국민은행, 퇴직연금 ‘우수사업자’ 올라…“투자의 시대에서 관리의 시대로”",
@@ -91,12 +103,6 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NVGQ2X0VRM214QmRNTnNzMVR3VUhudDQwWjJvcVotdFdjX0tySTN4Q0RLSnNJb1NzVzRiZnp1VnpIWmlIWE5EcExjWFZTdw?oc=5"
   },
   {
-   "title": "산업은행 퇴직연금·뱅킹 시스템 외부접근…고객정보 유출 가능성",
-   "source": "뉴시안",
-   "date": "12.04 20:13",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4aEJiTDRDMTRPajVYRk9aTkFFTm9qaXpKTEJ4OUxVMWw5TVcxUkRoQmtmU0Y5UHNEYThiUGo0Q05VenRQZTRXVHBmOWtHR1lIelZQVmRwdkFfaGRYYXhRMzZvU0I2QW5RZDVQNA?oc=5"
-  },
-  {
    "title": "11일 '2026년 퇴직연금 트렌드(기금형 제도)와 이슈 세미나'에 참석한 기업 인사ㆍ퇴직연금 담당자들이 연금컨설팅팀 이성희 노무사의 설명을 듣고 있다.(사진=미래에셋증권)",
    "source": "전자신문",
    "date": "12.04 20:01",
@@ -139,12 +145,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tS3Z5R3BLZzlsTEtpZWpHQ2ZTajhjb1l4QXZwLUNwS1VwX2JSd1dmeVk4TjBiRG5hRUpVSnJfRV96RTlQMkg2WktHeWFzZHpMVm1FTFJMdzJmbGxNWkJIalNZRG9vcl9RVlE?oc=5"
   },
   {
-   "title": "산업은행 ‘퇴직연금·뱅킹 시스템’ 해킹 정황…“신용정보 유출 가능성”",
-   "source": "KBS 뉴스",
-   "date": "12.04 18:32",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OR0pZWjhGejZueDFBMmVCckNramYwQzZpSXRGcGYyYm5QM1hJOUo5Z0tPNEVUdXJaNXRiall5bXFmR19HYllZNFdmQ1FITjE4QkF0d2UyYnJrQVFUSlZfZ0ZCZE9wdw?oc=5"
-  },
-  {
    "title": "산업은행 '해킹'에 퇴직연금 등 정보 유출 정황…금융당국, 5일 현장점검(종합)",
    "source": "뉴시스",
    "date": "12.04 18:27",
@@ -157,10 +157,10 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhajhNeWhPLUp6M3RDS3FYOHhEdXZtOHo4MDk5UlRvNDdjVUkxajVhUWF0MGF4cW9IeWZpR183LWVLQWdmWXVkbU9wUzJrbkxpYzJWckhZYVRYX01ockpra3JLSXhsRjdEWllDaGVHbWZ3MTRh0gF0QVVfeXFMUGFqOE15aE8tSnozdENLcVg4eER1dm04ejgwOTlSVG80N2NVSTFqNWFRYXQwYXhxb0h5ZmlHXzctZUtBZ2ZZdWRtT3BTMmtuTGljMlZySFlhVFhfTWhySmtrcktJeGxGN0RaWUNoZUdtZncxNGE?oc=5"
   },
   {
-   "title": "산업은행도 뚫렸나…퇴직연금·뱅킹 시스템 비정상 접근 정황 포착",
-   "source": "강원도민일보",
-   "date": "12.04 17:56",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SnJmUkVsR2MwUmJXUFAwNlQzTEREZXNFa2EtWkdzOUxsczBieWYzTFRockRDQXJvOGhUXy16dUVDeTFnM3NBeHdpOUhEcWRKUk5zMHZ6bUFCcnIzVjNsWVVxdE9tZ1E?oc=5"
+   "title": "[속보] 산업은행 “퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사”",
+   "source": "중앙일보",
+   "date": "12.04 17:50",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLNUFFRGc0UG1KaGp4Y1pfWlctTjVmd2JiblN2MlhiTWN4UDdwNmsxOUZNX2hFc0JOQURSb1JRREJmVFhEWkhBUmdFUTlUX01oOUczMEVB?oc=5"
   },
   {
    "title": "산업은행도 뚫렸나…퇴직연금 고객정보 유출 가능성에 긴급 보안 조치",
@@ -331,6 +331,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjd1pXSnZwZzd3UmV1UmFFZVlfTkpzOU5FYkVjSWpRN2FhbWVXWVk5dUlVZUI4NHF1MFdNLVhMM3ptc2sxeTQzS1UwT1RVc3pQLVFORkdkN0xtRVlGUGRZeUUxcU16bHc?oc=5"
   },
   {
+   "title": "iM증권, 퇴직연금사업자 평가 첫 특별상…적립금 충족률 1위",
+   "source": "뉴스핌",
+   "date": "12.03 10:14",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNXy1LWm0tWFV2cFhWbmRPbmctQ2RLWFEwRVg2NE9udUdISE9lZWVSMGc2N3lmSXZsdXEzVVVjeUN2d2dhVVlHMmhiTktZV0RCUmdxZmp4MFNKSUVD?oc=5"
+  },
+  {
    "title": "노동부 우수 퇴직연금사업자 평가, 현장에선 ‘무쓸모’",
    "source": "매일노동뉴스",
    "date": "12.03 06:30",
@@ -341,12 +347,6 @@
    "source": "대한민국 정책브리핑",
    "date": "12.03 06:05",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRDlwdV9mQ05INS1OWUJsRDNVWGtPalk5cVJiZHBlQjQ5TDlSYXlVczFtMzNYQm13MkxObVpqQmhXZmlwdF9zUWY2TDVKN0RFRWtnZk5kQktvWmVHTXMxb1JXR3pZN2NyNVBEemwyY2oxUEJMZnJ3NmJ3S1JzZ215QkhwTFNSNENseE9R?oc=5"
-  },
-  {
-   "title": "NH투자증권, 퇴직연금 우수사업자 3년 연속 선정…고용부 장관상",
-   "source": "농민신문",
-   "date": "12.02 17:33",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56TGh4WlFVNnZDNDFGREJ0ZDBweUxsVGM0TEI3SmdJSXhxS3pQRmdxRUJoWEh3MVdPb1FTQ1diTGZhcF9tR0RKTURYalFmWkJHZEx4RmdMU2VsZw?oc=5"
   }
  ],
  "bids": [
@@ -507,7 +507,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 45,
+   "count": 44,
    "people": "",
    "latest": {
     "title": "은행 희망퇴직 45세엔 월급 2년치…정년까지 13년치 추산",
@@ -549,8 +549,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-05 17:06",
- "news_updated": "2026-12-05 17:06",
- "bids_updated": "2026-12-05 17:06",
- "updated": "2026-12-05 17:06"
+ "retire_updated": "2026-12-05 18:18",
+ "news_updated": "2026-12-05 18:18",
+ "bids_updated": "2026-12-05 18:18",
+ "updated": "2026-12-05 18:18"
 }
