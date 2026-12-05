@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "\"연금계좌 절세 혜택 적극 활용해라\"…노후자산 불리는 투자 전략",
+   "source": "뉴시스",
+   "date": "12.06 05:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ycGt5YW1CUDlSaTNaUkdxdDZXNWljc3h2T3RKbklKUGtpRmRPSC1QTHlnVy1vbDAwYzNpTnJROGVtZ3hIdVBDR3RPcFYtVjRvWTJPS2c5MnFXU3ZYOVNtMdIBeEFVX3lxTE5yRzZjcUprLWhpaGx6NENKZEJZY1lQZUs5OEVvSHlwQ3NYR0dYcy0wQUZ2cG9Ub05TMVAzbERpMkhEY0dEUWVtV0RqZ3JUV2lKMjFUT1JPeDdCQk1hOUlxVzFjRUJUcTgya2xFSG1HM0tFeThtT0dYLQ?oc=5"
+  },
+  {
    "title": "KB국민은행, 퇴직연금 평가 우수사업자 선정…39곳 중 상위 20%",
    "source": "비즈월드",
    "date": "12.05 22:27",
@@ -23,6 +29,12 @@
    "source": "한겨레",
    "date": "12.05 16:08",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UalBLdWR1bWQ5Z3o5SG5PcGF1UXIyY2NmUFU0aXU4dER1OTNlcko2MHNkaHJMQ0N5T1kyb2w2bmpuTm1uZlpSMG0xZk5vYlFlODB0b1N0cWY1MEwzUHFlcGJKUXNOUHc?oc=5"
+  },
+  {
+   "title": "산업은행 '해킹'에 퇴직연금 가입정보 유출…\"정확한 규모 파악 중\"",
+   "source": "하이테크정보",
+   "date": "12.05 14:16",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yb0RValZhMV9PYjlmSm9kSlNXWFYyaE9LM2dSUXpVeUlya3FncWREWXIxVmx4dGctMGpnQ1hjcjhXMGVCd0s2U3VYUHRjOVpEVGNGakNnd0IxVVcxNnN1N1F0dl9YdEZh?oc=5"
   },
   {
    "title": "기금형 퇴직연금 도입 논의…국민연금공단 참여·민간 금융사 경쟁 쟁점",
@@ -239,12 +251,6 @@
    "source": "법률방송뉴스",
    "date": "12.03 16:58",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1dm9BeEpLMUxKSnlOVXpubUUzNjN3REc2WkVsbG41a09mNW1zRGpxNUtaUnhvYzREYmktMUxlZjltVU91VGxtZWp1eGstVVNqUTBlVWpPTGJ2ZGVoMHVBWXExaHg?oc=5"
-  },
-  {
-   "title": "4대 금융지주 '기금형 퇴직연금' 대비해 운용역량 결집, 국민연금 등판도 주시",
-   "source": "비즈니스포스트",
-   "date": "12.03 16:12",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zcGotU1JfWFUzcW9abDlhVmRGMzl5VjE1djJqXzE1ME1hVl9DREpGUXBIU3dlaUpNSUhyUDcwb0xzUm9nQjZhODRMSzJ0c0hkdUlNVjliNGFTZmFka0tLNDlaTGE3ZVJRb09xWExLZDVETGc?oc=5"
   },
   {
    "title": "한화생명, 퇴직연금 디폴트옵션 안정투자형 1년 수익률 ‘전체 사업자 1위’",
@@ -465,7 +471,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 41,
+   "count": 42,
    "people": "",
    "latest": {
     "title": "은행 희망퇴직 45세엔 월급 2년치…정년까지 13년치 추산",
@@ -507,8 +513,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-06 04:43",
- "news_updated": "2026-12-06 04:43",
- "bids_updated": "2026-12-06 04:43",
- "updated": "2026-12-06 04:43"
+ "retire_updated": "2026-12-06 05:37",
+ "news_updated": "2026-12-06 05:37",
+ "bids_updated": "2026-12-06 05:37",
+ "updated": "2026-12-06 05:37"
 }
