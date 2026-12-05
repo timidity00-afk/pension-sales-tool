@@ -217,6 +217,12 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVJ0bjFBNTZXaUhydFcwSmd1ekRGMUpqc2xCZ0N5R1pqRjJWRGhHejM2SkhVNWpYajdPWmZLcnRkcDhjVnE3cl9tRzMtOWRFekdyQ2FfR2hhX0Rqd1Y2TXQwdEFxSlRtZXp4XzFhT24wM240OWliZ1N0aTg1Mm53ZTVJQWE?oc=5"
   },
   {
+   "title": "한화생명, 퇴직연금 저위험 상품 1년 수익률 17.74%",
+   "source": "라이센스뉴스",
+   "date": "12.04 14:40",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3MnZpVTVLOW03WE0yNERnVkR2UFpLeHdUUFV1Vlo1aFdqZTBQd0tpVG5kcFlFTTFEeUFkTGlrLTBsV3dPT19FTTFZLUhlUkF4cFpkM0JSbnpKdG1uSXZQU0dvZWszcXJvWGRN?oc=5"
+  },
+  {
    "title": "與이용우 \"국민연금, 퇴직연금 운용에서 적극적 역할 해야\"",
    "source": "연합인포맥스",
    "date": "12.04 13:04",
@@ -439,7 +445,7 @@
  "retire": [
   {
    "company": "NH농협은행",
-   "count": 4,
+   "count": 3,
    "people": "",
    "latest": {
     "title": "농협은행, 40세 이상 명예퇴직 받는다",
@@ -459,12 +465,6 @@
      "source": "생생비즈플러스",
      "date": "11.24 17:00",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZURxZUdWOHE4SENZWm54bmlkMzJCeUhDa1pkb0FtdzlSNGE2Z215RjRJQW5hdUV4NDlsUXhDYXhQaFo1UUg1QVp2OXo0LVBLN3h6ZmRXd1ZHQk5yOUk2RzFuMS05WmE5c3Jtdw?oc=5"
-    },
-    {
-     "title": "농협은행, 40세 이상 명예퇴직 접수…최대 40개월치 임금 지급 - 머니투데이",
-     "source": "머니투데이",
-     "date": "11.24 15:57",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LeV9qdG85MURncDlHR1laZEVqdUhOUEJ6elZxVUJEdV91WG5kall0MzJyZjJTTmhOSXZ3YVVYa056Vno1dWc2VDdrLWlWUXJzcVpMdnpTWTJxY0RvVHVBTG53SHBOU3B5UWNPbFFIY2hPZDZkVUJBSdIBfkFVX3lxTE96V29raW51emNfZjFFZlhzZlM1dDRsZVJRdzlmRWJ4WU9yT3liYlZjNlk2ZHFkQVl6TFNUNDFiRWVRdHpya0V2U0hva2JsYm5pdnhLY01SUWRWZ0huakstbGpGZVByM3BlMWZwak10ZjZ3dUV0bmNucndiU2VsZw?oc=5"
     }
    ]
   },
@@ -486,18 +486,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OWUF0emhWTzZfVnJ3azQ2NFphUlN5aEN2cHpHZTQxekQ1M1lsb3dBSzZNSWxzbVM0dUpNR3RLa19sZUVZOUFNVFJOR0FIZG9uZ0Fzd2FPckpBT2JnYkJTcGV1TXNzeGM?oc=5"
     }
    ]
-  },
-  {
-   "company": "LG전자",
-   "count": 1,
-   "people": "",
-   "latest": {
-    "title": "LG전자, 하위 고과 C등급 20% 강제 할당 논란…과거 저성과자 희망퇴직 대상 포함",
-    "source": "스트레이트뉴스",
-    "date": "12.03 16:41",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wNDhHWjUzbHdPeFRTakpLWXhUdkhjc2dYeEdPNFlJdkJvclNTRnJzeGRtSVVxREVONmd1NTAwaGhVdEVFS09KdmNuX2IyenQ1SzhCa0tTWTNTQXVXVHdTN3FvX2lYTm1IQlBKWDFnc2JpbUZ5bTZz0gF3QVVfeXFMTnA0OEdaNTNsd094VFNqSktZeFR2SGNzZ1h4R080WUl2Qm9yU1NGcnN4ZG1JVXFERU42Z3U1MDBoaFV0RUVLT0p2Y25fYjJ6dDVLOEJrS1NZM1NBdVdUd1M3cW9faVhObUhCUEpYMWdzYmltRnltNnM?oc=5"
-   },
-   "articles": []
   },
   {
    "company": "IBK기업은행",
@@ -555,8 +543,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-05 22:35",
- "news_updated": "2026-12-05 22:35",
- "bids_updated": "2026-12-05 22:35",
- "updated": "2026-12-05 22:35"
+ "retire_updated": "2026-12-05 23:36",
+ "news_updated": "2026-12-05 23:36",
+ "bids_updated": "2026-12-05 23:36",
+ "updated": "2026-12-05 23:36"
 }
