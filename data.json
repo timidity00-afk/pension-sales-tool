@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "“퇴직연금 가입정보 유출 가능성”…국책은행인 산업은행서도 해킹 정황",
+   "source": "디지털데일리",
+   "date": "12.05 09:04",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TXlKaFp5SnJabkNwQUZyYnhPUXhSbUx0dVRaRy1xUkdVS2J2bnZhYWp1cEpFb0I0N21udFcxTnpUMHIwYTlLcEdoQUp0QnlzX2M2ODhRLVA3R2ZqWGU3SjR5TE4?oc=5"
+  },
+  {
    "title": "“국민연금공단도 퇴직연금 맡아야, 중소사업장부터 단계적 확대”",
    "source": "이투데이",
    "date": "12.05 08:30",
@@ -11,12 +17,6 @@
    "source": "파이낸셜포스트",
    "date": "12.05 08:15",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43THZ6SVYtLWlvQ29leUh5dTRSWFBhUzZGVFg2M2ZLeXd2SF9iUVN3NnN1LWx5RXNGVm1QZnJnSzdiTHU3Vmk2NzQ5ZEVRMXd0TGZ3YWpKVTZKbDVrMUFjZnRBUFMwclVmcEZVdTFwbFNRb0pP?oc=5"
-  },
-  {
-   "title": "\"은퇴해도 30년 남아\" 노후소득 공백에…연금보험 급부상",
-   "source": "이데일리",
-   "date": "12.05 07:30",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMG0xMklPOFJFRWlvaVZPWkpyWm56Mmhvb3dyUDNqUjhnbnRRaFVPWmpIbS1iaHo2a3lWTGlHNmxiaTV2ZXc5ZHl1QnhrUU93YnNDVDgtbG80RExWTHRQaWFkYzU5WnIyRlhGcXNqZmxySF96Q1gxMWY4MlFMQjJnVg?oc=5"
   },
   {
    "title": "KB·하나은행, 퇴직연금 시장 주도권 경쟁…디지털·AI 연금관리 강화",
@@ -208,7 +208,7 @@
    "title": "[현장] 김재현 상명대 교수 “퇴직연금 의무화, 중퇴기금이 영세사업장 담을 ‘큰 그릇’ 돼야”",
    "source": "CEO스코어데일리",
    "date": "12.04 16:44",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XMnFaZkVfQ2wwbEdiaUd6a3lwUDNQeUd3Nzh3d2RjWUxrTkdVZG16RTBPMVNGZjAzcEI1N0w4VTJJWGhXaGxZN2ZtaC1SX3lpSldmY05MUFBPMks1d3cxazFUckJjUW9D?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45RXd4NnpXajRQY2QyRlNiUDNkbWtHeXJfMlc1SWd3eERaSGNaWWtNZ2ZzbDlqbUN4TGl5dGFhTVh2TEd2c2tpWHNJV252OGozTEZ3bHlJcFk5b25VSVJrbGhzc183dzN5b2dZ?oc=5"
   },
   {
    "title": "KB국민은행, 퇴직연금 우수사업자 선정…디폴트옵션 은행권 최상위",
@@ -305,6 +305,12 @@
    "source": "보험신보",
    "date": "12.03 17:20",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ySWdHcEtKdzhGWnNlR1VzcEF4YXI2VUktWS05WjRER3lQdGVMU3VLaVprZzBTY3RIRDNJUGlhMGwtc2FnelNOZWlhVWtvbnJDYVZWU1FoYi0xMHBkUjFOQktqVjktMEJZTVZJ?oc=5"
+  },
+  {
+   "title": "한화생명, 퇴직연금 디폴트옵션 안정투자형 1년 수익률 ‘전체 사업자 1위’",
+   "source": "한국보험신문",
+   "date": "12.03 16:04",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLSG5LVG9za0w1VHAxeVVBSl9zX2tUOUNoaVpNeE11NUltTHEtZnRRbGVHUzdfMWJfOURyQkZTNFRGMTJrMkdSaHFWYVdjcnU4N3I1MHVTaUZWYXFBV2NQRUlsWjZiSV9YNkw40gFvQVVfeXFMTXZtUGJvWng3UVk4Y0RGVFNOaFpQXzhmSkNXYllpX3VzM29ZWkdzci1WZ0MxT1JRVE40QUlNTTRKcUVhY2xjOTJGaDFGU1p4QWF2eWJfc2gtaXhsOFJrYjl2NlY5Y2FmNzNYYmFpTS1N?oc=5"
   },
   {
    "title": "한화자산운용, 기금형 퇴직연금 시장 ‘정조준’…수탁법인 설립",
@@ -430,151 +436,9 @@
  ],
  "notes": [],
  "sample": false,
- "retire": [
-  {
-   "company": "NH농협은행",
-   "count": 5,
-   "people": "",
-   "latest": {
-    "title": "농협은행, 40세 이상 명예퇴직 받는다",
-    "source": "TradingView",
-    "date": "11.24 17:18",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUQVRoM0RGc0tYMHFCdENJbEo1LTdhVkhhbVhpZy1PM3Fjcndxem9Kd0s2ZGJ6Zi1JUy13MDBYY3Vyc0tSRnYtdlItb1JmRGVPeWtfb3JPZWg1ZjVqZFNNTEdaWURZWXo2?oc=5"
-   },
-   "articles": [
-    {
-     "title": "농협은행, 40세 이상 명예퇴직 받는다…최대 40개월치 임금",
-     "source": "연합뉴스",
-     "date": "11.24 17:00",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmbi1CdDI3NTkySHBVYjlsandtLTY0NVhSbE1OdDNLaF91OThsdnk5MmFYdWpLNndyVDM1LU13d0dINEdVY3BTUWxmN2t1bEcxZC1QN2VEUkI4cEXSAWBBVV95cUxPSVhwcl92VmtRbmtVdDJSa0JQa1VsT090ZW1QQklrd2M3Y1Q0d18xUEVMU2k1VmtIUElFQ1RNclIxTFJtUzVKWHlsdkN6YlFaaHdfcVRkWWhSTWJoOWowckE?oc=5"
-    },
-    {
-     "title": "은행권 연말 칼바람 시작되나...농협은행, 10년 근속·40세 이상 직원 대상 명예퇴직 신청",
-     "source": "생생비즈플러스",
-     "date": "11.24 17:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52ZURxZUdWOHE4SENZWm54bmlkMzJCeUhDa1pkb0FtdzlSNGE2Z215RjRJQW5hdUV4NDlsUXhDYXhQaFo1UUg1QVp2OXo0LVBLN3h6ZmRXd1ZHQk5yOUk2RzFuMS05WmE5c3Jtdw?oc=5"
-    },
-    {
-     "title": "농협은행, 40세 이상 명예퇴직 접수…최대 40개월치 임금 지급 - 머니투데이",
-     "source": "머니투데이",
-     "date": "11.24 15:57",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LeV9qdG85MURncDlHR1laZEVqdUhOUEJ6elZxVUJEdV91WG5kall0MzJyZjJTTmhOSXZ3YVVYa056Vno1dWc2VDdrLWlWUXJzcVpMdnpTWTJxY0RvVHVBTG53SHBOU3B5UWNPbFFIY2hPZDZkVUJBSdIBfkFVX3lxTE96V29raW51emNfZjFFZlhzZlM1dDRsZVJRdzlmRWJ4WU9yT3liYlZjNlk2ZHFkQVl6TFNUNDFiRWVRdHpya0V2U0hva2JsYm5pdnhLY01SUWRWZ0huakstbGpGZVByM3BlMWZwak10ZjZ3dUV0bmNucndiU2VsZw?oc=5"
-    },
-    {
-     "title": "농협은행 올해 명예퇴직 신청…40세 이상 대상",
-     "source": "TradingView",
-     "date": "11.24 15:57",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUcUpCa0MxemZjWmM3b3QzcFlrSDRuamdmS2FtZ2E4aXE3cjNEUVNNd3dsLXVvYV9xR2dERGRfOS1relBQcmNYX3NGRXpJWlBBWEhnal8tSGFBMnpTRG1ydnRmNlBVTWJpN0E?oc=5"
-    }
-   ]
-  },
-  {
-   "company": "롯데",
-   "count": 3,
-   "people": "",
-   "latest": {
-    "title": "롯데손보 정상화 칼 빼든 신한금융…내달 희망퇴직·중장기 인력 30% 감축 전망",
-    "source": "인베스트조선",
-    "date": "11.30 09:17",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazd4M0Y2dXZrUTR3RWNoYl9tQVBCZlMyN3I0VUpkdVNXMjhaMFNXa2RZaTJPX1A4R29UZXlMUFVrbEVIYjR6UWhfSmNqQ3ZEajRuOVgwQzZOWldyRzRzMDhITWI3cWxvRWY3ek5XOGh4ZE1qNmF2QWkzM2sxaXhpYTdZQQ?oc=5"
-   },
-   "articles": [
-    {
-     "title": "롯데손보, 내달 희망퇴직 실시",
-     "source": "서울경제",
-     "date": "11.29 15:32",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpLVVQSWVfa3ZXNHhRN1JJR2F5NlhFcnVXR25tYXREYm5kNG85dzVwUE0tTVZCUTZCT3A0cXU2ZFNrZUFIYlltN3NQUU5WUW1GSUHSAVNBVV95cUxQLVl3UWlHSGoxbDRRSklTa1FVaFN0YW1WRHpqWW5vbURVWkg5NjI0OGZkZVJvbzRkSEt5bmV5Nm1ObTNoaE1ZWWVWS04wOW52RnZ3RQ?oc=5"
-    },
-    {
-     "title": "[단독] \"조직 재정비 통한 효율화 제고\"...롯데손보, 희망퇴직 등 인력감축 추진",
-     "source": "청년일보",
-     "date": "11.29 08:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OWUF0emhWTzZfVnJ3azQ2NFphUlN5aEN2cHpHZTQxekQ1M1lsb3dBSzZNSWxzbVM0dUpNR3RLa19sZUVZOUFNVFJOR0FIZG9uZ0Fzd2FPckpBT2JnYkJTcGV1TXNzeGM?oc=5"
-    }
-   ]
-  },
-  {
-   "company": "LG전자",
-   "count": 1,
-   "people": "",
-   "latest": {
-    "title": "LG전자, 하위 고과 C등급 20% 강제 할당 논란…과거 저성과자 희망퇴직 대상 포함",
-    "source": "스트레이트뉴스",
-    "date": "12.03 16:41",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wNDhHWjUzbHdPeFRTakpLWXhUdkhjc2dYeEdPNFlJdkJvclNTRnJzeGRtSVVxREVONmd1NTAwaGhVdEVFS09KdmNuX2IyenQ1SzhCa0tTWTNTQXVXVHdTN3FvX2lYTm1IQlBKWDFnc2JpbUZ5bTZz0gF3QVVfeXFMTnA0OEdaNTNsd094VFNqSktZeFR2SGNzZ1h4R080WUl2Qm9yU1NGcnN4ZG1JVXFERU42Z3U1MDBoaFV0RUVLT0p2Y25fYjJ6dDVLOEJrS1NZM1NBdVdUd1M3cW9faVhObUhCUEpYMWdzYmltRnltNnM?oc=5"
-   },
-   "articles": []
-  },
-  {
-   "company": "우리은행",
-   "count": 1,
-   "people": "",
-   "latest": {
-    "title": "[단독] 우리은행 정진완 2기 닻 올렸다...희망퇴직·정기인사 착수",
-    "source": "중앙이코노미뉴스",
-    "date": "12.01 15:19",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oS0ZpZDNZZ0JGbjVkTTRGMnZ2LUNBY0RjY3d2dzhReUtfZ3g1dzFJbW1NNXRIVDZTc0lFWUNlckhKaDdwZkN0VGFHcnZfNmxTMFlCM2NOcEphdGhVdUlFVUtjMFpTUVViZFBzQXVtYmxtZw?oc=5"
-   },
-   "articles": []
-  },
-  {
-   "company": "IBK기업은행",
-   "count": 1,
-   "people": "",
-   "latest": {
-    "title": "기업은행, 총인건비제 규제로 올해도 희망퇴직 없다",
-    "source": "뉴스핌",
-    "date": "11.27 16:14",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xQjlaRUlZSUN3M3NIZEpoM21NOWhIbVlRUWdXbmtnWUNGeEdMcTYzdEhpNFdqMG5GdElEV3g1b2gzWFdVWktfUjJDcERWem1nbGpjQW92WEwyNEhh?oc=5"
-   },
-   "articles": []
-  },
-  {
-   "company": "기타 기업",
-   "count": 39,
-   "people": "",
-   "latest": {
-    "title": "코카콜라음료, 3년 연속 희망퇴직..수익성 악화에 인력 효율화",
-    "source": "한국정경신문",
-    "date": "12.05 07:51",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DNzJQMWtnZmxkbDF3NEllZjh0NFQ0bnBPVGxsdmJjQUdDcGRaNEwyM3ZOMW1WVlY2bUpiSXhOYkRZMDl0VmIxVGVWVHNOTUJ6QVE?oc=5"
-   },
-   "articles": [
-    {
-     "title": "코카콜라음료 3년 연속 희망퇴직…만 45세 이상 전 직군 대상",
-     "source": "Dosya Haber",
-     "date": "12.05 03:30",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Kclp5bkxpZGNIMl9KdXRMVFUyMkhiczhON2NBaUZ1b1FjQ2tFc2Vha3IwOHpWMC1hTjM2d0V0ZkhEclJWRHVFVUo0SGVqSnUzSVpWdlpRdXkyRktlaFF6d0M0elpib1E?oc=5"
-    },
-    {
-     "title": "코카콜라음료 `만 45세 이상` 희망퇴직 받는다…3년 연속 단행",
-     "source": "이데일리",
-     "date": "12.05 00:01",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLVZwZnlYX0hOVEhUUE1DcEhZZThLc0FyZVBIcXhEM05wczhfd3pjUUhKMDBGZFp5aVpDV2oteDFsUFR4MS1VV080OGFReDlfZ09OcDFZTl9JMWIzVGs2Qy1QUEtldHQybEZJYVJYSWRMaXlHYkoxQTVyUmstNnVyNQ?oc=5"
-    },
-    {
-     "title": "코카콜라음료마저...3년 연속 희망퇴직 By EBN",
-     "source": "Investing.com 한국어",
-     "date": "12.04 19:38",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XRWg4S01GZWpJdmlvV0VDSFltMlRlRXlvRWpGdHZES0pfdXJtMGZqS0poNUp2SGoxTjh1Ri0yRkxHT1lqY1dVZEIwR3VuQ0stemdZcnBMYjlIaU9DLXVpRXpyMjYteWx4TEdyMU5ONFU?oc=5"
-    },
-    {
-     "title": "코카콜라음료마저...희망퇴직 돌입, 3년 연속",
-     "source": "www.ebn.co.kr",
-     "date": "12.04 19:35",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOcGx6WUwwTG56UEdpZ24xNjREd0RwazJXMEdheGpObzg2TkhzQktUT1pUYzlZanVlZmNQdjVJamtJMzc2UF93OWl4YzVSOWpZcS1vTlFtenlzaFdFc2pzYjVTZG9nSmNj?oc=5"
-    },
-    {
-     "title": "코카콜라음료, 희망퇴직 실시… \"시장 환경 변화 대응\"",
-     "source": "매일일보",
-     "date": "12.04 19:28",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tdDBXR0ZEa0p0TDYwM1Q4a0xkbFRvaGJvaWxSbHJYRHFtd1NpY0w3Z2ZsUFVRUmp4c21VczdtaTl2dHZEVVo2d1p0WnBaR1YxQkF6Wl9pYUtKWnh5bFFjWEZoUkQ?oc=5"
-    }
-   ]
-  }
- ],
- "retire_updated": "2026-12-05 08:43",
- "news_updated": "2026-12-05 08:43",
- "bids_updated": "2026-12-05 08:43",
- "updated": "2026-12-05 08:43"
+ "retire": [],
+ "retire_updated": "2026-12-05 09:51",
+ "news_updated": "2026-12-05 09:51",
+ "bids_updated": "2026-12-05 09:51",
+ "updated": "2026-12-05 09:51"
 }
