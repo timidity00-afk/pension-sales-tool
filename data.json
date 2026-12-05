@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "한국산업은행 퇴직연금·뱅킹 시스템 비정상 외부 접근 발생",
+   "source": "이슈밸리",
+   "date": "12.06 06:58",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NYVRJWUFCeWdlUTEwTFlSZ2kyZjJla1lFVUlYOHVVcVVnSFQ0ZlZTT3pvUUY5NVlmcXR5eUpKRm1XbXRWdDRMS3hPbzFBbko4bmtsOWxuVU1PbFBISGRFN3pPejR2cGRZLWRKNFh3?oc=5"
+  },
+  {
    "title": "삼전·닉스 이어 마이크론까지…퇴직연금 파고드는 반도체 ETF는?",
    "source": "데일리안",
    "date": "12.06 06:00",
@@ -55,12 +61,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYVG5wLVA5T3pSNUNXbVlNQXdGekppQU1mdnFMT3B6TXFoUVVBOTNyUm8zcVdLWlNvRG54NHYzTk1jenMybV84ZDFJdmpfQ3k5VHp1THM4ek1CYzhvd0JIYw?oc=5"
   },
   {
-   "title": "KB국민은행, 고용노동부 주관 퇴직연금사업자 평가 우수사업자 선정",
-   "source": "글로벌뉴스통신GNA",
-   "date": "12.05 11:40",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pSXRLMXI2d1k3YVpCakM2czhYYWpjcm16UmRTdXFlM05QdkRtRDlrdUQ4eVlxOU1tVEx1VVd0Ym42T0cwTmJDSWh0N1pvMDZiekZuTmpFdk9pNmdUSVVSaXY4YWlPTkFld2dNRzBBUzFlMHFE?oc=5"
-  },
-  {
    "title": "KB국민은행, 퇴직연금 ‘우수사업자’ 올라…“투자의 시대에서 관리의 시대로”",
    "source": "뉴스로드",
    "date": "12.05 10:08",
@@ -77,12 +77,6 @@
    "source": "이투데이",
    "date": "12.05 08:30",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DNXl4eXlVRXp1dkNJOXEzQkxTTE54b0prYkNMaXZ6dkpPelB3NU1HaDlRTE9EdjdvZnBUXzAwSTI3MXFBT2w0NnhwMkxlaUx1UkhtbGRTZDBrdw?oc=5"
-  },
-  {
-   "title": "KB·하나은행, 퇴직연금 시장 주도권 경쟁…디지털·AI 연금관리 강화",
-   "source": "나눔경제뉴스",
-   "date": "12.05 07:19",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBENjdzR3V5ZnFiQi1DS2FBeXo3Y0pBNlp5d2FmTGJKcjdBcjZxWlFPQTQzV1pCNlk3RU10b29TY3BMb3F1WGJra25BTFhEdlhLeklqNFpSOUwtT29aTkl3VVRxMzJiZkRIU0I5aQ?oc=5"
   },
   {
    "title": "[퇴직연금 大戰] [삼성생명] 연간 왕좌 지킨다…나홀로 적립금 증가",
@@ -151,6 +145,12 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xSndiMWxjeWlCNi1TMENrNFFFWl9zdjRuWmMzQzJfNm1xd1RUZy1ILWxaaExfLU01TTUySGh1bXF3UXBmSUgwb1kwSWxiSEZJVXBHNUhZREhvU19RTFJ0bNIBeEFVX3lxTE9Rem1PVmtEWUthbHpWTUxwTm5IR1FNTExnSlFwempjTHZOWEVoTVBJQU1UTTZFdnl4UXpTakVYUHlhaXdfYU9seElIazZRRVdYUWl1NDhIS2N6bG1DOXFZNHlBYWFlcFZJV1N1Z2wwZDZQNFdfV19LLQ?oc=5"
   },
   {
+   "title": "[은행가] KB국민은행, 고용노동부 퇴직연금 평가 우수사업자 선정 등",
+   "source": "스마트투데이",
+   "date": "12.04 17:59",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14Z2xFcENFaEVMT3NLRDVMcXoxUWFMQ19iSWZMZDBzY1d2X1FxN3RsbF9ZOTVneENJZzNEcFJwSEU5eWdTVHQ0SE01TTRMYTZZN1l0UXlDbmFaS0RQM0RJ?oc=5"
+  },
+  {
    "title": "산업은행도 뚫렸나…퇴직연금 고객정보 유출 가능성에 긴급 보안 조치",
    "source": "경북도민일보",
    "date": "12.04 17:48",
@@ -161,6 +161,12 @@
    "source": "뉴스핌",
    "date": "12.04 17:46",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tX3dsUmxUQjJIWnJCU2IybllYeWtQZ0VjaVFqNzc1R1RPQTBjUWNTWm5sdmlLTTQwVDNhdU5MLVN3Wm04bGpTRGdWSTRyYzZWM2NISHNMbmhEUHl5?oc=5"
+  },
+  {
+   "title": "KB국민은행, 고용부 '2026년 퇴직연금사업자 평가' 우수사업자 선정",
+   "source": "뉴스핌",
+   "date": "12.04 17:10",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZVI3azZycEl1eFR5aVRDOUR1TDdEZG10RkJWNG9CWWh4SW9kRTBoUFFNX1BCTUVScXctZjN2cVhtZTNtNkF4UTVGZ1FnOWtYZm9nRE9aUVhteTZm?oc=5"
   },
   {
    "title": "[차호중의 재테크 칼럼] 퇴직연금 원리금 보장상품",
@@ -191,6 +197,12 @@
    "source": "동아일보",
    "date": "12.04 15:03",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNdGxOSDZEN01aenVxOHBOck9mM1l4TjZGSE9HOXU1TlZVV2ZMRzdLd1BObVllNTduN2JXVjVjVnMta3U1Vl9IcHpYa004dk1OdUlXVjN2NnU0cjNmLWdGWk5RZS1acC1vU3BFVVRtV2Y3b3Q0U1HSAWZBVV95cUxPNEtIeTdVUEljbVBzUXZNYlNyMjE4amkxaHZGckFBMndpYm9BSjBUanRtdXhkZ0c0N2d6Z3MtM1BpLW9lS0lQakoxaUVTUHM3YWdNdlI4OGpDZlRkdEZ2MzlrVmt4ZFE?oc=5"
+  },
+  {
+   "title": "[D-BIZ 금융 기업] KB국민은행, 고용노동부 퇴직연금사업자 평가 '우수사업자' 선정",
+   "source": "데일리비즈온",
+   "date": "12.04 14:55",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtalhZYU9MX1JNSklrMkp2UlhUZDliYVdueDZrZ2ZqUnBPb2dQdlp3YnVZaGhsS3A5V0tlUGM5RTVtYldHVFJIVGUteHVRTVJ1ako3RWNGX2VLeTlRRmNVQl9xSEhGcEd6UXRTRQ?oc=5"
   },
   {
    "title": "KB국민은행, 퇴직연금 적립금 11조원 돌파…고용노동부 우수사업자 선정",
@@ -531,8 +543,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-06 06:34",
- "news_updated": "2026-12-06 06:34",
- "bids_updated": "2026-12-06 06:34",
- "updated": "2026-12-06 06:34"
+ "retire_updated": "2026-12-06 07:33",
+ "news_updated": "2026-12-06 07:33",
+ "bids_updated": "2026-12-06 07:33",
+ "updated": "2026-12-06 07:33"
 }
