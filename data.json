@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "내 퇴직연금 지킬 세 가지 원칙 [한경 프리미엄9 TODAY]",
+   "source": "한국경제",
+   "date": "12.07 00:03",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdldaSUNnM0ViOWR3NXpWM0tVRU4wSDhfakEtNXhXaXpSbUFSeERKYnNFX3BPSU9BLUpwck1pMDZjSDlheTJSNkl3cDd5T3A1aERITEhEMUo3UQ?oc=5"
+  },
+  {
    "title": "내게 적합한 IRP 사용방법 찾기[김동엽의 금퇴 이야기]",
    "source": "동아일보",
    "date": "12.06 23:00",
@@ -13,22 +19,16 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95cWNIVWhEbEhMMWhVaWFfeEhkSGFqU0lWSzRyRnpxMzJNY0tzaE4xQzRuaGp1R05SWGs4REJuV3FEcjBTcV8zRHdBRkoyR3ZrM194RHNpZVNEZmZJYmZ2Uk9zSUVPN3JSSnFBUVNxRjE?oc=5"
   },
   {
-   "title": "내 퇴직연금 지킬 세 가지 원칙 [한경 프리미엄9 TODAY]",
-   "source": "한국경제",
-   "date": "12.06 18:06",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdldaSUNnM0ViOWR3NXpWM0tVRU4wSDhfakEtNXhXaXpSbUFSeERKYnNFX3BPSU9BLUpwck1pMDZjSDlheTJSNkl3cDd5T3A1aERITEhEMUo3UQ?oc=5"
-  },
-  {
    "title": "고물가엔 주식·채권 같이 움직인다고?…내 퇴직연금 지킬 ETF 4총사는[주末머니]",
    "source": "아시아경제",
    "date": "12.06 16:38",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sbzhva3JPNEN3YmNIRVJvS3pRYUk0dm4zZHlCNGNkU2tROXc1aUsxdVRMLTNLUjZWQUdhZWhmTWNoT2ZadHFSbVdJMVJEeE9aTHhoOUVEcU1tcHNFMEJjWA?oc=5"
   },
   {
-   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황...개인정보 유출 가능성",
+   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황...유출 가능성 조사",
    "source": "뉴스핌",
-   "date": "12.06 15:53",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14akM2MVBxOHFxMkJySFFtX2c5cHF4Wjh6LUxYeGE3LXFGRnJfaHhwd3hpMHE2eTFMbTkyczNETXFtcUtXRW5YVmxyeEpCZno2T0VJVHc0alNnWGV2?oc=5"
+   "date": "12.06 15:55",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XamhDMXVydTc5am4zLWh4bVpMVmZQMW90aUZIUlR1MXJDd3JxcUpxMmlrT2N5Uy1rdGdBT1V5TVNFaF9DNHNWc21IWFlTTzhhVkxBc1JwSFdtaklE?oc=5"
   },
   {
    "title": "“기금형 퇴직연금 제도에 국민연금 참여해야”",
@@ -70,7 +70,7 @@
    "title": "퇴직연금 DC 선두 달리는 우리은행, 내년엔 커버드콜 편입 예고 [머니뭐니]",
    "source": "헤럴드경제",
    "date": "12.06 08:00",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vb3dxd0tJd0tESDN2b1RydVBSMmhib1FrWEl5UTJJRUZUWlFQZXpBdzhJRW14SnlGOVR0clp2MUkzUUJCaURDOTZ2Q1ZpNFg4WjRFR2V6WQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwMThUY1F6NTJuMlZRU2ZkX25Pa1Q3YjZzRllTRnNKcWlUdHRKaXZna3h6ekFpRFhLUDJCaXJkSkF5NGs2ZGtLVmJYNTJ5ODRKNWJaSnRR?oc=5"
   },
   {
    "title": "퇴직연금 IRP 운용 수수료, 차이가 이렇게 크다고?",
@@ -205,28 +205,22 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhajhNeWhPLUp6M3RDS3FYOHhEdXZtOHo4MDk5UlRvNDdjVUkxajVhUWF0MGF4cW9IeWZpR183LWVLQWdmWXVkbU9wUzJrbkxpYzJWckhZYVRYX01ockpra3JLSXhsRjdEWllDaGVHbWZ3MTRh0gF0QVVfeXFMUGFqOE15aE8tSnozdENLcVg4eER1dm04ejgwOTlSVG80N2NVSTFqNWFRYXQwYXhxb0h5ZmlHXzctZUtBZ2ZZdWRtT3BTMmtuTGljMlZySFlhVFhfTWhySmtrcktJeGxGN0RaWUNoZUdtZncxNGE?oc=5"
   },
   {
-   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황",
-   "source": "IT조선",
-   "date": "12.04 18:06",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NTnpval9wMWF1RUc2bVZyaTVPYzM0MzYtVHl0dl9UbjQ0LTM2WTVKZ1pvYzBuNFpKc2ctd3F3eVdCemkyaFVxSEJsdHJjeUR5ZlN2TnhlSHZPYTFOeUZjbHhvMWMtbEpKNmJZaGRwN23SAXRBVV95cUxQUWlUMmE1djRSdFBYd0R0ZUVZQk5XWUptN2NqVEhQWklCbFJVY3NQRU1QT2FTb2hyOTNab1lfT0NKY1Z2czNucDV6ejNxcHNxS2NNQkpvR2d4WVVOZklIY3EzbjdCVk9Ed3F0dXgwSWxVUFRNQg?oc=5"
-  },
-  {
    "title": "산업은행도 뚫렸나…퇴직연금·뱅킹 시스템 비정상 접근 정황 포착",
    "source": "강원도민일보",
    "date": "12.04 17:56",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5SnJmUkVsR2MwUmJXUFAwNlQzTEREZXNFa2EtWkdzOUxsczBieWYzTFRockRDQXJvOGhUXy16dUVDeTFnM3NBeHdpOUhEcWRKUk5zMHZ6bUFCcnIzVjNsWVVxdE9tZ1E?oc=5"
   },
   {
+   "title": "[속보] 산업은행, 퇴직연금·뱅킹 시스템 해킹 정황",
+   "source": "뉴시스",
+   "date": "12.04 17:53",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52UEdtalN3RDRkSGZoMS12ejVMYWt6RldiMHk5OFhPcDdDWU1RdHhCMlJtLUtYTXM1dWs0UXd2dE4zeU54Q2FXQnFOWUJZcFJManVKWEJGU3JpckVEbDZHTNIBeEFVX3lxTE9jVnEzNU92c3JzN2w0OFZ0OV9SN2NtT1NJanl4ajhYeTh4bHhVY1g5dmlTWEMtWlRRY2lqb1VLQzNrUEk3Sk5ZTEp5NnVsOVg0eWFwc3p6V2JZQ2JfUmtlanJRQTFYb25mcnZ2NDUzWHB5M3VUVjdMbg?oc=5"
+  },
+  {
    "title": "산업은행도 뚫렸나…퇴직연금 고객정보 유출 가능성에 긴급 보안 조치",
    "source": "경북도민일보",
    "date": "12.04 17:48",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90aXdrc3Z0OVRXMUw4M1B1NzA0TjJpaWFYYnRjRWsyeG9EaGh0M19pTTRuLVdicG1ZZVVvTFAzYVR5c1hsUVFkYlIzSGRUUEh6amZWb3FyMnNGV1plS0ltSGwwX1FnQlFYVkE?oc=5"
-  },
-  {
-   "title": "[속보] 산업은행, 퇴직연금 시스템 해킹 정황…금융당국 신고",
-   "source": "뉴스핌",
-   "date": "12.04 17:46",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tX3dsUmxUQjJIWnJCU2IybllYeWtQZ0VjaVFqNzc1R1RPQTBjUWNTWm5sdmlLTTQwVDNhdU5MLVN3Wm04bGpTRGdWSTRyYzZWM2NISHNMbmhEUHl5?oc=5"
   },
   {
    "title": "구본욱 KB손보 대표, 퇴직연금 경쟁사 판매채널로 바꿨다",
@@ -505,8 +499,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-07 00:11",
- "news_updated": "2026-12-07 00:11",
- "bids_updated": "2026-12-07 00:11",
- "updated": "2026-12-07 00:11"
+ "retire_updated": "2026-12-07 01:13",
+ "news_updated": "2026-12-07 01:13",
+ "bids_updated": "2026-12-07 01:13",
+ "updated": "2026-12-07 01:13"
 }
