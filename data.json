@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "못 찾아간 퇴직연금 1710억원… 온라인 조회·청구 안내 확대",
+   "source": "한국보험신문",
+   "date": "12.07 00:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xNjFzUUVHUGtMLWJ0UFNucUhvUmFIU0lkcnhQaVFxaWZUYVZXVWtIaldNSG1xYzU1UFVnVUs1X09PZzczUXlBemxOUkJ1ay1xYXQtMFhncGtVSVNHaElIVXJkOFFsekJtbDg00gFvQVVfeXFMTTNPZXR4TDFsTnVvRkhnTXRNeURIQjhYcncyWUd2V1FQdE1HMU0yc1ZObU9FcWl5WDF3TTVKUmJQYmJ3eXk3WlhoN2xlY1h2M2ZXY09SX2trMGhILTRSdS1IVGE3TnNtNUJaakJ5SGNn?oc=5"
+  },
+  {
    "title": "내게 적합한 IRP 사용방법 찾기[김동엽의 금퇴 이야기]",
    "source": "동아일보",
    "date": "12.06 23:00",
@@ -58,7 +64,7 @@
    "title": "퇴직연금 DC 선두 달리는 우리은행, 내년엔 커버드콜 편입 예고 [머니뭐니]",
    "source": "헤럴드경제",
    "date": "12.06 08:00",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwMThUY1F6NTJuMlZRU2ZkX25Pa1Q3YjZzRllTRnNKcWlUdHRKaXZna3h6ekFpRFhLUDJCaXJkSkF5NGs2ZGtLVmJYNTJ5ODRKNWJaSnRR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vb3dxd0tJd0tESDN2b1RydVBSMmhib1FrWEl5UTJJRUZUWlFQZXpBdzhJRW14SnlGOVR0clp2MUkzUUJCaURDOTZ2Q1ZpNFg4WjRFR2V6WQ?oc=5"
   },
   {
    "title": "퇴직연금 IRP 운용 수수료, 차이가 이렇게 크다고?",
@@ -71,12 +77,6 @@
    "source": "이슈밸리",
    "date": "12.06 06:58",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NYVRJWUFCeWdlUTEwTFlSZ2kyZjJla1lFVUlYOHVVcVVnSFQ0ZlZTT3pvUUY5NVlmcXR5eUpKRm1XbXRWdDRMS3hPbzFBbko4bmtsOWxuVU1PbFBISGRFN3pPejR2cGRZLWRKNFh3?oc=5"
-  },
-  {
-   "title": "삼전·닉스 이어 마이크론까지…퇴직연금 파고드는 반도체 ETF는?",
-   "source": "데일리안",
-   "date": "12.06 06:00",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOYXJnOUhFRHpValczUHBSNGk1bGlBblhrXzBfRkpWNk9qdHpnSm1hNGZvUHJ1YndQU2I0ZXBwZ1lqdzZZOVhNMEJXbmlDYWN5R0Z4VlczMzBhbnk1TDJRUVlDSmpRMGhqdFR6NUFRbW5PSzhqUElRRnktd2VPMzRyTDNURjE2c2ZzZkdtVUZsOFljQWFkVFhqbE1qOU9DRzJMRU1ta1ZENUlvMEdtWHdkekRqV2RWTjJNQXk4NUtMa0FGbjlUN25hRDhVbEZscWVmUi1NTWZacGE4b09taHFPaDBBSXo4YmVaeEpqNkt1Z0Q1NnU0WmdhcU13VjlFcjVjbHpua0tNVmFHVUlSMkxCXzNVRUNBTDhhQTJMZnJDcGZ4emRfa1VMRi1IU2Fpdw?oc=5"
   },
   {
    "title": "KB국민은행, 퇴직연금 평가 우수사업자 선정…39곳 중 상위 20%",
@@ -412,31 +412,6 @@
  "sample": false,
  "retire": [
   {
-   "company": "롯데",
-   "count": 3,
-   "people": "",
-   "latest": {
-    "title": "롯데손보 정상화 칼 빼든 신한금융…내달 희망퇴직·중장기 인력 30% 감축 전망",
-    "source": "인베스트조선",
-    "date": "11.30 09:17",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazd4M0Y2dXZrUTR3RWNoYl9tQVBCZlMyN3I0VUpkdVNXMjhaMFNXa2RZaTJPX1A4R29UZXlMUFVrbEVIYjR6UWhfSmNqQ3ZEajRuOVgwQzZOWldyRzRzMDhITWI3cWxvRWY3ek5XOGh4ZE1qNmF2QWkzM2sxaXhpYTdZQQ?oc=5"
-   },
-   "articles": [
-    {
-     "title": "롯데손보, 내달 희망퇴직 실시",
-     "source": "서울경제",
-     "date": "11.29 15:32",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpLVVQSWVfa3ZXNHhRN1JJR2F5NlhFcnVXR25tYXREYm5kNG85dzVwUE0tTVZCUTZCT3A0cXU2ZFNrZUFIYlltN3NQUU5WUW1GSUHSAVNBVV95cUxQLVl3UWlHSGoxbDRRSklTa1FVaFN0YW1WRHpqWW5vbURVWkg5NjI0OGZkZVJvbzRkSEt5bmV5Nm1ObTNoaE1ZWWVWS04wOW52RnZ3RQ?oc=5"
-    },
-    {
-     "title": "[단독] \"조직 재정비 통한 효율화 제고\"...롯데손보, 희망퇴직 등 인력감축 추진",
-     "source": "청년일보",
-     "date": "11.29 08:00",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OWUF0emhWTzZfVnJ3azQ2NFphUlN5aEN2cHpHZTQxekQ1M1lsb3dBSzZNSWxzbVM0dUpNR3RLa19sZUVZOUFNVFJOR0FIZG9uZ0Fzd2FPckpBT2JnYkJTcGV1TXNzeGM?oc=5"
-    }
-   ]
-  },
-  {
    "company": "NH농협은행",
    "count": 3,
    "people": "",
@@ -462,13 +437,32 @@
    ]
   },
   {
+   "company": "롯데",
+   "count": 2,
+   "people": "",
+   "latest": {
+    "title": "롯데손보 정상화 칼 빼든 신한금융…내달 희망퇴직·중장기 인력 30% 감축 전망",
+    "source": "인베스트조선",
+    "date": "11.30 09:17",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazd4M0Y2dXZrUTR3RWNoYl9tQVBCZlMyN3I0VUpkdVNXMjhaMFNXa2RZaTJPX1A4R29UZXlMUFVrbEVIYjR6UWhfSmNqQ3ZEajRuOVgwQzZOWldyRzRzMDhITWI3cWxvRWY3ek5XOGh4ZE1qNmF2QWkzM2sxaXhpYTdZQQ?oc=5"
+   },
+   "articles": [
+    {
+     "title": "[단독] \"조직 재정비 통한 효율화 제고\"...롯데손보, 희망퇴직 등 인력감축 추진",
+     "source": "청년일보",
+     "date": "11.29 08:00",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OWUF0emhWTzZfVnJ3azQ2NFphUlN5aEN2cHpHZTQxekQ1M1lsb3dBSzZNSWxzbVM0dUpNR3RLa19sZUVZOUFNVFJOR0FIZG9uZ0Fzd2FPckpBT2JnYkJTcGV1TXNzeGM?oc=5"
+    }
+   ]
+  },
+  {
    "company": "iM뱅크",
    "count": 1,
    "people": "",
    "latest": {
     "title": "\"차례 기다렸는데…\" iM뱅크, 4년 만에 명예퇴직 미실시",
     "source": "매일신문",
-    "date": "12.06 20:19",
+    "date": "12.06 14:33",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92bE9sbE5ndzk4R3J0VEdtejBkbFVxQll1Snhmb0hmU2pNSVk0aHcwOE54RTZzeXpBNkhLX1U5VDE1aVJRYUxnSmNXelpPQlk2dUpTREhMT3dvcVdMTFpYS19R?oc=5"
    },
    "articles": []
@@ -529,8 +523,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-07 02:13",
- "news_updated": "2026-12-07 02:13",
- "bids_updated": "2026-12-07 02:13",
- "updated": "2026-12-07 02:13"
+ "retire_updated": "2026-12-07 03:08",
+ "news_updated": "2026-12-07 03:08",
+ "bids_updated": "2026-12-07 03:08",
+ "updated": "2026-12-07 03:08"
 }
