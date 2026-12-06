@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "내 퇴직연금 지킬 세 가지 원칙 [한경 프리미엄9 TODAY]",
+   "source": "한국경제",
+   "date": "12.06 18:06",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xdldaSUNnM0ViOWR3NXpWM0tVRU4wSDhfakEtNXhXaXpSbUFSeERKYnNFX3BPSU9BLUpwck1pMDZjSDlheTJSNkl3cDd5T3A1aERITEhEMUo3UQ?oc=5"
+  },
+  {
    "title": "고물가엔 주식·채권 같이 움직인다고?…내 퇴직연금 지킬 ETF 4총사는[주末머니]",
    "source": "아시아경제",
    "date": "12.06 16:38",
@@ -52,7 +58,7 @@
    "title": "퇴직연금 DC 선두 달리는 우리은행, 내년엔 커버드콜 편입 예고 [머니뭐니]",
    "source": "헤럴드경제",
    "date": "12.06 08:00",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwMThUY1F6NTJuMlZRU2ZkX25Pa1Q3YjZzRllTRnNKcWlUdHRKaXZna3h6ekFpRFhLUDJCaXJkSkF5NGs2ZGtLVmJYNTJ5ODRKNWJaSnRR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vb3dxd0tJd0tESDN2b1RydVBSMmhib1FrWEl5UTJJRUZUWlFQZXpBdzhJRW14SnlGOVR0clp2MUkzUUJCaURDOTZ2Q1ZpNFg4WjRFR2V6WQ?oc=5"
   },
   {
    "title": "퇴직연금 IRP 운용 수수료, 차이가 이렇게 크다고?",
@@ -79,22 +85,16 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vRzNxdEl2QVh1RDV3aWZnVFlJeGZDY3R2bkFFdHZnYkNHU1FycTRManlLYmo3VVY4SmFLdXhMb2JGemI5Z290WGM1eWNSQjhGZV9mTDlLajNOMHdKeDNGNDNwMlF2WjU3MWJZ?oc=5"
   },
   {
-   "title": "한화생명 퇴직연금 저위험 상품 수익률 선두",
-   "source": "스페셜경제",
-   "date": "12.05 16:23",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tSk90S0xub0p0emxHd2lvYzJHZDNfOUlIeFB2aVY4dFN6Y3FTY0hyTm1fUzdwbWc2WUMzQ05GMlNNanItOW5LMEZIck16YnlEcXZBTnFKeU50aFN1Mi0wZTVyVnB4QnBpT2lFeQ?oc=5"
+   "title": "\"국민연금공단, 기금형 퇴직연금 사업자 참여해야\"…국회 토론회서 노후소득보장 해법 모색",
+   "source": "컨슈머타임스",
+   "date": "12.05 16:57",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxT3hLTFh1SkVScFpkdXN4ZWNUZWtFVm9PUDdLNE9Db3pucm95ZkVZU29ReXpwdzlvcDF2bGYtRTNubXQ0ek8yQzQ0NGhhRS04eVZ2Vm5Oc1NPOU5qcUw2NWlFREdDX2NlUWc?oc=5"
   },
   {
    "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성",
    "source": "한겨레",
    "date": "12.05 16:08",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UalBLdWR1bWQ5Z3o5SG5PcGF1UXIyY2NmUFU0aXU4dER1OTNlcko2MHNkaHJMQ0N5T1kyb2w2bmpuTm1uZlpSMG0xZk5vYlFlODB0b1N0cWY1MEwzUHFlcGJKUXNOUHc?oc=5"
-  },
-  {
-   "title": "산업은행 '해킹'에 퇴직연금 가입정보 유출…\"정확한 규모 파악 중\"",
-   "source": "하이테크정보",
-   "date": "12.05 14:16",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yb0RValZhMV9PYjlmSm9kSlNXWFYyaE9LM2dSUXpVeUlya3FncWREWXIxVmx4dGctMGpnQ1hjcjhXMGVCd0s2U3VYUHRjOVpEVGNGakNnd0IxVVcxNnN1N1F0dl9YdEZh?oc=5"
   },
   {
    "title": "기금형 퇴직연금 도입 논의…국민연금공단 참여·민간 금융사 경쟁 쟁점",
@@ -125,12 +125,6 @@
    "source": "이투데이",
    "date": "12.05 08:30",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DNXl4eXlVRXp1dkNJOXEzQkxTTE54b0prYkNMaXZ6dkpPelB3NU1HaDlRTE9EdjdvZnBUXzAwSTI3MXFBT2w0NnhwMkxlaUx1UkhtbGRTZDBrdw?oc=5"
-  },
-  {
-   "title": "KB·하나은행, 퇴직연금 시장 주도권 경쟁…디지털·AI 연금관리 강화",
-   "source": "나눔경제뉴스",
-   "date": "12.05 07:19",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBENjdzR3V5ZnFiQi1DS2FBeXo3Y0pBNlp5d2FmTGJKcjdBcjZxWlFPQTQzV1pCNlk3RU10b29TY3BMb3F1WGJra25BTFhEdlhLeklqNFpSOUwtT29aTkl3VVRxMzJiZkRIU0I5aQ?oc=5"
   },
   {
    "title": "[퇴직연금 大戰] [삼성생명] 연간 왕좌 지킨다…나홀로 적립금 증가",
@@ -173,6 +167,12 @@
    "source": "서울파이낸스",
    "date": "12.04 18:42",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tS3Z5R3BLZzlsTEtpZWpHQ2ZTajhjb1l4QXZwLUNwS1VwX2JSd1dmeVk4TjBiRG5hRUpVSnJfRV96RTlQMkg2WktHeWFzZHpMVm1FTFJMdzJmbGxNWkJIalNZRG9vcl9RVlE?oc=5"
+  },
+  {
+   "title": "한국산업은행, 해킹 의심 정황 확인…퇴직연금 고객정보 유출 여부 조사",
+   "source": "아시아투데이",
+   "date": "12.04 18:29",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04ZmhMcnNVdG1VT3E1TDBmRG4yVmtJMTgwWFBYNUhhaE9MRVZOVzhmbURmRGNTSTEyLU1LX0VOQU1zRlVlSmZBVThfOXBpTTZCTW1DRG4tdEVMXzN5eUZuLWFjWVl6ZlM4RXBMaWRB?oc=5"
   },
   {
    "title": "산업은행 '해킹'에 퇴직연금 등 정보 유출 정황…금융당국, 5일 현장점검(종합)",
@@ -223,6 +223,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZVI3azZycEl1eFR5aVRDOUR1TDdEZG10RkJWNG9CWWh4SW9kRTBoUFFNX1BCTUVScXctZjN2cVhtZTNtNkF4UTVGZ1FnOWtYZm9nRE9aUVhteTZm?oc=5"
   },
   {
+   "title": "구본욱 KB손보 대표, 퇴직연금 경쟁사 판매채널로 바꿨다",
+   "source": "인사이트코리아",
+   "date": "12.04 17:05",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4WWJFMExtZi1iY2prak1JRGxzVkNHT2NvbzRSNFBYSVB4WWF3Mk5NT18wc1RQcXViX2VHY0lKXzdTcGJtbXVnb2RkY3dCZ2hsRWY4bm5tMVUtS3p0OXFSVzUzTmNoWG53dlpOT1dCQlNCRTjSAXdBVV95cUxQRzlSOF9hOTI1eVJaQTIxbjZPWXZmZHJuZmtvRFdyTkkxWU1NVldqVHBNVkVMY0p3cWlmUG9XNWhjWDA1VmpvUFdXZVNqMmwxVE1kUC1pRHNwaDhIUzllRXpUZ3hFZGt6OHE1WkRpb3NSZkhsS21ETQ?oc=5"
+  },
+  {
    "title": "[차호중의 재테크 칼럼] 퇴직연금 원리금 보장상품",
    "source": "국제신문",
    "date": "12.04 16:50",
@@ -235,28 +241,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxWVVVUF9mVHZvV0F3cWdTOTRFeW50V3BSR1V2bmdqcVB4b19wOTctTU1sVjh4eXVDVHZxMHEyVHdLREw2UzZsZUdSNGRucTJpa1V2b3FvRmVPR09iT2VrMWo1SDhpbkU?oc=5"
   },
   {
-   "title": "KB국민은행, 퇴직연금 우수사업자 선정…디폴트옵션 은행권 최상위",
-   "source": "뉴시스",
-   "date": "12.04 16:33",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtMWUxLVltNnBjMFNSdW5xbzBoaEttdzZRN2Y5dUs3TkVnRVhvSXAwd2R0ZkNGOFhZTXVqWjlVVmVqQl94Z0FwT2lqMWdKTUl0T1Z3WXpIUmVTcW5QbTZiNdIBeEFVX3lxTE9oVldZYW1tUkt5b3VZUFJSbHg2cmFoMjhWQXdMVjN0QUZvaHJlUks5T2J1QnZPYjB2cnYwQzFGb0N4dFlGNmRiUjhYZWxjS1A3X1JwbExKZTdnNGctblVMN3ZrTjhwRl9oTlpjTldHM1lkemN2SUNQeA?oc=5"
-  },
-  {
    "title": "NH투자증권, 퇴직연금 부문 우수상 영예…기금형 시장서도 두각 전망",
    "source": "리버티코리아포스트",
    "date": "12.04 16:05",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVOTVYNVBJRmhTQU9LLXc0cHE2R0dsS0pEWjN6UndHcUxJajJueHRPaWZ6d0ppNUFhZkYzTGsyYUR5b0xLWUg3dkpyeV9MRFZQTUhOUE5UejdKSlg4RkF4YUdiRdIBZ0FVX3lxTE5faVRvaG9UMUFkRE40NkdjYXFoU1BreE5tckh0TzBSbnZSWm03bnFrdDJTQW1XX19LSEdSM1FRcWZScW14N2k5SHBxSG1fZUpjaWY3MV9LMlYwVHk3cC01TFg3X2FpRDQ?oc=5"
   },
   {
-   "title": "금융권, 고용부 퇴직연금사업자 평가 우수사업자 선정·2027 동계 체험형 청년인턴 채용 실시·‘제63회 무역의 날’ 수상",
-   "source": "여성소비자신문",
-   "date": "12.04 15:42",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCODZfMFdxZWdrT1pjdWFiMjhKSDNQcXlLMndTNUQyZ1Nkci1CQ1NuV1RMYXpGYzNiZmxqOUtFc1BtYTZ0czBEbnBYT1otVmhsMUNySUI2ZXRCMmVHQkdQQ2M2eGZkM0k?oc=5"
-  },
-  {
-   "title": "KB국민은행, 퇴직연금사업자 종합평가 상위 20%…운용 서비스 경쟁력 강화",
-   "source": "팝콘뉴스",
-   "date": "12.04 15:33",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00MmFsTk1lS3Nkczg1MXZRWExEb2dRZE5ISE5IN2lSdXByQ3cyMENpM0xMdlZNM3h5NC1ZcFNyNE5WTTB5TThMT0RLRWhCOGI4NVJGeWV0RUpjUWJ1ODc0aklpMmVfaVhMWFdJWUFn0gFyQVVfeXFMUE1IRFNrTE5iamRFVkxFdHNoODRKVk5JcUFybXJTR05zck9COXlfQTAtcWJTVDVJc0VvT3VfY2RmX1dQS1hMMTRVVEphU2lmdFVkRWFFTUowMU5hcFltWWdOTFl2VlJyWVRXVktoZGpQYlpR?oc=5"
+   "title": "[금융·경제 트렌드] 토스뱅크, 퇴직연금 정기예금 공급 개시…12~36개월 만기 선택 가능 外",
+   "source": "베이비뉴스",
+   "date": "12.04 15:37",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MT1Q0MFF5ck5VQzJkX2VqS01MTnp1cFdydDZkZ3RnTXhVZXZpaDhEY3JMQ1RJdW5oZ2E2eGZoeGhZbmZmMmdtLXJrTmVJbWZUWGt3LXJEbWlmQmtJLU92aU1MQ3lNSV9Dbm41aA?oc=5"
   },
   {
    "title": "KB국민은행, 퇴직연금 평가 우수사업자 선정…적립금 11조원 돌파",
@@ -275,6 +269,12 @@
    "source": "데일리비즈온",
    "date": "12.04 14:55",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtalhZYU9MX1JNSklrMkp2UlhUZDliYVdueDZrZ2ZqUnBPb2dQdlp3YnVZaGhsS3A5V0tlUGM5RTVtYldHVFJIVGUteHVRTVJ1ako3RWNGX2VLeTlRRmNVQl9xSEhGcEd6UXRTRQ?oc=5"
+  },
+  {
+   "title": "KB국민은행, 퇴직연금 우수사업자 선정…디폴트옵션 은행권 최상위",
+   "source": "인사이트코리아",
+   "date": "12.04 14:54",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40dXZobG5CSFI5N0xEQ2RKdEJwOXZOY2cxMW9JWkcxWUF1aGVWcV82aWtETXV5a0hSSU5YcFhmODc0b3F6Q3hGR2c0WEhaT3R6c1M4bi0wdk9Sb1ROTmZzYzFZQ3ZnSzRORHBWNFc1dVJlNEHSAXdBVV95cUxNTHViVWtzOGZJeFpqMlYtVlg4WHRoX0w4dzRiNjlVUkQ3b1hoQVp4SmN4Q1dhUUxLcjVKbE9jcTUzSXVnSTFMZUFYNGJEc1pBYk1objhwZGREM01tTThJUFQ0SEVzaWZIVGJYUEFFdHU4R25WenFyOA?oc=5"
   },
   {
    "title": "KB국민은행, 퇴직연금 적립금 11조원 돌파…고용노동부 우수사업자 선정",
@@ -301,12 +301,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QZndaNFhYZVlTcnBjb01FZERGYS1xdVJyVV9pOVZzVTBOSDdCM2lFZ3JlczVZUGxHY05Oem5fX1Z3OXE2NUx5WEFleWplSXJUeWVlQzhqNWZzbVBFazNiWUo1RUJaanFNSm5QQnlZNNIBc0FVX3lxTE9vTm1XMFFWSU5pRVZTSnhSa1VJSnZlZmpUdEhUdUJ1bEk4UDNTRTdBVG9WOFV3SkRONy0zZGRzSkRXQ2ludkliUWxxSmRob09yVHpnUmpXaTdHUGlnUmRqc2dzellNWFhSM01TYl9LZGs2YnM?oc=5"
   },
   {
-   "title": "한화생명, 542조 퇴직연금 시장서 두각…저위험 수익률 '1위'로 운용 경쟁력 입증",
-   "source": "더밸류뉴스",
-   "date": "12.04 11:10",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rdkE0R3hSTXAySVdBMjNGb2JNOFhSbGhvS1lmbjRnNzhIWDYwejN0eG8tWjJUZmVrMjhQZkxFbXdZUUxybUQzbktqUHBlc09ISjVIQg?oc=5"
-  },
-  {
    "title": "직접 굴리면 수익률 높겠지?...퇴직연금 '자기주도의 함정'",
    "source": "비즈워치",
    "date": "12.04 09:00",
@@ -325,12 +319,6 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yWGVnRUFyaHV6RklGU1dRTzRoQlZCMTZBWFVQWFlvM19oQ09haS1wVk8yN3RwNFBOdlI2YUpLd3BhcHZKcHctSTVUNnk0T1lvcnhDa05iTUJjejlNRzZydGlLMXpnUkhrajJHME1pU2xtdw?oc=5"
   },
   {
-   "title": "미래에셋증권, 퇴직연금 '우수사업자' 5년 연속 선정…전 업권 유일",
-   "source": "kjtimes",
-   "date": "12.04 00:34",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4c2NvOURTcDF1VWhrUy1fNDRlMkZJNWw5akhoN0xicUtJdWhZRGQ2VC1RV0ZGZ3Y1YTgydW5PNnpIOUJ2Qnd0SEZuZjdwTkVZQndTSUViSDdPLV9mdXVV?oc=5"
-  },
-  {
    "title": "못 찾은 퇴직연금 1710억 원, 30개 금융회사서 온라인 청구",
    "source": "데일리환경",
    "date": "12.03 20:05",
@@ -341,12 +329,6 @@
    "source": "한양경제",
    "date": "12.03 18:45",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pVC1TTHJsX2FiWE9Ra2pkVXM0MDIzSlJtZlBoOVYwTVpINGdveHJvQ09jT0NfVnlaOFVsb1A4OWNmcmdQOFpYS1JRajNEeTRrWUtJMHZqWEZtQlBPWWtuUzgtTHU0cWIyUTAxMkhGbTVLdw?oc=5"
-  },
-  {
-   "title": "iM증권, 퇴직연금사업자 평가 특별상 받아",
-   "source": "CNB뉴스",
-   "date": "12.03 18:43",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqTUlPbV9kclgybHJ1T3pvX0xUOWJQRmFtNXdfOVdwRU40YlhiV2RrejQ3eWpYc1lubUhzZEVSdHYwc2dscFBPWEhOQ2hSdDNIcjNheWhRRzJRMjczZndtaFlNZ3RNTHpsbDdn?oc=5"
   }
  ],
  "bids": [
@@ -428,7 +410,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803949&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "공고 갱신 실패(이전 내용 표시): <urlopen error _ssl.c:994: The handshake operation timed out>"
+ ],
  "sample": false,
  "retire": [
   {
@@ -495,7 +479,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 39,
+   "count": 37,
    "people": "",
    "latest": {
     "title": "코카콜라음료, 3년 연속 희망퇴직…만 45세 이상 전 직군 대상",
@@ -537,8 +521,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-06 17:05",
- "news_updated": "2026-12-06 17:05",
+ "retire_updated": "2026-12-06 18:16",
+ "news_updated": "2026-12-06 18:16",
  "bids_updated": "2026-12-06 17:05",
- "updated": "2026-12-06 17:05"
+ "updated": "2026-12-06 18:16"
 }
