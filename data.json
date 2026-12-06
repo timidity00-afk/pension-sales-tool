@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "“기금형 퇴직연금 제도에 국민연금 참여해야”",
+   "source": "브릿지경제",
+   "date": "12.06 14:16",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfbjJVM0JUWXpMTVRRN3JOMGctbzNWSEx5TGhoRkJDQWM3aG5JUHlPVHZBVV9TVk1OckJsVXk1eUExYVNnMWtDbnpuN0lJdDRNamxvZDh2c05ZUQ?oc=5"
+  },
+  {
    "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황…고객정보 유출 가능성 조사",
    "source": "매일일보",
    "date": "12.06 12:54",
@@ -77,6 +83,12 @@
    "source": "컨슈머타임스",
    "date": "12.05 16:57",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxT3hLTFh1SkVScFpkdXN4ZWNUZWtFVm9PUDdLNE9Db3pucm95ZkVZU29ReXpwdzlvcDF2bGYtRTNubXQ0ek8yQzQ0NGhhRS04eVZ2Vm5Oc1NPOU5qcUw2NWlFREdDX2NlUWc?oc=5"
+  },
+  {
+   "title": "한화생명 퇴직연금 저위험 상품 수익률 선두",
+   "source": "스페셜경제",
+   "date": "12.05 16:23",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tSk90S0xub0p0emxHd2lvYzJHZDNfOUlIeFB2aVY4dFN6Y3FTY0hyTm1fUzdwbWc2WUMzQ05GMlNNanItOW5LMEZIck16YnlEcXZBTnFKeU50aFN1Mi0wZTVyVnB4QnBpT2lFeQ?oc=5"
   },
   {
    "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성",
@@ -353,18 +365,6 @@
    "source": "매일일보",
    "date": "12.03 15:12",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90OGVZS1NJUFlmdjh0cGFFdU96TEp1d3BydUpXTkd4MDZ3WFhJQ1RySW1ZNW5aZHY5c0FuLUF1VFlOeDMtZFZnWjFtb0tyenhXTGpOdmRENEZ0WEtQQnJKQlZ1Y2Q?oc=5"
-  },
-  {
-   "title": "미래에셋증권, 퇴직연금사업자 평가 ‘5년 연속’ 우수사업자 선정",
-   "source": "경인방송 뉴스",
-   "date": "12.03 14:26",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VTFVBMmFYdHNDZXdXZFJQUFNLSnVIMFoxdWI1dTdyTHJpcGw2MHZPTy1wS0FvcHFVMEtYWkZzbnFqM0swTkZrWlUxeGtST20yUHEyOFNlLTk0VmxkLWhjc3lJRE5ISHdn0gFoQVVfeXFMTlVMVUEyYVh0c0Nld1dkUlBQU0tKdUgwWjF1YjV1N3JMcmlwbDYwdk9PLXBLQW9wcVUwS1haRnNucWozSzBORmtaVTF4a1JPbTJQcTI4U2UtOTRWbGQtaGNzeUlETkhId2c?oc=5"
-  },
-  {
-   "title": "한화생명, 퇴직연금 디폴트옵션 저위험 상품 수익률 1위",
-   "source": "뉴스핌",
-   "date": "12.03 14:18",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EdDc4SkdyaXM0MXNIalJraTlMc0Nwbk1ac1o1TzZtdkJzNXhOWkpadVlzakRfM2NCQlBicUxuQ3hfX3FzSmVEOGFfRk1kWExlSVpKNzJkMXd3N3VC?oc=5"
   }
  ],
  "bids": [
@@ -488,6 +488,18 @@
    ]
   },
   {
+   "company": "iM뱅크",
+   "count": 1,
+   "people": "",
+   "latest": {
+    "title": "\"차례 기다렸는데…\" iM뱅크, 4년 만에 명예퇴직 미실시",
+    "source": "매일신문",
+    "date": "12.06 14:33",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92bE9sbE5ndzk4R3J0VEdtejBkbFVxQll1Snhmb0hmU2pNSVk0aHcwOE54RTZzeXpBNkhLX1U5VDE1aVJRYUxnSmNXelpPQlk2dUpTREhMT3dvcVdMTFpYS19R?oc=5"
+   },
+   "articles": []
+  },
+  {
    "company": "우리은행",
    "count": 1,
    "people": "",
@@ -501,7 +513,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 41,
+   "count": 40,
    "people": "",
    "latest": {
     "title": "코카콜라음료, 3년 연속 희망퇴직…만 45세 이상 전 직군 대상",
@@ -543,8 +555,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-06 13:51",
- "news_updated": "2026-12-06 13:51",
- "bids_updated": "2026-12-06 13:51",
- "updated": "2026-12-06 13:51"
+ "retire_updated": "2026-12-06 14:46",
+ "news_updated": "2026-12-06 14:46",
+ "bids_updated": "2026-12-06 14:46",
+ "updated": "2026-12-06 14:46"
 }
