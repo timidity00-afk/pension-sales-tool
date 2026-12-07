@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "인터넷은행, 퇴직연금 시장 진입하나…자산관리 역량 시험대",
+   "source": "라이센스뉴스",
+   "date": "12.08 07:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OTkxGd0Z1NXhUS3lSWDMtVUFITjBNYVZtMHRTOWVCQVZsbFhNLTNma0Jpanc4bVF5S1BnWjU0UmdicWtnMVlyV3B4MTlhQ1hQclRfb0UzZGxWZmRTbmxwbmswbXpPbzNMTkFn?oc=5"
+  },
+  {
    "title": "인뱅 3사 일제히 퇴직연금 시장 도전했지만... '상품공급자' 역할 반쪽짜리, 순항할까?",
    "source": "소비자가 만드는 신문",
    "date": "12.08 06:10",
@@ -95,12 +101,6 @@
    "source": "데일리한국",
    "date": "12.07 17:04",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6amJ2WEczOFk5eVRjZmJKMkNqSHFtcUs3ZW93TXlBbkFNX1NhQUtJM1BBSEI3QzY5RldneFNFM2E4dUk2blBfaG1GS1l3LXpHTnNSaHV4ZnhnMU9HWGhUbWJXOWl1WDRmNnVIb0VlTdIBc0FVX3lxTFA4NllmY1ZvTWhJcEFfMEl6RkEwNXlxSmdGdHFQN1VaVkNhZlRfczdvQU9pcXFUWThEQnFmTU1ZOGFKNVlWMHFEMFhMZUhMd3hqZlBJUXBBZnFsLUZHM3lRV2RsZDVhZGZOM3ZKcFNycjBvYUE?oc=5"
-  },
-  {
-   "title": "노후 부부 적정 연금 월 374만원…예상 수령액은 255만원 그쳐",
-   "source": "매일신문",
-   "date": "12.07 17:00",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RZEhuWG1Jd0VDNlRWMXgtWXk0YXM2ajRpT1V0MEpfMjlmTUFjODM5NUhxU292cE5QVXRnUVFDb3FWMU1JZlFCOThucjNmd3RVVFhVRC1zX0hQQ0pnTHZmTUVn?oc=5"
   },
   {
    "title": "[마포나루의 아침] 500조 퇴직연금 개혁, 금융회사 눈치 볼 때 아니다",
@@ -497,12 +497,6 @@
    "source": "이투데이",
    "date": "12.05 08:30",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DNXl4eXlVRXp1dkNJOXEzQkxTTE54b0prYkNMaXZ6dkpPelB3NU1HaDlRTE9EdjdvZnBUXzAwSTI3MXFBT2w0NnhwMkxlaUx1UkhtbGRTZDBrdw?oc=5"
-  },
-  {
-   "title": "[퇴직연금 大戰] [삼성생명] 연간 왕좌 지킨다…나홀로 적립금 증가",
-   "source": "DealSite경제TV",
-   "date": "12.05 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96R0RkNkcwWndGTXJ2WUNWZDhoQ3d0dWdKN2ZvUnRTMjlBb2lPNkJLVFVKcHNZbmNHX0sxbVdVdDZGbG1uZDRvMzFnZ1FhVnlKRTlXczB3?oc=5"
   }
  ],
  "bids": [
@@ -642,7 +636,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 33,
+   "count": 34,
    "people": "",
    "latest": {
     "title": "연말에도 유통업계 ‘악소리’…잇따라 희망퇴직",
@@ -684,8 +678,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-08 06:27",
- "news_updated": "2026-12-08 06:27",
- "bids_updated": "2026-12-08 06:27",
- "updated": "2026-12-08 06:27"
+ "retire_updated": "2026-12-08 07:28",
+ "news_updated": "2026-12-08 07:28",
+ "bids_updated": "2026-12-08 07:28",
+ "updated": "2026-12-08 07:28"
 }
