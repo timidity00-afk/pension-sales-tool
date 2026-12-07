@@ -1,10 +1,46 @@
 {
  "news": [
   {
+   "title": "산업은행 해킹, 고객 200여명 정보유출…주민번호·계좌번호 포함(종합)",
+   "source": "마켓인",
+   "date": "12.07 12:18",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDbUhsYnBJelR0X09oU1dkVm56Um9ZSDdRZnY0b3FUS3hQQTgtaEE5UHBmU1hyNEwyUWVrRW9PTWxncHlFckhOaHYyeTRmazJUb3c3c0VEeElFLXBCUE95bHFZZGFQOG83SUFUMEZ4emJUSEE?oc=5"
+  },
+  {
+   "title": "삼성자산운용, 퇴직연금 안전자산 30%…노후자금 관리 선택지 넓혀",
+   "source": "이코노미사이언스",
+   "date": "12.07 12:04",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZME5ISWtiU2JCM0pVVzJYT2E2amFzT05vYW5hUmhBaHlZemlhUkhiRmFRZG5hdExITEdoWnc2b05ieFdZS2xoWXdfSW55R0g0WGxpZFc0LUNGU2ZJbEd6cTQ2aFVHTDRLTFFTSHNSRQ?oc=5"
+  },
+  {
+   "title": "산은, 외부 해킹…주민번호·계좌번호 등 13개 정보 유출",
+   "source": "KB Think",
+   "date": "12.07 11:52",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zRjJxcGlqN181T1dtVlNrYWE5MUh4NkV3bnY2OWl4OUIzZUFxV1Vib3lNLWN4QWxsckE5NkxtQjRTT1RYMi1qVWZYeEhhR1pxQ2lIelVXajlZTk1Sc3h0c2wyU2pTeXItWjhMZTNPLTZRdw?oc=5"
+  },
+  {
+   "title": "퇴직연금 수익률·적립금 증가율 모두 업계 1위[증권사 자산관리 대전]",
+   "source": "문화일보",
+   "date": "12.07 11:48",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJQWRreURZb3I2SGplQ2dTUXJ1NklJaUloY2p0OFB0Nkg0Qzg5VTRhV2hoOVEyWGpCNjdvdlVuTHB2dkJPa1E5NWJJa1dNazA0?oc=5"
+  },
+  {
+   "title": "[노후자산 혁신]퇴직연금 수익률 높인다…국민연금공단 참여론 부상",
+   "source": "전국뉴스",
+   "date": "12.07 11:43",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQXYtRVVCU3dydkJ4VWpWZHJnWjlyb0g1VXFDRWJwRFF5VXFIMU56NXFJbzBEdXRLUFZZeFdmT1dNWHBkc29XYTgzeTc0OHZ0WHpJOWVtcXZoV240Q09uOHlDSklUaEpiZDBtN1NhcFA?oc=5"
+  },
+  {
    "title": "노후에 한 달 얼마나 필요할까…은퇴 전후 응답 달라",
    "source": "한국경제",
    "date": "12.07 11:34",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sSThkeU9RYmNNeEJOOE1lQy1rZXI1M1VVVUFLYVlObnJFbS1vc1pmSi1LYUJPTDJxWUZuandzWjIzSjlHdFExMS1WX2RtLUdhckFUaGRzYlRtZw?oc=5"
+  },
+  {
+   "title": "삼성운용, 퇴직연금 투자 방안 채권혼합·초단기채권 총 5종 추천",
+   "source": "파이낸셜투데이",
+   "date": "12.07 11:31",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53WndybG16Q2c3V1hmMmMwWjBiVnFkd1k4a1kyb1VHWWFBRXJSUjU5SUlhWEdWdnBlZ3FmY2hELW45Y2x5ODVfN013V1QzM1d3bEdPRTJScS0tdGxxTWJMSzRRRHJRZ21yNTlpT3Nn0gFuQVVfeXFMTndad3JsbXpDZzdXWGYyYzBaMGJWcWR3WThrWTJvVUdZYUFFclJSNTlJSWFYR1Z2cGVncWZjaEQtbjljbHk4NV83TXdXVDMzV3dsR09FMlJxLS10bHFNYkxLNFFEclFnbXI1OWlPc2c?oc=5"
   },
   {
    "title": "산업은행 퇴직연금·뱅킹 시스템 뚫렸다…고객 신상·금융정보 유출",
@@ -16,7 +52,7 @@
    "title": "KCGI운용 \"은퇴 후 부부 월 374만원 필요…예상 연금은 255만원\"",
    "source": "연합뉴스",
    "date": "12.07 11:14",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZkZRUjdXMFUzMGRvN0Rhay1kUEd4bWJTc3BHRkhqYXU2RXNKQnhIV3hJMWx3MTBWUmNGZnY3ZkxNNUpRTUtXemJTRDRwTFR1c0s1TEY3LWF2aW_SAWBBVV95cUxPX3FCci0ydmpJaHZFeHNxVUZDT25xNGd3Tk1QTWR2NjBTOFF6SlpYbllqQ2RmeUhSNjhrbkpfQldhbHQzVmZya3kzM1FrUzk1SzFuUG50S1MweF9qZjNKSU0?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fcUJyLTJ2aklodkV4c3FVRkNPbnE0Z3dOTVBNZHY2MFM4UXpKWlhuWWpDZGZ5SFI2OGtuSl9CV2FsdDNWZnJreTMzUWtTOTVLMW5QbnRLUzB4X2pmM0pJTdIBYEFVX3lxTE9fcUJyLTJ2aklodkV4c3FVRkNPbnE0Z3dOTVBNZHY2MFM4UXpKWlhuWWpDZGZ5SFI2OGtuSl9CV2FsdDNWZnJreTMzUWtTOTVLMW5QbnRLUzB4X2pmM0pJTQ?oc=5"
   },
   {
    "title": "삼성자산운용, 퇴직연금 투자부터 대기자금 관리까지…ETF 5종 추천",
@@ -55,12 +91,6 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52akVvRmVFbXoybmJpbF9rakRya2Vma09nZ3N3Zm5lRDNlYk9EbWJWbE9iUWhjWjJuTGtuRW52SnJHRHUtdEE3MzVJczBGQkZPSndacjZIYW5YVmQ0Y3ZVOTVSU0NHUkFHNVBFMg?oc=5"
   },
   {
-   "title": "삼성자산운용, 퇴직연금 안전자산 30% 투자 ETF 5종 추천",
-   "source": "일간투데이",
-   "date": "12.07 10:33",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZMUdPeTNmUXZ4VjJUV19vZVB5cE0tdWUwQlU4cklKQl9ZdDFjZjVZR1dGNXpJYjktbmZRVjk2amhxOGlDVC00X0lPbzZNeXJPeXN4TUN4a2xrOXdSUzJpdndzWUlNcWU5RjBV?oc=5"
-  },
-  {
    "title": "이용우 의원, 기금형 퇴직연금 도입 추진… 국민연금공단 역할 강조",
    "source": "비즈체크",
    "date": "12.07 10:31",
@@ -77,6 +107,12 @@
    "source": "이데일리",
    "date": "12.07 10:29",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ3hyNVZTcExJSUtpeTdZZllZOVQxb0NPcE1qcUtKMnRrRnQtQjFCdWhIaUU4R1REQ2xpYUluOGN1ZENIazZyYlhTanZXWEE5VWxmUDVFMURnRWlQczdXOFhrdVpNUTJHQzZXMnlKcmpRWFpteElFOGdDbHFsdHFaUQ?oc=5"
+  },
+  {
+   "title": "기금형 퇴직연금 도입 논의…국민연금공단 참여·민간 금융사 경쟁 쟁점",
+   "source": "한국아이닷컴",
+   "date": "12.07 10:27",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1henJQaWNlVURsT0JtbXI1aW95VXp2d3FibEFsSkFaV3lfRGZXdzJzR2c2LWpHZVdoODFDMTFKQ1dhMWk0M0gzZ1ZpcW9qZVE0OFhRSjZTUnZqajZ4NDJ1NXEwRmc1OUJtRENKMl9JONIBb0FVX3lxTE1henJQaWNlVURsT0JtbXI1aW95VXp2d3FibEFsSkFaV3lfRGZXdzJzR2c2LWpHZVdoODFDMTFKQ1dhMWk0M0gzZ1ZpcW9qZVE0OFhRSjZTUnZqajZ4NDJ1NXEwRmc1OUJtRENKMl9JOA?oc=5"
   },
   {
    "title": "은퇴 후 부부 적정 연금 374만원…1년 새 6.9% 증가",
@@ -127,10 +163,10 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbENjYmtfUklaemFzQ2x3ekRoT2ZfZUF5d1U1YmM1Qmg2bTJOUjYwMDNGVEUzUnlwQUlpX2JBbXNJMjVraFdNUFVTN3UxZ3JMMGh4WXVNZjN3TFQwRHZaNm01M3NJSDRwRU1NU3k0US1kTzdSc1dkT2FXbTFZVkJCUHFTY0U?oc=5"
   },
   {
-   "title": "삼성운용, 퇴직연금 안전자산 30% 투자방안 채권혼합 초단기채권 총 5종 추천",
-   "source": "포인트데일리",
-   "date": "12.07 09:29",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02Ul8wczhSTjRJdVBFVmJPWUVGVkNMcnhzTlRob2ZNOUsxWDZvTzFaVmVleHgxLU5oX0xmX2hELVRkSThqRWVsZExFa2otWjZjUnpRSmFIOVQzeTB4Q21VYUtiaG1qRklSV29wWkdkUHTSAXRBVV95cUxNYmh6NjM5MGs5TzZ4Ym53ZWdnOUM2MTZjZzJLYkdudDdIdU1McFhsNlI1QjU3UFdTR3BDUkJGS2cxclVzTFEwMEZNcUdlY0o3WkJUUlByYWl5aGNqaVR5cGt3bEF0eXhsOVc4dnZFdzJSdU1FYw?oc=5"
+   "title": "삼성자산운용, 퇴직연금 안전자산 30% 운용 ETF 5종 제안",
+   "source": "시장경제신문",
+   "date": "12.07 09:35",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ldzQxQ2l5TzJRLXQxZkRJNTM3aUowbVJYN01WcTMtRzh6LTdUUzVrWXB4a0NVYUVreFM2N21ZcDZqSVgyUGFVdHMza0YzVHhZazF4WlRHekpGRnhLdm5PaTI1dUNsM2lVU3NCZjlQaXY?oc=5"
   },
   {
    "title": "[금융 소식] IBK기업은행 혁신펀드 위탁운영사 공고·KB국민은행 퇴직연금 우수사업자 선정 外",
@@ -157,12 +193,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QNGtVbDVrenlBSDhLdGtkM2I0OVc0aXVfbFFfbnpZMkdSNUlMODl0ejhUOXlFeWJaWDlaZ21DcF9iRnZoQklVSHh4REh2RVdXTzlCQTREZjdtOEszM2s2VQ?oc=5"
   },
   {
-   "title": "60세 퇴직·65세 연금 수령…공무원 정년 연장 요구 확산",
-   "source": "서울뉴스통신",
-   "date": "12.07 09:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xbTU5S1hDdUJYVm4zejNBRGFobHBmLWxEQ0tFaTB2YnB2ZkdDOHE2WlhBNE9ZQzVPV3Jia3pkNk5BZHo4ajEwQTRxU2FzaGUxMjJ2WEZfUEpubHktalhucGMyWGxNallpbHVB?oc=5"
-  },
-  {
    "title": "삼성생명, 고금리 GIC 앞세워 은행 디폴트옵션 공략",
    "source": "글로벌에픽",
    "date": "12.07 08:59",
@@ -184,7 +214,7 @@
    "title": "순이익 격차 단 29억원…케이뱅크·토스뱅크, 인뱅 ‘2위 쟁탈전’ 속 사업 다각화 경쟁",
    "source": "CEO스코어데일리",
    "date": "12.07 07:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GeWFWXzFhclZxcGtzb3hYbWZQM2ZYUjNPb04tX1FXM01zLU1ic3hpUTlUMXNPN2ZKQjdwV2ZoQlFQYUdFMTNFcEg0WkVFQzRaaGpDVkQwYWV3V2NhbG50WjZyZm5sMGg5eDhF?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4WjVqVWtmbXdwX2xoNkliUElHVzU1SUIzdzliRE1FQllFVjFCN2dsZEFhVzYzM3lIaFNmOFVBRW1VcFZScnhjSTQ2MS1ON0IyR01vOU9zSXVydV9fbjVDVUl1Wmo1QnRq?oc=5"
   },
   {
    "title": "고물가엔 주식·채권 같이 움직인다고?…내 퇴직연금 지킬 ETF 4총사는[주末머니]",
@@ -241,28 +271,22 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xSmhDc3prbDYyT1N5UkdLSWJFck0xYTY5MDY2RlBPTXdCOUpDQTdHOXgtb3h2X0ZqS2lDRVpJaDhOdThwRmN2X04zSExscHpjMUxITzJuZDN2SWxaeGtsSHlLVThtQmdQaVE?oc=5"
   },
   {
-   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황...개인정보 유출 가능성",
+   "title": "뉴스핌",
    "source": "뉴스핌",
-   "date": "12.06 15:53",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14akM2MVBxOHFxMkJySFFtX2c5cHF4Wjh6LUxYeGE3LXFGRnJfaHhwd3hpMHE2eTFMbTkyczNETXFtcUtXRW5YVmxyeEpCZno2T0VJVHc0alNnWGV2?oc=5"
+   "date": "12.06 15:56",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pME1fTHZoQjUyTGNfNnJlMVAzRDNYVjBrUUs2bUdoNDROdnFTOUhXMlVHdHBiNVZ2UzVjaklSM0ZaRzIwZFdabFh4Z2FRN2c?oc=5"
   },
   {
-   "title": "산업은행도 퇴직연금·뱅킹시스템 해킹 정황",
-   "source": "뉴스1",
-   "date": "12.06 14:20",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HZEszOGNMS3k5WkV1b2tuRTQ3cEtEb0oxRE5ONWV6WlR6LWVHRk9OZnUxRXFYT0I1bnJWNlpyNk1zSGViSTVkeWl5Yw?oc=5"
+   "title": "산업은행, 퇴직연금·뱅킹 시스템 해킹 정황...유출 가능성 조사",
+   "source": "뉴스핌",
+   "date": "12.06 15:55",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XamhDMXVydTc5am4zLWh4bVpMVmZQMW90aUZIUlR1MXJDd3JxcUpxMmlrT2N5Uy1rdGdBT1V5TVNFaF9DNHNWc21IWFlTTzhhVkxBc1JwSFdtaklE?oc=5"
   },
   {
    "title": "“기금형 퇴직연금 제도에 국민연금 참여해야”",
    "source": "브릿지경제",
    "date": "12.06 14:16",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfbjJVM0JUWXpMTVRRN3JOMGctbzNWSEx5TGhoRkJDQWM3aG5JUHlPVHZBVV9TVk1OckJsVXk1eUExYVNnMWtDbnpuN0lJdDRNamxvZDh2c05ZUQ?oc=5"
-  },
-  {
-   "title": "퇴직연금교육, 회사가 정한 기본 운용 방식과 확인 순서",
-   "source": "스페셜타임스",
-   "date": "12.06 10:08",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ERjFjbTNaZ0t3anRvbWxocVUyaW1jSzVNV2tMSUc4cE83ZUJDSktqNUNLbXd5N1ZFN0lTSk5MVi1PQ0hfdFhWN3pTczBvTTZSYUJUWWpJT1hia05IWFV2bDNRUFNzNkdQa2daZ3BHMGxGTUk?oc=5"
   },
   {
    "title": "기금형 퇴직연금에 국민연금공단 참여시킬까…찬반 엇갈려",
@@ -289,28 +313,40 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwMThUY1F6NTJuMlZRU2ZkX25Pa1Q3YjZzRllTRnNKcWlUdHRKaXZna3h6ekFpRFhLUDJCaXJkSkF5NGs2ZGtLVmJYNTJ5ODRKNWJaSnRR?oc=5"
   },
   {
-   "title": "KB국민은행, 퇴직연금 평가 우수사업자 선정…39곳 중 상위 20%",
-   "source": "비즈월드",
-   "date": "12.05 22:27",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vRzNxdEl2QVh1RDV3aWZnVFlJeGZDY3R2bkFFdHZnYkNHU1FycTRManlLYmo3VVY4SmFLdXhMb2JGemI5Z290WGM1eWNSQjhGZV9mTDlLajNOMHdKeDNGNDNwMlF2WjU3MWJZ?oc=5"
-  },
-  {
    "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성",
    "source": "한겨레",
    "date": "12.05 16:08",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UalBLdWR1bWQ5Z3o5SG5PcGF1UXIyY2NmUFU0aXU4dER1OTNlcko2MHNkaHJMQ0N5T1kyb2w2bmpuTm1uZlpSMG0xZk5vYlFlODB0b1N0cWY1MEwzUHFlcGJKUXNOUHc?oc=5"
   },
   {
-   "title": "기금형 퇴직연금 도입 논의…국민연금공단 참여·민간 금융사 경쟁 쟁점",
-   "source": "주간한국",
-   "date": "12.05 12:04",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01bUYySWV5amNKX2VXQTFIWnllWmVsRmJoQTE3MXB1THllSVpjMGpUUmFjUjBjVkVfRXBYLWdTOXZQY2F1MWVyNjB6ZVN1V2ZiQ3JLX2puSzQ4R3BOTzlvNmVnWU4ycFNDaVB5RG93MlnSAXRBVV95cUxPYTUyVDdUaGtLWkdNSFBiUjE5WEV5NElCN01adWNsVzBsUzBkR2FXOGRYOTdTNTFJaXluOTlTd2dhdi1ROS1idXMyS1M2MmhVbVZxZkQwVW43OC0tb21UOVJPdW9mWmJRSWZmb0toU29UTU9sYg?oc=5"
+   "title": "KB국민은행, 퇴직연금 우수사업자 선정…39개 사업자 중 종합평가 상위 20%",
+   "source": "뉴스코리아",
+   "date": "12.05 13:43",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CZ1oxX3gzVW93SVd1VVFhcG9reTVvaVV4Uzd1MFM2MDNiTlhzaWdJTzFCek9QazVKNFVSenAta0l4aEhiM0tYdll3U1QzSGdzTTBFSnQzYmJrUUdPdVc0Mk5EMURzd0FiekM1NWRB?oc=5"
   },
   {
    "title": "산업은행, 퇴직연금 등 정보 유출 정황",
    "source": "뉴시스",
    "date": "12.05 12:02",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYVG5wLVA5T3pSNUNXbVlNQXdGekppQU1mdnFMT3B6TXFoUVVBOTNyUm8zcVdLWlNvRG54NHYzTk1jenMybV84ZDFJdmpfQ3k5VHp1THM4ek1CYzhvd0JIYw?oc=5"
+  },
+  {
+   "title": "KB국민은행, 고용노동부 주관 퇴직연금사업자 평가 우수사업자 선정",
+   "source": "글로벌뉴스통신GNA",
+   "date": "12.05 11:40",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pSXRLMXI2d1k3YVpCakM2czhYYWpjcm16UmRTdXFlM05QdkRtRDlrdUQ4eVlxOU1tVEx1VVd0Ym42T0cwTmJDSWh0N1pvMDZiekZuTmpFdk9pNmdUSVVSaXY4YWlPTkFld2dNRzBBUzFlMHFE?oc=5"
+  },
+  {
+   "title": "KB국민은행, 퇴직연금 ‘우수사업자’ 올라…“투자의 시대에서 관리의 시대로”",
+   "source": "뉴스로드",
+   "date": "12.05 10:08",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVNlZER3pxQllhRDNfRHZ3QXNhdFl2M2FZRjRuX2RfLWY3OWxjUWRWcTlMVEtqSVI4emJyU2tJY0RzQjdkTW5jcGVRVTkzaHBfTmRZVlFseFpGWkxSX3NwN2t0TWlTTGRPWXRN0gFvQVVfeXFMT1BpeUxVZnlSd1EtQWFPNWZHUVA2TDl1ejZBdVM4eFBBNFhsX2hFZEZDZmp0bkExVlAxZTZYZjNWUGtMOUNFVDJkRlBvbU9uQm9OV0FFTGw0VTBHcjdrLVNXeW5zVVVIRUUwUXZqUHlr?oc=5"
+  },
+  {
+   "title": "“퇴직연금 가입정보 유출 가능성”…국책은행인 산업은행서도 해킹 정황",
+   "source": "디지털데일리",
+   "date": "12.05 09:04",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TXlKaFp5SnJabkNwQUZyYnhPUXhSbUx0dVRaRy1xUkdVS2J2bnZhYWp1cEpFb0I0N21udFcxTnpUMHIwYTlLcEdoQUp0QnlzX2M2ODhRLVA3R2ZqWGU3SjR5TE4?oc=5"
   },
   {
    "title": "“국민연금공단도 퇴직연금 맡아야, 중소사업장부터 단계적 확대”",
@@ -323,18 +359,6 @@
    "source": "DealSite경제TV",
    "date": "12.05 07:00",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96R0RkNkcwWndGTXJ2WUNWZDhoQ3d0dWdKN2ZvUnRTMjlBb2lPNkJLVFVKcHNZbmNHX0sxbVdVdDZGbG1uZDRvMzFnZ1FhVnlKRTlXczB3?oc=5"
-  },
-  {
-   "title": "산업은행, 퇴직연금·뱅킹에 비정상 접근…정보유출 우려",
-   "source": "전자신문",
-   "date": "12.04 22:18",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NVGQ2X0VRM214QmRNTnNzMVR3VUhudDQwWjJvcVotdFdjX0tySTN4Q0RLSnNJb1NzVzRiZnp1VnpIWmlIWE5EcExjWFZTdw?oc=5"
-  },
-  {
-   "title": "산업은행 퇴직연금·뱅킹 시스템 외부접근…고객정보 유출 가능성",
-   "source": "뉴시안",
-   "date": "12.04 20:13",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4aEJiTDRDMTRPajVYRk9aTkFFTm9qaXpKTEJ4OUxVMWw5TVcxUkRoQmtmU0Y5UHNEYThiUGo0Q05VenRQZTRXVHBmOWtHR1lIelZQVmRwdkFfaGRYYXhRMzZvU0I2QW5RZDVQNA?oc=5"
   },
   {
    "title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
@@ -355,28 +379,10 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpaEhaaGtUdzlEM0plWmxMT2ZOSkRiWVFRMVczYm9tRzhrSEJ4Y3RHNC1aYnhLcnI1dTRfeml3T2RyM0JEeHlqZWhBSDZJNlBTS1M4Vl9lZXVTdldq?oc=5"
   },
   {
-   "title": "산업은행 \"비정상 외부 접근 확인···퇴직연금 등 정보 유출 가능성\"",
-   "source": "서울파이낸스",
-   "date": "12.04 18:42",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tS3Z5R3BLZzlsTEtpZWpHQ2ZTajhjb1l4QXZwLUNwS1VwX2JSd1dmeVk4TjBiRG5hRUpVSnJfRV96RTlQMkg2WktHeWFzZHpMVm1FTFJMdzJmbGxNWkJIalNZRG9vcl9RVlE?oc=5"
-  },
-  {
-   "title": "산업은행 '해킹'에 퇴직연금 등 정보 유출 정황…금융당국, 5일 현장점검(종합)",
-   "source": "뉴시스",
-   "date": "12.04 18:27",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqc09CWmdWVjBDQVVFc1VvUGU4S0d2eWEzSmZoYVJPcWpQNXhSME9RWEJPYUdZSGVVM2lldjFKekpnZkJrWlpKZ1A5b3Fsem11aVZuZHJ2dTdxS0RNQWxIWtIBeEFVX3lxTFBCRncwc0xiYWdtZEhaYmJ4bUpyWmswNGtDVVV6RTdsQ2JkSkJpOGRUcFFac3FnVU41anJ5WFp5T2lwNGh0MkVwVDVHZUNnUTg5bVV1YVk0UGU1YU5VVXVqczhJZ05uZGI4dC1ES09YcGtIQ0NEUHFEWQ?oc=5"
-  },
-  {
    "title": "국책은행 산은도 뚫렸다…퇴직연금 가입자 정보 유출 가능성",
    "source": "연합인포맥스",
    "date": "12.04 18:13",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhajhNeWhPLUp6M3RDS3FYOHhEdXZtOHo4MDk5UlRvNDdjVUkxajVhUWF0MGF4cW9IeWZpR183LWVLQWdmWXVkbU9wUzJrbkxpYzJWckhZYVRYX01ockpra3JLSXhsRjdEWllDaGVHbWZ3MTRh0gF0QVVfeXFMUGFqOE15aE8tSnozdENLcVg4eER1dm04ejgwOTlSVG80N2NVSTFqNWFRYXQwYXhxb0h5ZmlHXzctZUtBZ2ZZdWRtT3BTMmtuTGljMlZySFlhVFhfTWhySmtrcktJeGxGN0RaWUNoZUdtZncxNGE?oc=5"
-  },
-  {
-   "title": "[은행가] KB국민은행, 고용노동부 퇴직연금 평가 우수사업자 선정 등",
-   "source": "스마트투데이",
-   "date": "12.04 17:59",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14Z2xFcENFaEVMT3NLRDVMcXoxUWFMQ19iSWZMZDBzY1d2X1FxN3RsbF9ZOTVneENJZzNEcFJwSEU5eWdTVHQ0SE01TTRMYTZZN1l0UXlDbmFaS0RQM0RJ?oc=5"
   },
   {
    "title": "산업은행도 뚫렸나…퇴직연금 고객정보 유출 가능성에 긴급 보안 조치",
@@ -385,22 +391,10 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90aXdrc3Z0OVRXMUw4M1B1NzA0TjJpaWFYYnRjRWsyeG9EaGh0M19pTTRuLVdicG1ZZVVvTFAzYVR5c1hsUVFkYlIzSGRUUEh6amZWb3FyMnNGV1plS0ltSGwwX1FnQlFYVkE?oc=5"
   },
   {
-   "title": "KB국민은행, 고용부 '2026년 퇴직연금사업자 평가' 우수사업자 선정",
-   "source": "뉴스핌",
-   "date": "12.04 17:10",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZVI3azZycEl1eFR5aVRDOUR1TDdEZG10RkJWNG9CWWh4SW9kRTBoUFFNX1BCTUVScXctZjN2cVhtZTNtNkF4UTVGZ1FnOWtYZm9nRE9aUVhteTZm?oc=5"
-  },
-  {
    "title": "[차호중의 재테크 칼럼] 퇴직연금 원리금 보장상품",
    "source": "국제신문",
    "date": "12.04 16:50",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLU1pQ05WNDJpNy1YWXYzYVFfd0x5Vld6NkNuSVBDVkNxN05hcVhpUGRielJWV1JYc2JCc0hfTkhRS190UEV4TmNva25EUk05MS01VF9ucnBEQ0FkbXY3RVoxY1pQQ2s4OW93VnZmTTBmUVBFRVk2Q1QwSElOOEZlMnFycWcxbGZPclNqZnlR?oc=5"
-  },
-  {
-   "title": "[현장] 김재현 상명대 교수 “퇴직연금 의무화, 중퇴기금이 영세사업장 담을 ‘큰 그릇’ 돼야”",
-   "source": "CEO스코어데일리",
-   "date": "12.04 16:44",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxWVVVUF9mVHZvV0F3cWdTOTRFeW50V3BSR1V2bmdqcVB4b19wOTctTU1sVjh4eXVDVHZxMHEyVHdLREw2UzZsZUdSNGRucTJpa1V2b3FvRmVPR09iT2VrMWo1SDhpbkU?oc=5"
   },
   {
    "title": "NH투자증권, 퇴직연금 부문 우수상 영예…기금형 시장서도 두각 전망",
@@ -409,22 +403,16 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVOTVYNVBJRmhTQU9LLXc0cHE2R0dsS0pEWjN6UndHcUxJajJueHRPaWZ6d0ppNUFhZkYzTGsyYUR5b0xLWUg3dkpyeV9MRFZQTUhOUE5UejdKSlg4RkF4YUdiRdIBZ0FVX3lxTE5faVRvaG9UMUFkRE40NkdjYXFoU1BreE5tckh0TzBSbnZSWm03bnFrdDJTQW1XX19LSEdSM1FRcWZScW14N2k5SHBxSG1fZUpjaWY3MV9LMlYwVHk3cC01TFg3X2FpRDQ?oc=5"
   },
   {
-   "title": "KB국민은행, 퇴직연금 평가 우수사업자 선정…적립금 11조원 돌파",
-   "source": "더트래커",
-   "date": "12.04 15:29",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qcFJSck5mbmRCTlZGajVXcWltS3ZRTEg0QTFCZDVXOVRvU0dHTW1oLTRWQ0tfeWgzenNxZGVWcFZackcyQ0tVT1NlNDRCUnNnQWQyNHB5a24?oc=5"
-  },
-  {
    "title": "미래에셋증권, 5년 연속 퇴직연금 우수사업자…조직·서비스 역량 인정",
    "source": "동아일보",
    "date": "12.04 15:03",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNdGxOSDZEN01aenVxOHBOck9mM1l4TjZGSE9HOXU1TlZVV2ZMRzdLd1BObVllNTduN2JXVjVjVnMta3U1Vl9IcHpYa004dk1OdUlXVjN2NnU0cjNmLWdGWk5RZS1acC1vU3BFVVRtV2Y3b3Q0U1HSAWZBVV95cUxPNEtIeTdVUEljbVBzUXZNYlNyMjE4amkxaHZGckFBMndpYm9BSjBUanRtdXhkZ0c0N2d6Z3MtM1BpLW9lS0lQakoxaUVTUHM3YWdNdlI4OGpDZlRkdEZ2MzlrVmt4ZFE?oc=5"
   },
   {
-   "title": "KB국민은행, 퇴직연금 적립금 11조 넘어…금융권 최대",
-   "source": "글로벌이코노믹",
-   "date": "12.04 14:47",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVJ0bjFBNTZXaUhydFcwSmd1ekRGMUpqc2xCZ0N5R1pqRjJWRGhHejM2SkhVNWpYajdPWmZLcnRkcDhjVnE3cl9tRzMtOWRFekdyQ2FfR2hhX0Rqd1Y2TXQwdEFxSlRtZXp4XzFhT24wM240OWliZ1N0aTg1Mm53ZTVJQWE?oc=5"
+   "title": "KB국민은행 퇴직연금 평가 우수사업자 선정",
+   "source": "전남일보|진일보",
+   "date": "12.04 15:02",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05V3F2Ql9aaFdnWHVlTzVReDNVZjB1WmgxanNaZkVSSU4zOW90Uzd6cUthdDdaaUhrR21WLXNMcDlnV3A0N2J1ejZ1RV91WmRMeU56dVg2NVFWRTgxcGVua3h6dTdnMDMwYkdNcTVWYw?oc=5"
   },
   {
    "title": "與이용우 \"국민연금, 퇴직연금 운용에서 적극적 역할 해야\"",
@@ -503,7 +491,7 @@
  "retire": [
   {
    "company": "롯데",
-   "count": 3,
+   "count": 4,
    "people": "",
    "latest": {
     "title": "“희망퇴직·이자 부담에 백화점 급브레이크…롯데쇼핑, 4분기 ‘어닝 쇼크’ 예고”",
@@ -517,6 +505,12 @@
      "source": "인베스트조선",
      "date": "11.30 09:17",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazd4M0Y2dXZrUTR3RWNoYl9tQVBCZlMyN3I0VUpkdVNXMjhaMFNXa2RZaTJPX1A4R29UZXlMUFVrbEVIYjR6UWhfSmNqQ3ZEajRuOVgwQzZOWldyRzRzMDhITWI3cWxvRWY3ek5XOGh4ZE1qNmF2QWkzM2sxaXhpYTdZQQ?oc=5"
+    },
+    {
+     "title": "롯데손보, 내달 희망퇴직 실시",
+     "source": "서울경제",
+     "date": "11.29 15:32",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpLVVQSWVfa3ZXNHhRN1JJR2F5NlhFcnVXR25tYXREYm5kNG85dzVwUE0tTVZCUTZCT3A0cXU2ZFNrZUFIYlltN3NQUU5WUW1GSUHSAVNBVV95cUxQLVl3UWlHSGoxbDRRSklTa1FVaFN0YW1WRHpqWW5vbURVWkg5NjI0OGZkZVJvbzRkSEt5bmV5Nm1ObTNoaE1ZWWVWS04wOW52RnZ3RQ?oc=5"
     },
     {
      "title": "[단독] \"조직 재정비 통한 효율화 제고\"...롯데손보, 희망퇴직 등 인력감축 추진",
@@ -608,8 +602,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-07 11:49",
- "news_updated": "2026-12-07 11:49",
- "bids_updated": "2026-12-07 11:49",
- "updated": "2026-12-07 11:49"
+ "retire_updated": "2026-12-07 12:53",
+ "news_updated": "2026-12-07 12:53",
+ "bids_updated": "2026-12-07 12:53",
+ "updated": "2026-12-07 12:53"
 }
