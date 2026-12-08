@@ -31,16 +31,16 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tUlY1R0hCYk5RWjMyVFFBXzhJY3ZjSEJPSXNTNGdrb2lCaDJINU93eFNJNFY3UXAtV0pmT2dlOEUwblduUVZiVG0tNEJNdG5XQmJCLVdPMmVUQllNTEpPbnFZbUE1YmVjLWN3RVowZjMzaldIbHoyVzQ3bm0?oc=5"
   },
   {
-   "title": "[금융권 소식] 하나은행ㆍ우리은행(12.8)",
-   "source": "위클리오늘",
-   "date": "12.08 23:07",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwM21GQmliV2VwOW1neHYzVzFMa25KaFVVZGR4Z0o5M3RRSXpORGVJVm5DeTJKSTdka0VpMWJ6UHVSc29ZVm9TaW5KelRPMGlJWHN5bm9hREZ3a245dFhCbHVidndQZjlweVZVeHpB?oc=5"
-  },
-  {
    "title": "하나은행, 외투기업 퇴직연금 세미나…경기도와 방문 상담으로 확대",
    "source": "여론과뉴스",
    "date": "12.08 20:34",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vSVVxa1Z6SS1SczVYQTMwcC11RlFjbHVuNE9xUDRDVWRxNGVYaDlkRXl6SDN1Vm5XdUJyRGVKTVBBaUpXdEd3bThqbHN6NGhsUi1KLWVaVkV2T083SFQ4c1c4dXJJR1pT?oc=5"
+  },
+  {
+   "title": "트럼프 행정부, 15조달러 퇴직연금 대체투자 확대 규정 확정",
+   "source": "블루밍비트",
+   "date": "12.08 19:06",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtX2cwcFA5Q1ZlbFlUbzA0dlpfQzBZWmd3Sm1RZnVGclpoT3NGeEZwVVhXWS0zYzQ2RmNpc1Nna1lYcEdRVklrYm1jSG5ZYXVZ?oc=5"
   },
   {
    "title": "하나은행, 경과원과 외국인투자기업 퇴직연금 지원…기업금융 접점 확대",
@@ -173,12 +173,6 @@
    "source": "이지경제",
    "date": "12.08 15:12",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tdWNveWdEYU05YzRrNXBmc2tLY01DcGhGclVZUDFMUUNSS1BoSGE4ZFQwTDNPMG9ta1V2QVRNdGRqZGlobGVNLWk4N1g2S1Y5M2g1al9LQTRXQllLeTN0VU1wLUVjUmQtZHp5SXN3?oc=5"
-  },
-  {
-   "title": "트럼프 행정부, 15조달러 퇴직연금 대체투자 확대 규정 확정",
-   "source": "블루밍비트",
-   "date": "12.08 15:11",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtX2cwcFA5Q1ZlbFlUbzA0dlpfQzBZWmd3Sm1RZnVGclpoT3NGeEZwVVhXWS0zYzQ2RmNpc1Nna1lYcEdRVklrYm1jSG5ZYXVZ?oc=5"
   },
   {
    "title": "토스뱅크, 퇴직연금 예금·기부 캠페인",
@@ -528,8 +522,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-09 05:39",
- "news_updated": "2026-12-09 05:39",
- "bids_updated": "2026-12-09 05:39",
- "updated": "2026-12-09 05:39"
+ "retire_updated": "2026-12-09 06:41",
+ "news_updated": "2026-12-09 06:41",
+ "bids_updated": "2026-12-09 06:41",
+ "updated": "2026-12-09 06:41"
 }
