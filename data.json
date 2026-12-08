@@ -1,6 +1,30 @@
 {
  "news": [
   {
+   "title": "고양 기업인 퇴직연금 수수료 절감 길 열렸다",
+   "source": "고양신문",
+   "date": "12.08 11:17",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rMlNBNmh4UG9tUkx6QmY5bFNLYks2WC1TREFISDRJUDZ2WWYzVVk1cEpiNVgyT2l0ajIwa1RVV0FvYWd3b09BMXNHRVRRcF9HSGJSalFGWi02M1NWUnFWREt1VVRGU2xuakE?oc=5"
+  },
+  {
+   "title": "산업은행 해킹에 주민번호·계좌번호까지 털렸다…고객 개별 통지 > 뉴스포커스",
+   "source": "SeattleN",
+   "date": "12.08 11:14",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oLUFlTURSY1BvU0lvV21CZ0x2TUJ1RjhUd3R6cG96R2E3SXoyX25IcmNmVFRWWGRGQWNiZ3h2MF9xbEQ5dHBiS3hhbFd6bWU4QmFVZ2FucGYwS0hWRkVZLUZYc2VpbmZXRnR3R1A0cnRiUVE?oc=5"
+  },
+  {
+   "title": "박상진 산업은행 회장, 퇴직연금·뱅킹 해킹에 고객 216명 정보 유출",
+   "source": "CEO저널",
+   "date": "12.08 11:01",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LV0hsQ3NrUkE5bWp3QWY5Q1RHeWRoSllGa09wWmxCNHM2TlVaRDVlLTloVlN0b0tTZHNaSms5ZTlTeU95NUpHMWhjNkFqY0ZPYzNDNzVVTlRjN1lXZmhMdzZzT2xucWPSAWtBVV95cUxNejhFNHkzY2pWaFVNY05zdUFTNVJNWGd5RDQ0S2FKb3VPQTZvUENMYnV3a3ZiS3ltcmp4bVNOd2ZnbjdYVllldlJKNmJGVFhKNERmX1FxVGRQLWtYTk1GNHlxeUl1bmNOa0dlYw?oc=5"
+  },
+  {
+   "title": "[백전백승 연말정산] ② 연금 공제 한도 채웠다면…ISA로 추가 절세",
+   "source": "스트레이트뉴스",
+   "date": "12.08 10:47",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pSVV2QlRUQzZ5THRiM0tZNGlUYXY4TXZUbHpYdkpfdVRpRXg0aXA3c2VPdmRHYXRESnpqcEhZSnpfbVZ1ZHQwYmhsWFlnenBsRmoyM1pTeFdyazJ0b05Wa0FpUk5rWkhwWU93VkV2ZDZJQzjSAXdBVV95cUxNNGVZamt5SkZ5eGpWa1A1cDRqNzVfQWdnQkN2NzVJcUttU2R0cFBWOXF1RDNQTmdTaGl4aDBJR3paTWpzU3dZc0c2NDYzWkgzRFJuM3N5VkJDMkdQdUdJY29QX3RhcjhtZ2N3YjdSVzFzY3VjNUVIMA?oc=5"
+  },
+  {
    "title": "국책은행도 뚫렸다…국회, 오늘 '매출 3% 과징금' 심사",
    "source": "일간투데이",
    "date": "12.08 10:41",
@@ -67,12 +91,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZndxYWJtZ2VLdmE4d1l0Z3g5ejkxSTh1QXNDNmJUUGhfcm5id0lYWWVsRnA4aHBvMmpjR3pWb1NISGY4UEpnbU9JNzB6YlA5a19LOWJtWFJRdDI4Z0JUeGhsOTh4VGFjRklscVJpaUhMNzdPM19LQWxORzBuV19xU3R2TUt4OUJONkVrQUNR?oc=5"
   },
   {
-   "title": "삼성운용, 퇴직연금 안전자산 30% 투자 방안 채권혼합·초단기채권 총 5종 추천",
-   "source": "마일드경제",
-   "date": "12.07 22:15",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RNmZyZnQ0dkN5TDRHUzlKcGc4amNuWUFGMUFzRkFHRGR5M20tdG95dVVQVnhqWlZzV3ZPMjBvVDlDTTBQRG1PMzF4N2RrOWFKU3BUWFdNOTg1aWhRQXR0TnVkZ1hOMTZ4NUhZ?oc=5"
-  },
-  {
    "title": "\"월 255만원이면 될 줄 알았는데\"…노후 생활비 계산해보니",
    "source": "한국경제",
    "date": "12.07 21:25",
@@ -109,12 +127,6 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VMTl4RTk0bkJEZk1ad0JjSmxtb2pDVkFMal9SWU44QTJQQloyZ3hiR3VQVWRKV09fZzFCWFRKWnRiRkxYVGJhTUlNS0E3NUZUZUFsb1BYVWYzbjgzUVdEVUd1QnBsdE5malVnVQ?oc=5"
   },
   {
-   "title": "산업은행 퇴직연금·뱅킹 사이트 해킹…고객 216명 정보 유출",
-   "source": "인더스트리뉴스",
-   "date": "12.07 17:43",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kRDhha2NQbmJLZ1hnRUYyUm5aQjU5MG5Fc25Fa3BiTTd0N1NmcVlDaTBwcTc0dWVWRHZJUTh4Q3pUb1ExM2M2LVJuTVctUlZuekI0c0JVbDZqRTByRDdJWnA3YVRlOUZ3MkdqTU4zVk1oQQ?oc=5"
-  },
-  {
    "title": "산업은행, 퇴직연금·뱅킹 사이트 해킹…불법 접속 경로 차단·시스템 취약점 해소",
    "source": "이코노미사이언스",
    "date": "12.07 17:37",
@@ -137,12 +149,6 @@
    "source": "글로벌이코노믹",
    "date": "12.07 17:00",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOEVPM0hwSEJXdnRpQWZxWDRRUmFrU2VFYy1sczRoU2lfLVZHNEFTQU5WZW9ZRlZKY213dW44am9VSmdEcjdOYmFCbnZza2JTbFFyUEE0M0RDSGNWSUVKMlhCYlkydXhfaFBmYUxRc19UdWwzcC1nTGdyTFRCSjRqdEc5Z3U?oc=5"
-  },
-  {
-   "title": "은퇴 후 부부 월 374만원 필요한데…예상 연금은 255만원 그쳐",
-   "source": "뉴시스",
-   "date": "12.07 16:56",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mSy1FZ2xBdThXaTNUNDhtUlprdTRwbnQ3aHM3dS1KZkoyeU5US25oMU1PSHpnV01IOXllUWVmLXdqVFNOVkpaNkdqYVRGWVd4bktzSHo2d1Q3M2gzNVhLQ9IBeEFVX3lxTE56MzFGOE9qc3pxeE9ETU5jMU1xNERPRlVTNFNuU3lBMjZHVmNJR2M4b2xmdUxwc3J3dmR0SHRFcjBFRFd3LWFjblo2bUFjY3V2NEdIM1BuMHZrT3JhUmtpUDZ1ZTNvWFNVeElVZTlfRnBkLThlLXVkVA?oc=5"
   },
   {
    "title": "퇴직연금 5조 순유출에 수수료까지 낮춘 은행권…시장 주도권 지킬까",
@@ -193,12 +199,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RR05fdTFUbWUyY0VGa09yejRFVXl0Vk00T1ZwOWVtcDdOaTFwOURHSDljdk1TSWFfRmVuRGJheExTZEVBVkthcVpYc0dDNUNoVE5XSnI5ODJTT2pPSVZCWEtmX01ZNmxZeGc?oc=5"
   },
   {
-   "title": "혼자 남은 뒤의 연금, 부부의 연금 조합이 결정한다",
-   "source": "그린포스트코리아",
-   "date": "12.07 15:25",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iYUdJelFDaldRRktHd0d1emxOUnJodVZ2dEhXU3hHWGJZVXdSSzFVSkV1SjZkcmJXeGkyQ1hObjVVbFRJeVBmWF9heXp1STVSTkxBSXpUNmwyOWpHOHBibVhpR083MlhwcHpIN084SkdTZ3Q4UEdWVXln0gF6QVVfeXFMTmJhR0l6UUNqV1FGS0d3R3V6bE5Scmh1VnZ0SFdTeEdYYllVd1JLMVVKRXVKNmRyYld4aTJDWE5uNVVsVEl5UGZYX2F5enVJNVJOTEFJelQ2bDI5akc4cGJtWGlHTzcyWHBwekg3TzhKR1NndDhQR1ZVeWc?oc=5"
-  },
-  {
    "title": "\"은퇴 후 우리 부부에게 필요한 연금은?\"…월 374만 원, 예상 수령액은 255만 원",
    "source": "KBC광주방송",
    "date": "12.07 15:10",
@@ -227,12 +227,6 @@
    "source": "TradingView",
    "date": "12.07 14:36",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uY0ZjWVFQX052dVBOeGFoWXdoQU9Gd01hLTNneU54Zm5Ec0dGdW52enZCV0V4RnRfM0tESTRjWWVlX250d3F5N0ZXMEV4VF9QSTNFenVDMmUzMWFKaS1KQS04dmlib3Aw?oc=5"
-  },
-  {
-   "title": "산업은행, 퇴직연금 고객 200명 정보 유출…당국 현장점검",
-   "source": "마이데일리",
-   "date": "12.07 14:26",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KRmRTdVhTSFJDSG94NV9iWkFRWi1ZU0R5Njg3cDAtSEs0VU1VbEtJRzktcGttcFZDbTQzSURQSmNuYXpYWlplaXc0VXVNcVVLMldRWGU3MTlRbHhHYUJ6RzNGQURiQQ?oc=5"
   },
   {
    "title": "산업은행 해킹에 주민번호·계좌번호 유출…퇴직연금 정보까지 13개 항목",
@@ -311,6 +305,12 @@
    "source": "전국뉴스",
    "date": "12.07 11:43",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQXYtRVVCU3dydkJ4VWpWZHJnWjlyb0g1VXFDRWJwRFF5VXFIMU56NXFJbzBEdXRLUFZZeFdmT1dNWHBkc29XYTgzeTc0OHZ0WHpJOWVtcXZoV240Q09uOHlDSklUaEpiZDBtN1NhcFA?oc=5"
+  },
+  {
+   "title": "삼성운용, 퇴직연금 투자 방안 채권혼합·초단기채권 총 5종 추천",
+   "source": "파이낸셜투데이",
+   "date": "12.07 11:31",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53WndybG16Q2c3V1hmMmMwWjBiVnFkd1k4a1kyb1VHWWFBRXJSUjU5SUlhWEdWdnBlZ3FmY2hELW45Y2x5ODVfN013V1QzM1d3bEdPRTJScS0tdGxxTWJMSzRRRHJRZ21yNTlpT3Nn0gFuQVVfeXFMTndad3JsbXpDZzdXWGYyYzBaMGJWcWR3WThrWTJvVUdZYUFFclJSNTlJSWFYR1Z2cGVncWZjaEQtbjljbHk4NV83TXdXVDMzV3dsR09FMlJxLS10bHFNYkxLNFFEclFnbXI1OWlPc2c?oc=5"
   },
   {
    "title": "보험사, 은행 예금금리 인상에 퇴직연금 4.85% 맞불…커지는 수익성 부담",
@@ -624,10 +624,10 @@
   },
   {
    "company": "기타 기업",
-   "count": 34,
+   "count": 30,
    "people": "",
    "latest": {
-    "title": "매각 접은 OSB저축은행, 희망퇴직·권고사직 돌입…저연차까지 포함",
+    "title": "[단독] 매각 접은 OSB저축은행, 희망퇴직·권고사직 돌입…저연차까지 포함",
     "source": "블로터",
     "date": "12.08 10:35",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtQVR1S3RqZmRrUjZPZW9qVG1GVnpsOF9XVDlDTzhoa3NBdmJ4LVlXUlRpXzktNWxleGJMQ0ZXcDFFdzhZdExHTW4wRlBZNzBPSjR4bTlwLUlNWGs1blY4eFdmOWVsNU5z0gFsQVVfeXFMUDJ0REUwYWdsREcySHBlN0p5V0J0anpNVDlNNXNCcEZlcDV6RnNTNnZkTDlaUmFPTTc0MFA0NnU4X1Rhb1NCbll4TGdYc2s2aTg2NTFicEtRZlAwZF9jTndvYmlRajAzcVY1bHJK?oc=5"
@@ -640,16 +640,16 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ISTNmeC0wbGFsZzN2ZzdWN1VoVlN6Vi1CYy1vOC1IbTNDaEtLeXdlZnBqbjNsalFTcWl1UVpadnctdkhSQUp2ckRpcEpsQl9fUG1BV0kwS2daZlhYWjdsVg?oc=5"
     },
     {
+     "title": "[철강살롱] 희망퇴직과 정년 연장 사이···기로에 선 철강 업계",
+     "source": "스틸데일리",
+     "date": "12.08 05:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95RW91RmFpcDJ1TW9zVUtwczd5eG4tNDRoYjZkMWZjaV94bkkzbnpLSVNncFVmaUhPWEFjbzJrOEJ6NDBmeW1FQ1paZ1ZTazFtbmxpeWlPUURlNlhKc3REWnlURlMwcmI5YWhlSl9oWVjSAXRBVV95cUxNMTIzRXpNT2RNa1BTdmlEU0xiS09CZDB2NnZJeUlPMW94T1FqbGIycnhhZ0U3SWR5MWx1aTRMdjBhRlIxOTFOLU1Tc2xmS0NTQTB2WWJLblpKeUd6dklUVHBXeXhTbWlFT2xpTFRPRnd3cHM4eg?oc=5"
+    },
+    {
      "title": "연말에도 유통업계 ‘악소리’…잇따라 희망퇴직",
      "source": "글로벌이코노믹",
      "date": "12.07 15:35",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPanN5ekwxZWotbEhzQXlNTlQ2c3dWanhOSFo2azRQTEVRTU1jVUhYSnF2Y3VPUEJwY1R1eFZlMW1neURkLUdZUjdGb0xpYlUxajVMczBwWFdOZkVUemQzcGJHWXdDU3NkQkNzcHB2TUVaZkE4NWo0ajJtN2U2SzRIMXpnQmQ?oc=5"
-    },
-    {
-     "title": "은행 희망퇴직 45세엔 월급 2년치…정년까지 13년치 추산",
-     "source": "자본시장뉴스",
-     "date": "12.05 14:10",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zWFpycVJzQWFuMWY1dFJvOERKMGVHRVJ0aDR0OVQ5SGJIOThDZnZkTmRFRTh6SzA5a25UWGxzeWZScDNBU185eG1oWFdZN1lCa2RlSUlEN3lMWnU3Y3AwZGtrY1k5SWM?oc=5"
     },
     {
      "title": "파라마운트·워너 합병 두 달 만에… CNN 장기 근속자 희망퇴직",
@@ -666,8 +666,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-08 10:49",
- "news_updated": "2026-12-08 10:49",
- "bids_updated": "2026-12-08 10:49",
- "updated": "2026-12-08 10:49"
+ "retire_updated": "2026-12-08 11:47",
+ "news_updated": "2026-12-08 11:47",
+ "bids_updated": "2026-12-08 11:47",
+ "updated": "2026-12-08 11:47"
 }
