@@ -569,7 +569,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817592&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다."
+ ],
  "sample": false,
  "retire": [
   {
@@ -630,20 +632,26 @@
   },
   {
    "company": "기타 기업",
-   "count": 31,
+   "count": 32,
    "people": "",
    "latest": {
-    "title": "[단독] 매각 접은 OSB저축은행, 희망퇴직·권고사직 돌입…저연차까지 포함",
-    "source": "블로터",
-    "date": "12.08 10:35",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtQVR1S3RqZmRrUjZPZW9qVG1GVnpsOF9XVDlDTzhoa3NBdmJ4LVlXUlRpXzktNWxleGJMQ0ZXcDFFdzhZdExHTW4wRlBZNzBPSjR4bTlwLUlNWGs1blY4eFdmOWVsNU5z0gFsQVVfeXFMUDJ0REUwYWdsREcySHBlN0p5V0J0anpNVDlNNXNCcEZlcDV6RnNTNnZkTDlaUmFPTTc0MFA0NnU4X1Rhb1NCbll4TGdYc2s2aTg2NTFicEtRZlAwZF9jTndvYmlRajAzcVY1bHJK?oc=5"
+    "title": "‘빚만 1조’ 위기의 대동, 비상 경영 체제… 직원 월급 깎고·희망퇴직·주4일 근무[중기+]",
+    "source": "헤럴드경제",
+    "date": "12.08 14:36",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SRi1LTDNNd2pwdDRsbzB6aDVMUXNlOTNkZjhjNnlwV3JWTzl2dGJTc2NMVVVpUlNPbGQ3T3kweFZndUE0bHhOY2J0akRBc3RvVUVsS05rb2ZRcFVnbjJDSl9fWQ?oc=5"
    },
    "articles": [
     {
-     "title": "(단독)대동그룹 구조조정 시작됐다…대동애그테크, 희망퇴직·무급휴직 추진",
+     "title": "[단독] 매각 접은 OSB저축은행, 희망퇴직·권고사직 돌입…저연차까지 포함",
+     "source": "블로터",
+     "date": "12.08 10:35",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtQVR1S3RqZmRrUjZPZW9qVG1GVnpsOF9XVDlDTzhoa3NBdmJ4LVlXUlRpXzktNWxleGJMQ0ZXcDFFdzhZdExHTW4wRlBZNzBPSjR4bTlwLUlNWGs1blY4eFdmOWVsNU5z0gFsQVVfeXFMUDJ0REUwYWdsREcySHBlN0p5V0J0anpNVDlNNXNCcEZlcDV6RnNTNnZkTDlaUmFPTTc0MFA0NnU4X1Rhb1NCbll4TGdYc2s2aTg2NTFicEtRZlAwZF9jTndvYmlRajAzcVY1bHJK?oc=5"
+    },
+    {
+     "title": "(단독)대동그룹 구조조정 착수…대동애그테크, 희망퇴직·무급휴직 추진",
      "source": "뉴스토마토",
      "date": "12.08 09:56",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ISTNmeC0wbGFsZzN2ZzdWN1VoVlN6Vi1CYy1vOC1IbTNDaEtLeXdlZnBqbjNsalFTcWl1UVpadnctdkhSQUp2ckRpcEpsQl9fUG1BV0kwS2daZlhYWjdsVg?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CeWU2MmlFUkZwVVd5SnVETmxTUmgyTWVSOGFZMnZDY19GVjNQODluVFFLc1FBeTFLYkVGOEVQUGtSODhQMmVDSFNXOGlDV2VPNDNNZy1BTFNZNDlhbzVyUQ?oc=5"
     },
     {
      "title": "[철강살롱] 희망퇴직과 정년 연장 사이···기로에 선 철강 업계",
@@ -662,18 +670,12 @@
      "source": "IT조선",
      "date": "12.05 10:25",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fdlpsbGNJd1Z1cC1ZV2JmSUpaazRMUU1ITGw1RTN4b2NvT1QtT1gtNzM1NjZwVzZ4N1NYenBXYjFXQUluNFBWbEIxV3dxdnRBNU9zSVFmNmQ5T3VQa00zWV9DLXVlWi1nQXZMZ1ZrUjfSAXRBVV95cUxOSUZvdVJ0S2U1MlNBR3VFdUpzUE92N0FCQUNDNGZGbWJHZDN5MVEyUlQtY1lGemVDVW9fYno0WUZNcG1wUGlsNGM0bFc1bkk3MWR0LVh1d3Bvcm1zQjVrbWdBcDlnc3RsQXY4b1oxRHRFbHlGbQ?oc=5"
-    },
-    {
-     "title": "CNN, 15년 이상 근속자 희망퇴직…대규모 감원 신호탄",
-     "source": "شبكة تواصل الإخبارية",
-     "date": "12.05 09:58",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpMnNwQ040eDlBdXRzQ3ROWG5yRVhvQTNNTjEtdTFuOUtROW5nUzlnN1lyR0MweVgwakhHcTEzdGh6aG9pV2NEMDlYTTRjN2NNSFNV?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-08 13:53",
+ "retire_updated": "2026-12-08 14:49",
  "news_updated": "2026-12-08 13:53",
- "bids_updated": "2026-12-08 13:53",
- "updated": "2026-12-08 13:53"
+ "bids_updated": "2026-12-08 14:49",
+ "updated": "2026-12-08 14:49"
 }
