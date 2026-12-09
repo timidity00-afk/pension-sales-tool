@@ -383,7 +383,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817592&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다."
+ ],
  "sample": false,
  "retire": [
   {
@@ -455,7 +457,7 @@
     },
     {
      "title": "'농슬라' 대동, 주주에겐 유상증자·직원에겐 희망퇴직... 김준식 회장은 신주인수권 59% 현금화 검토",
-     "source": "m.insight.co.kr",
+     "source": "인사이트",
      "date": "12.09 11:24",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oMG1XQXRKcHBtSVQxVUdOUnFZN0NyMjg2ZXM2dVNSMmRVNkluQXVEc2lBYTNBb291U19vcVBJYVBZSy1jT2lvZ1Q2YWtRUQ?oc=5"
     },
@@ -480,8 +482,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-10 02:55",
+ "retire_updated": "2026-12-10 03:46",
  "news_updated": "2026-12-10 02:55",
- "bids_updated": "2026-12-10 02:55",
- "updated": "2026-12-10 02:55"
+ "bids_updated": "2026-12-10 03:46",
+ "updated": "2026-12-10 03:46"
 }
