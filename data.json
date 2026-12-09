@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "title": "美 퇴직연금, 가상화폐·사모시장 문턱 낮춘다",
+   "source": "보험매일",
+   "date": "12.10 04:48",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aUmZ4Si01SGx5WG1icThEV3FSZksxZjE1V3ZWTTJXeFo4VXNtNDhPdGVjdmZ3bjk2Q1hwajhHWEVhTTZ3bUg5TmN0eVhVRi02WER1SDY1anpkSkhra3c0Q0Jfa2p1UjRT?oc=5"
+  },
+  {
+   "title": "미국, 퇴직연금 투자 기준 확정…증권사 가상자산 수탁 확대 추진",
+   "source": "블루밍비트",
+   "date": "12.10 03:02",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wbUtSOTZBdDBieTBlNXRwRWtXOVFCdUlZOWVwdkRKNENqVzhkOTVpT0lyTGR5RFJHYlB0OVVXaUpJVTY1NVlTN3VfOHZHb256?oc=5"
+  },
+  {
    "title": "하나금융그룹, '그룹 기금형 퇴직연금 TFT' 출범…신규 시장 선제 대응",
    "source": "livesnews.com",
    "date": "12.10 02:21",
@@ -190,7 +202,7 @@
    "title": "공정위, 퇴직연금 금리 담합 의혹 조사…한국투자증권 등 6곳 현장조사",
    "source": "뉴스포스트",
    "date": "12.09 15:39",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zUFo5RHVuUThDVTJDU25JTzBLakZaNDlYU3dCc1ZzYnRaNWFmemZuZDZuWmVzTzFuRGdUUG1KeVhGaTdHOG1UaXBNQ05fUGFwYU1DbkY4bTJHT0twT1UtNE8wX3hUeDBH?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rUXhDQzVUVHdtc1lwS0pIQml0LUpSMVVEQWF1TG43aDZINU02UzBJdTJpdnlueTJlc211TEFOVUdYbWlmLUNOZ0FWTWFJNUMzUU16RHNBWEpEdl9jbnQ4NHp3dW13NG8yMHc?oc=5"
   },
   {
    "title": "하나금융, 지주·은행·증권 참여 '기금형 퇴직연금 TFT' 출범",
@@ -383,9 +395,7 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817592&bidPbancOrd=000"
   }
  ],
- "notes": [
-  "기사 갱신에 실패해 이전 내용을 보여줍니다."
- ],
+ "notes": [],
  "sample": false,
  "retire": [
   {
@@ -440,15 +450,21 @@
   },
   {
    "company": "기타 기업",
-   "count": 38,
+   "count": 39,
    "people": "",
    "latest": {
-    "title": "[나가라는 말은 하지 않았다 ②] 희망퇴직인데 희망하지 않아도 나가야 하나",
-    "source": "한국뉴스투데이",
-    "date": "12.09 23:29",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zb2s2SlNlWUxkTW9CVEVNajVtOVk2ejNyeElGSDhSZnQ4TkFfWVN4NWJpTEctVG53bFVwSFFaTkw2X25PaFVoNFBtX3lOeHBkdGxycjRZcmFHVGtPWGlQSWFScWQ3TV8yUWJubTlMVTBrcFc0?oc=5"
+    "title": "MS 희망퇴직 대상 6만명…임원 \"1000% 헌신 필요\" 발언 논란",
+    "source": "블록미디어",
+    "date": "12.10 04:10",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xMVo1bUlzemVGLUpuUnZwajdoN2pzTEIwZ0k0N2VJZHZLTlFRZTN2UENmcVhFX1gwQ1dEVG1hZ19zNllHbkhJelpxcU1Lb1h5WGhycDh4WU4?oc=5"
    },
    "articles": [
+    {
+     "title": "[나가라는 말은 하지 않았다 ②] 희망퇴직인데 희망하지 않아도 나가야 하나",
+     "source": "한국뉴스투데이",
+     "date": "12.09 23:29",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zb2s2SlNlWUxkTW9CVEVNajVtOVk2ejNyeElGSDhSZnQ4TkFfWVN4NWJpTEctVG53bFVwSFFaTkw2X25PaFVoNFBtX3lOeHBkdGxycjRZcmFHVGtPWGlQSWFScWQ3TV8yUWJubTlMVTBrcFc0?oc=5"
+    },
     {
      "title": "SK텔레콤 희망퇴직으로 15% 짐 싼다…마케팅·네트워크 일부 통합 추진",
      "source": "https://www.the-today.com/",
@@ -472,18 +488,12 @@
      "source": "서울경제TV",
      "date": "12.08 22:49",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1laUJyTTI0ZDRPbk9uX3F1LS1DUGJhYkp1VTV5cWpwVjd5MWV1R2x6aGRRb0syaGNzWF9KT1Y0RWhoUXhuakt2dE1qN3NjeEdFWF9XOHJZUHJxRjR0ZzJfc25kTjY3NDJtSlJz?oc=5"
-    },
-    {
-     "title": "대동, ‘비상 경영’ 선언…임원 보수 반토막·희망퇴직 단행",
-     "source": "아시아투데이",
-     "date": "12.08 21:45",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wejhYcThBb0lwUGp5N3lPT1V2RjRtNXRkSVVoVHFQVkcyMnVuQ1VvaTFnaUFLZ1Yxa2ZZc3B6d1NkWWd3cTdkRnl0U1A0cTAyR1pjZzh6QzNJbUpxR3Zhb2pwQVFSMHRnNDQwWA?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-10 03:46",
- "news_updated": "2026-12-10 02:55",
- "bids_updated": "2026-12-10 03:46",
- "updated": "2026-12-10 03:46"
+ "retire_updated": "2026-12-10 05:00",
+ "news_updated": "2026-12-10 05:00",
+ "bids_updated": "2026-12-10 05:00",
+ "updated": "2026-12-10 05:00"
 }
