@@ -1,6 +1,24 @@
 {
  "news": [
   {
+   "title": "\"은퇴 뒤 현금만 쌓아두는 5060…연금 주머니 나눠야 버틴다\"",
+   "source": "뉴시스",
+   "date": "12.11 00:05",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFVTJHMkdGU0NtSVhueHhhYkhrTUlMYkxaSWI4WXhaUnZnR1dSc1llM0hIOW5vUnhRUmZiZUFRUTdQR3A2d3JDbHlVQlFHVzk0WmVYekdlQmJzZGMzRTVKU9IBeEFVX3lxTE5nelozZnozRTQ4b1Y3MG9YYkkzV1NiQ2xvY25fVHVSc1VTMjg3Z3NMTDZOemFuR09EU3RXVkVoYVZGVk0tcV9oNEFEanJXbms5a2pONDE2b2ZtMnprUkpHUzdSYmNVVVdqTDdmYTlEYk9UdHp5MUN2SA?oc=5"
+  },
+  {
+   "title": "삼성증권, 2년 연속 퇴직연금 우수사업자 선정",
+   "source": "글로벌뉴스통신GNA",
+   "date": "12.11 00:04",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GM0ktVERrR0JyQzAtdzcwanUwNS1YaE5uYVdoM2F1bFRZdG90MW1tY2tUVXluZzBSTTZoNFNZak9tbVRHamU5TVhad21PQzZnOHZ0cXRRX0tTMjFIc0JVYW5GMzNkdTdOanN4NWc1bVcwSXhp?oc=5"
+  },
+  {
+   "title": "[PB가 들려주는 재테크 이야기]퇴직금, 노후의 든든한 생활비가 되려면",
+   "source": "경상일보",
+   "date": "12.11 00:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KaWo0RTdxNUJ5YnA1dEdHbXlaMHkxTDduYXFnWnE4WHAwVDg2Tm1ILUtMRWlwdjUta0VITzQ4dWtBdUxpa1lYZUhLN2pHMTdadTBINHJnTV9SN05mZW1tc1RnbzlyZG1WYkplWQ?oc=5"
+  },
+  {
    "title": "\"900만원 넣으면 148만원 돌려받는다\"…직장인 몰린 이곳 [연말정산의 고수]",
    "source": "한국경제",
    "date": "12.10 21:57",
@@ -11,6 +29,18 @@
    "source": "경기헤드뉴스",
    "date": "12.10 21:30",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvYXlsTGdSWGh2aUk4cWhkdkxOdVVka1cyaGdzckpuWkVTWWs0Y0dCNlQwSHFQTzBXTG0yTVN0UTBucC1pTktHOEp2aFdESVlRS1lteHBwaTFCZw?oc=5"
+  },
+  {
+   "title": "美 소기업 퇴직연금 이용 31%…아멕스 AI 결제 보호는 출시 전",
+   "source": "토큰포스트",
+   "date": "12.10 20:04",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LOGtNbmJOZHBBMXFNY2x6ZjZXT182eWUxUXJpeVVRM1NTV0NKMkg3cU1vTDV1NHg4d2dfXzBRUE81YnB4aG1sYW94Y0JyQW9DaERSOGM5Y0dDLUJM0gFcQVVfeXFMT0s4a01uYk5kcEExcU1jbHpmNldPXzZ5ZTFRcml5VVEzU1NXQ0oySDdxTW9MNXU0eDh3Z19fMFFQTzVicHhobWxhb3hjQnJBb0NoRFI4YzljR0MtQkw?oc=5"
+  },
+  {
+   "title": "\"앤트로픽 지수 편입 연기하라\"…美 5개주 연금 변동성 경고",
+   "source": "머니투데이",
+   "date": "12.10 18:38",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GMmJ2ci1XNWdsZlF0R2RzUEdKSkVueVhnb2lCMGFtcFV2ZW0xNUJzREMtQURCaEhkU0IzY0Z4ajhkMmVvSjNCYUpLbkxUcE56d180ZVgxVldqZ3Zpc2pXd09zN2ZhUUEt0gFuQVVfeXFMT0prWlVuMVhUNHpBOV94bVlCNVljRGVvX2JUaVMtaGtHLUVud3lTZjIwbHpYM1BuNEhnbFpuRFpzbEFQRlZHLW1IbzNEaTk4UzZMZ21EcWNhTzZmSTc3MXJLSnFvbEFjcDFRbjBfamc?oc=5"
   },
   {
    "title": "기금형 퇴직연금에 힘 싣는 은행계 증권사들…KB·NH·하나 ‘3파전’",
@@ -49,10 +79,16 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55dWlFcTVKQ0FFSzZSTXBITEdoX1BldGlLM042eG5LVHNiTDJ0RThnaWRGNTNfbkkzeUViRTZTUC1sZXEtRTlWcl95TTJEbFpVQWx3V0VlQ2g5OHBVUjNwaDNEcHdTZU13dXd3Tw?oc=5"
   },
   {
-   "title": "국고채 과징금 쇼크 한 달 만에…여의도 또 '발칵'",
-   "source": "KB Think",
-   "date": "12.10 15:34",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45TzZ1YThWM0l3b3JJZ1o3MTN1T29OQXczRGY5WG1WTFBlSTFVMnhVOGFBemdiYXk2Rnd1MlBjUFA2b2JqWlpmM2dMY0wzeE1nRXlOQnMzRVpuYVY0R3BvWDdibFlEdXdFWWNvaldIaGkzQQ?oc=5"
+   "title": "현대모비스 이어 현대차까지…계열사 의존도 87% 현대차증권, '안방 수성' 시험대",
+   "source": "녹색경제신문",
+   "date": "12.10 15:56",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4SHVtYUZVa05TX0Z4SHdyaEcxMlBfT1dBYlVKemcxSERtblkwWnlVbmZkd3ZUUFF0MnJnUFJ1ZkYtZHpQa3Rod0tVTUNTVFIzeVUtSnE4MVRfWDZKNUtOcFVGNU9MV1hU?oc=5"
+  },
+  {
+   "title": "국고채 과징금 쇼크 한 달 만에…여의도 또 '발칵' |",
+   "source": "연합인포맥스",
+   "date": "12.10 15:37",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SR2ZQUjNtMlQxamtJNlJJUU12dktMcGdIZ0x0MTBZbVZrdjU3T1dIaEJ0YmJKdkxBMzBjQmVDdkhzWHp4cERtNXJRd0hxQjBhSk1nMFpXQzhwX2RQOTN3ODM5anpOZ0Q4cFNSbDVEWHNENWg4?oc=5"
   },
   {
    "title": "30조 퇴직연금 ELB 담합 조사…증권사 연말 자금조달 '빨간불'",
@@ -89,6 +125,12 @@
    "source": "센머니",
    "date": "12.10 13:33",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Pd2w5OTVlV0NZa0h0Z2VBSW5zWlp0YVFnaDBTcFJUWWdpdXJDbnRtTTQ3WWlCejItVE16eWRWRlVpTGs2eG4yY1c1S3NzU1QzWVdfRUJQLUVKMW00TVhiOHo0X283RHlEbjluRQ?oc=5"
+  },
+  {
+   "title": "공정위, 증권사 6곳 현장조사…퇴직연금 금리 담합 의혹",
+   "source": "PRESS9",
+   "date": "12.10 13:18",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nSkE0OHNLQmk5RXBMbkFKRWp0ZHVXV1pYckdhRjlVZE1iMHgySTR5dkxHYU8zMnpDUGNJSXdZbWJSUXVSZnVwRFVWLTN2VHozNHZGZWpRNGJPTGFuREI5djZ6eFFEdw?oc=5"
   },
   {
    "title": "박종문 삼성증권 사장, 국고채 담합 과징금에 퇴직연금 조사까지",
@@ -133,6 +175,12 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pR3VIQWRQWHQtWnJHOW45YzRnZEg4b2wwTzRQX214SEEyZHBLcWhWRFc0SDhHZzJidHEzaXhDcUVjVWp0aWRMTExWa2hCN2FyTFkwZ2NZc2NnWjMta2lBU25NQmZtQWdVdkRJc0lYeFBCODdKc3Nn0gF3QVVfeXFMTWlHdUhBZFBYdC1ackc5bjljNGdkSDhvbDBPNFBfbXhIQTJkcEtxaFZEVzRIOEdnMmJ0cTNpeENxRWNVanRpZExMTFZraEI3YXJMWTBnY1lzY2daMy1raUFTbk1CZm1BZ1V2RElzSVh4UEI4N0pzc2c?oc=5"
   },
   {
+   "title": "당신의 연금계좌, 안녕하십니까? 지금 꼭 해야 할 투자 점검ㅣ연금 로드맵 360",
+   "source": "네이버페이 머니스토리",
+   "date": "12.10 10:35",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RTVmd2lrNGFFS0FMZV9fRnBRdlJxYUN1ZFV6ODhHamZjTldYYTRmVWtGS3A0by1ueUtiSlpCeXpNU3dpOHp1aHltdlViRUdqd292eWFfOXRXVFU?oc=5"
+  },
+  {
    "title": "KDB산업은행 해킹에 17개국·지역 IP 동원…퇴직연금 고객 216명 개인정보 유출",
    "source": "제민일보",
    "date": "12.10 10:08",
@@ -143,6 +191,12 @@
    "source": "PRESS9",
    "date": "12.10 10:07",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwWGJuWDFwdU9RQUhSNjJiQ1dkVEwtOGhvMkNYVTBia0VncHQyUDhZMFJkUUJwNjBlVjFSVVlWMHc1UGxicnNfQm5tWHZ5UmVFbkVnS0kzODZ0YkpMSGIxcUdJcVE?oc=5"
+  },
+  {
+   "title": "공정위, 이번엔 증권업계 퇴직연금 담합 의혹 조사 나섰다",
+   "source": "아주경제",
+   "date": "12.10 09:51",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wblFTdWZFTFVybHRRd1czZGxEVnF4SnYzUmRic0NCWWdQMXo0aUlnT0FnUTkySGo3Nk43YU1CbkFkUHNXRU02ajhFMW8zajdfLUV5bmkyb2Rrd9IBWEFVX3lxTE0yQ1MtS3hfZG9BSUhiWUN1bFFEVFhmZ29DWHJrbDRRZUtIYXlORFU2MVp0dGRlT1BGUl83WDVweklQd3pUdWJBVUowWTJCS2U4MkRWYXZiLTc?oc=5"
   },
   {
    "title": "[서유석의 자본시장 코멘터리] 기금형 퇴직연금, 굳이 국민연금이 나설 필요 있나?",
@@ -157,16 +211,16 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1obUpORkMtX3ZJMHMxRkIyMVViUjY2dlN1MHdKUGRtR1NfdEhhQmgxMTlleWUxbzB1eDRSdWF1dlBpbzFkNWo3V1RGaHlWRUJiaWpIeFlWMlJFWlJVSV82TA?oc=5"
   },
   {
+   "title": "기금형 퇴직연금에 베팅한 한화운용…다음 주자는 누구?",
+   "source": "데일리안",
+   "date": "12.10 07:05",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPY2w1Yi04eGM1aEZUMUFhaUtoWC1XMWV5ZGNUSFA3MUZMZzhjcGRxX1RwMktRTDJaaUxlVGF5NzRtaGgwZ2NoSWExdTJfaWVCV3Q0U3JMdXloRVZkMC1PVHpyLUJpWXRPNjFNZHNQMjBUMmtSTzFybkltTzNPaC16NlZKLWY4Z2N0ekJyTS1PZW4za0dQcXBPN2xhNWdlT0phQWtVTmZjaUdERE5QTGRfekZzbE9nYzVtWThlMXl1bjNhTzF3Zjh5Tk54ck5aX0hxcW02WmQyOVMzRENEWk9lbTZ6U18tQ00yc1ZjVlpfUFNRWkVhTGt4N3hTSUV5cU5GcFc1SEVYUVZXcjNCTnNkUXc3VXJ5LVY1ZklUdXBDX2FHQQ?oc=5"
+  },
+  {
    "title": "어쩐지 비슷하더라니‥퇴직연금 수익률 담합 조사",
    "source": "MBC 뉴스",
    "date": "12.10 06:51",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtaEdYZkl3dFVITFpSdl9GWWE5czBWbFJaeWhfU01HUlprSGRfMFAwUHFuMW5LQ3dQcDUwN1FzbW8zZThwVmpBVFRuZE9peEh3QktDMHlUMTU3M3hBNU9iTDJtd0FBdjY2TW1OcS14c25MUm9GeHpxYUxB0gF6QVVfeXFMTU14WW1qWWEzMGxvMGpRN1hPcFVkeV81Szk1Y1pURklHbVgtcDR6VVYyOWwtcHJvbEVMU3NBUE5FS0t5Tm5ZUnI0OEM4VXlHVmhXdjR0ZnpaTXBqZ1NBUmZPZVFZQWVtUjdwNHlrVEhUWGpqVjhaelRkVUE?oc=5"
-  },
-  {
-   "title": "‘AI가 내 노후를 관리한다’ 달라진 연금 운용-인출 전략",
-   "source": "이투데이",
-   "date": "12.10 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aRWpLaUhlWmViRmVYaUVybTcyUGtfV2trM2VqZzMzcUF0cjhKSTZrVWwzZUp1YzNyWjJ0bkJ1S1VySWJhcHVsREFmck9ROXJnREVvNng5d1NFdw?oc=5"
   },
   {
    "title": "[서정희 칼럼] 퇴직연금·홈쇼핑 증설 …산으로 가는 정책들",
@@ -193,22 +247,10 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aUmZ4Si01SGx5WG1icThEV3FSZksxZjE1V3ZWTTJXeFo4VXNtNDhPdGVjdmZ3bjk2Q1hwajhHWEVhTTZ3bUg5TmN0eVhVRi02WER1SDY1anpkSkhra3c0Q0Jfa2p1UjRT?oc=5"
   },
   {
-   "title": "미국, 퇴직연금 투자 기준 확정…증권사 가상자산 수탁 확대 추진",
-   "source": "블루밍비트",
-   "date": "12.10 03:02",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wbUtSOTZBdDBieTBlNXRwRWtXOVFCdUlZOWVwdkRKNENqVzhkOTVpT0lyTGR5RFJHYlB0OVVXaUpJVTY1NVlTN3VfOHZHb256?oc=5"
-  },
-  {
-   "title": "2경 원 규모 미국 퇴직 연금에 가상화폐·사모 신용 문턱 낮아져",
-   "source": "YTN",
-   "date": "12.10 02:17",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wZS0xZnBrbDZEelhvUnFBSmdmQXZOYTQxVjBHeEdNd05lZEtOaEszVURJUm5FYU96eWt6ZWthZXhCbjNPQzVrM3VzS1lRejlLUTgzWU83Y1hmY0ZQdGdrSzF6d1hVbmJUaVFHM0xUZGJZREhYNmc?oc=5"
-  },
-  {
-   "title": "비트코인 약세에도 미국 퇴직연금에 가상화폐 편입 길 열려",
-   "source": "경향게임스",
-   "date": "12.10 01:51",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fXzh1RmlBTWExTlF4c3huaTJfVDVPQWRMX0k4bU1VeEpDQjNrcll2TExzV3lHM00tczlLN1lGMV9VWGpvTDV1SHZaNnV4cDRHdmxzOWYtcnhYN281N29sWnhjX1A0Ymw1SmtmZw?oc=5"
+   "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
+   "source": "연합뉴스",
+   "date": "12.10 01:21",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSTVPUjZYRDIyRG5DcU05NFBrNW5SUXF6VU54QVdmMThIRzN1bkU4b2cwMzFCc2I0QTNHMXM4OWdYTEFyZ3g0SW96MFJ2Zkd2RWsteFZ1cm1kTzTSAWBBVV95cUxPdlZCcW42d3NjaU1VWDdRaURmdlNHX0FlZDFUVHZqRlVZQnE0RXNTVS1nNWhhdU9qSmZzOFNlaGpTVUdXU1FFbW1VTndpZkc0eXB2bGZnSGhCRHVYeDdDV3I?oc=5"
   },
   {
    "title": "직장인 노후자금 수익률 짰나…공정위 '퇴직연금 담합' 증권사 6곳 조사",
@@ -229,6 +271,12 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SMDlPQTFBYkt3Z0lHN0JJd2RleDlNdzRLZmQxTmtZMXNYQnVJSWhQUVVoTHRYSHFfQW0yNHc5emlDRmIzc0l4azEzdWNiZ1E4cEd2VVZn?oc=5"
   },
   {
+   "title": "[자막뉴스] 퇴직연금 맡겼더니 다 3.**%대…공정위 '증권사 담합' 의혹 조사",
+   "source": "SBS 뉴스",
+   "date": "12.09 17:46",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWk2OWdlcE5LQmJOa29ybmtLOWFKZlh6cEV3ZUZCYmZaR2dRdF9sSF9TZWFyMEM4ZDBUODJXMms5THJaYU9rUW9aV1pDTk01VlA2UTJsaGlCN0lrVnowSi1BMDhyMVJIWVdLT2ppN3NHaUw3VkU3Z2ZjX2FWM1dZaTlMRm5iUEtoTGFBMXVza9IBZkFVX3lxTE9sUS1oWFpQQlR6ZFp4N1ZGQXVBRDJTMUR6WG91VV9wenl4U3o2QzhFZm12YkkwS3JCQk9ZTTVNSzJ5eGpDa3hNNHdiVXVheXRFN1Z5SEh1V0xlbTh2ckYySkxjcnRtZw?oc=5"
+  },
+  {
    "title": "기금형 퇴직연금 시장 주도권 경쟁 예고…하나금융, 선제 대응 나서",
    "source": "이코노미톡뉴스",
    "date": "12.09 17:15",
@@ -241,28 +289,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0bW51QXY4WUtzZThzZHhaZ1UtbEpoX0FRZHRZVVgxWkNMRFVVcXdBWUN5cW5EaFFaOHlRTU11Y0l4SURBWkZ4U0hMSGhpT3BISUVsaXFmZXphQnJuS3gtSzhvTGw?oc=5"
   },
   {
-   "title": "노후자금 지키는 ‘원리금 보장형’ 퇴직연금…증권사 수익률 담합 의혹",
-   "source": "조세금융신문",
-   "date": "12.09 16:36",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HNHF0VjRLY29lVDVVOW5jb2d5bmNwOWtmcS01blRpWDZ6ZHNxWm5FaE9kMWNaN1lIT0tBdEhGS1hqSS1tM0FNanFKWDRZM183WGV3Uk1BdjdZQWRpenZuNGVoZw?oc=5"
-  },
-  {
-   "title": "공정위, 퇴직연금 금리 담합 의혹에 증권사 6곳 현장조사",
-   "source": "인베스트조선",
-   "date": "12.09 16:25",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQi1tSmFHNmk2WnhVb19VNEFjd09GQWtrMTVVbzlITTVnTWJQeUhMZE44S0FndlZTTmZqOUQ1MTJsWV9TRlNCdk9KOUxCVG0zV0IzbzBBTE9UcjZ2SzByaEZQaGNJN3lkaTZBSmdSUEtmdE9zUThnZ2stQW4xZkowUnp1VQ?oc=5"
+   "title": "'퇴직연금 수익률 담합 의혹' 증권사 6곳에 공정위 현장조사",
+   "source": "한국일보",
+   "date": "12.09 16:46",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92Z25QcTUzUU16MlpFd3FrYU85YWpURmhZbWhwR2o3S3FVcnBoTnlBeDJ1Zk12akpoUWxwbm9Cb2lQR2RkSmFvR1N5bFFpbjM4c1dmVEFJX3Q5Y1piczJybkdCcGJpTzRTRnBSSFo5SnFaX0HSAXNBVV95cUxPdmduUHE1M1FNejJaRXdxa2FPOWFqVEZoWW1ocEdqN0txVXJwaE55QXgydWZNdmpKaFFscG5vQm9pUEdkZEphb0dTeWxRaW4zOHNXZlRBSV90OWNaYnMycm5HQnBiaU80U0ZwUkhaOUpxWl9B?oc=5"
   },
   {
    "title": "美 퇴직연금에 사모시장 투자 대문이 열렸다",
    "source": "연합인포맥스",
    "date": "12.09 16:24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5saHhfeE1nMDNoZG8yTEhvdzdxZEh0d01XZjZPZEx1N3NrVmRLUDNSU2t5WlRWalhucHBkZm8xU0hrUEo5SGJwT1NQdm5XbXhHZzlwUnNldk1KaXlmVnVvR05nRDdQSVNjRkRLYTJzblo?oc=5"
-  },
-  {
-   "title": "공정위, 한국투자·미래에셋 등 증권사 6곳 현장조사…퇴직연금 수익률 담합 혐의",
-   "source": "뉴스핌",
-   "date": "12.09 15:59",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KNVk4b2NZUXJHYmJrMDlySjZFbnIzVTdMcVdZNUtSVnI3c1FUQ0xsdEhXQ0pXeHZRNWR5TWxSM0I5Q0xGclVmamUtNV9oM2RjdHFrZi1OQUlacE1O?oc=5"
   },
   {
    "title": "“국고채 이어 퇴직연금까지”…공정위, 증권사 6곳 담합 의혹 조사",
@@ -277,22 +313,16 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBQTJXYW0xVkRkNVBSTUpjbGpsWGFFb1B6NEJWZy1rQXpjUEdWdzBwVGVQQUtFb0RiWUFGaE1mcmRtOGZBS2d6ZDJHR09xdkxTbFMyMFRVbndtVHPSAWBBVV95cUxQcVBGQnBCVDF5NWVmYU5lTmZtMGU5UTFLUmpLaGpUcy1zZVZEZ1RURUx1WUhNZVdxNEc5R1NxNnVjUnBPQXhBSWlGVzd4REdkQ29fLTdOOHFHZTcxeG1pMHQ?oc=5"
   },
   {
-   "title": "공정위, 증권사 6곳 현장조사…퇴직연금 금리 담합 혐의",
-   "source": "연합인포맥스",
-   "date": "12.09 15:23",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tc281R1FnODlJQUtLWHRWTWxHSnFGaElhOVp3a3ZIVjk5eHVuYV93SGhkVHF6WDBQYk9IanVxakpmZUgxTUpLbFlnMjRhVnpTVi11dWR6aVpRNjVLTlp2NWdkckpqRDdQaUtZNUgxb1M?oc=5"
-  },
-  {
-   "title": "미래에셋운용 퇴직연금 RA, 출시 1년 반 만에 계약 7600건 넘어",
-   "source": "서울경제TV",
-   "date": "12.09 15:19",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zMXdxUWY2OFg2TVdFNjVFa1lFOHR4QmpVenJ3ay1lODZNRGhhbDNyX0t6WG1GOTJWb3pfSDFobEJVTUUxaGQ1Y1gyajV0eVBrUkJVRWZvaHZPdUdnSTdnWnhYdjk?oc=5"
-  },
-  {
    "title": "하나금융, 그룹 기금형 퇴직연금 TFT 출범…고객 노후 안정 지원",
    "source": "파이낸셜신문",
    "date": "12.09 14:45",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HZzY3cFF2cFplc3ZCM3lmenVOY0JLT0h3QmRWRWkyeGRaSEc2YVc4bnc2QXdfeTdkdkxVdkxuWnRrRjRzNmNFR2plNDlKN1QzQ3kzSV92YThwalJ5QlF6ci1uM3FNUQ?oc=5"
+  },
+  {
+   "title": "하나금융, ’기금형 퇴직연금’ 시장 선점 나서…그룹 TFT 출범",
+   "source": "연합뉴스TV",
+   "date": "12.09 14:13",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TbG9sUzh6ZXlPX3hET3hWMm5IbkI5dFNqRmotLU0tcFIxQ3JQS1J4WUhkcEw2TDd4TDdSX1l6SnRjMU9yeDc5TzIxemxBb0RnRjRSUDk0YXJkS3k5TURUNFMwTEVJRTA?oc=5"
   },
   {
    "title": "손보업계, 퇴직연금 잡아라…만기·증권사 이동에 '이탈 방어' 총력",
@@ -343,22 +373,10 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfREVlb1FraVJKZkZORldsYWhhSzgtOHhhZTFSU3NEcTlrQmNfQmpMOXFMcHNCOTVyRnNCTnBqa0s3SFc4NzVWYUFNQ0hhUQ?oc=5"
   },
   {
-   "title": "하나금융, 기금형 퇴직연금 선점 나서…수탁법인 설립 추진",
-   "source": "연합인포맥스",
-   "date": "12.09 09:48",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04a09ST0F6azlmSVBDQ01mM0FlWWE5cElFdjMycTVYWkVQeXBYZTlvb1pLbkFXZkZCNjdZQnd0UktZTDFpS3hHSDZoRktVemlYWWFfSzliQUNnUU9JMDItbzhPZC1iMTNrcXZUS1h6Q1I?oc=5"
-  },
-  {
    "title": "삼성證, 퇴직연금 적립 증가율 1위…2년 연속 ‘우수’",
    "source": "스트레이트뉴스",
    "date": "12.09 09:47",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uRXgwMFc4RVNjbHhsbktENVhvYzZEekVQQ3F0b0dSUy1HNUYwUW8wS2hyTXpZSklzdmJFX3QxdEM2RFBab2xmWUZMN05JTk9zcGV2ckx2RVdyc3ppSmFMeXdmMS1LMFUxMng0bTdJaTZFNmPSAXdBVV95cUxPVGFXSVk1cFRJU2U0aHpZMUIxUFI2dUZVRlRTQ1pPSDJUT1BIVEVUMlI2bWZVeXRFQ0lGNkZGeGQwbEdVY2YzMjhVeDByS3I4U0M0MS1aVnJBUXh5WFZyZ3ZSdkE0bTc5ZEZjYjh3b0RlN3d0Rm8tVQ?oc=5"
-  },
-  {
-   "title": "하나금융, 기금형 퇴직연금 시장 선점 나서…그룹 TFT 출범",
-   "source": "오피니언뉴스",
-   "date": "12.09 09:40",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54WWZQVDRIUjlQZ0pIVUtqYnNrX0tnVDZKQXlFRWN1VGluUF9iak9aZXZZSlowbGFlZl81NUNnbUowQUswbTB0OXlVb3locGdERVBaUWR2bUg2ZVJVOS1JU200anhWbHBMeGNEblFWYXE0dw?oc=5"
   },
   {
    "title": "“퇴직연금 적립금 25조9000억원”…삼성증권, 2년 연속 우수사업자 선정",
@@ -367,16 +385,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mNGRjdnZyby1QN0FRYW95YW9YZ1dWcFNwVldmUlR0UWdRd1dodVp2LTcxaW04NUFaOTFGcjdZbnJ1eDl4MXgxMjl5NE9iSG9WUGlTeXdRQUNnMlBsUjY2cmJjNU8?oc=5"
   },
   {
-   "title": "하나금융, 기금형 퇴직연금 시장 진출 준비…전담 TFT 출범",
-   "source": "글로벌이코노믹",
-   "date": "12.09 09:24",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzNQUVdvVllWMWYzX3paMnFHQWVmNjBuUWwzZDBZbnF2SGV3clQ2UlZRNFJ5bndIOEQ4U1p6VDdXazhyeU13dkNVWnQ1TkdpQkY5QUJ2ZmZuYTdHWkdyWEM0eXdhUVlFRWR3cGtnT3JQU0hScGdNRWd2eW5FRnlNOENka1g?oc=5"
-  },
-  {
    "title": "하나금융, 그룹 기금형 퇴직연금 TFT 출범…수탁법인 설립",
    "source": "디지털데일리",
    "date": "12.09 08:59",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xMGhmbHNsTExmOVlBM0xzZWlkTDhMR19xNnpnOHppelZDVV9WMUt0bmVEdktJTTJxQm5yZ2ZQZXdtRXBIbVlfTVBIZ3hIS19EYkk4cnRaRDNGbWRwZENqbk5LdVg?oc=5"
+  },
+  {
+   "title": "[심층분석] 하나금융, 기금형 퇴직연금 시장 진출 준비…은행·증권 결합한 연금운용 체계 구축",
+   "source": "뉴스밸류",
+   "date": "12.09 08:20",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JZnJyM1Y2RUxBSFFZNENLQXU4d3lyVWZxRjZ2ZUMtZmwzbXFTS3hqa1hOMFBQckhVVVB0WGlxaUppMHhMNlN4Q25xU2ZBQ2ZhaWJlY0ZhNWZMUTRKM1hsRXVORjdRbnZkTmc?oc=5"
   },
   {
    "title": "美, 퇴직연금 대체자산 투자 장벽 완화…사모펀드 업계 '화색' |",
@@ -385,10 +403,10 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zc2Y5Wl9SNVlQSkdSQ09UZm1Hd0lTTU94NjZpLXk5NkdaR3NnLXJFaThUcGNTcnRSRUxGNGxhM2xmSlBRdUMtd295VXIyczdKeVIzZ041UndCcFpucHc5TndzVGM0RE9zbDZQMG1LS0lPdTdD?oc=5"
   },
   {
-   "title": "트럼프 행정부, 15조달러 퇴직연금 대체투자 확대 규정 확정",
-   "source": "블루밍비트",
-   "date": "12.09 00:11",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtX2cwcFA5Q1ZlbFlUbzA0dlpfQzBZWmd3Sm1RZnVGclpoT3NGeEZwVVhXWS0zYzQ2RmNpc1Nna1lYcEdRVklrYm1jSG5ZYXVZ?oc=5"
+   "title": "손보사 새 성장엔진 ‘퇴직연금’...KB·메리츠 존재감 키웠다",
+   "source": "에너지경제신문",
+   "date": "12.08 16:36",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IalhmQkNiY0pka2oyeFRJNl9xa21EdnFuX2l5VkszQkZzMXFTaUFES3FHRE9DUWd0aVM1VnVwbTVhWnVUcy12Rm00UzBhR29vQkVZNFJGT2tRbEk?oc=5"
   },
   {
    "title": "[게시판] 하나은행-경기도경제과학진흥원, 외국인투자기업 퇴직연금 지원",
@@ -570,8 +588,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-10 23:51",
- "news_updated": "2026-12-10 23:51",
- "bids_updated": "2026-12-10 23:51",
- "updated": "2026-12-10 23:51"
+ "retire_updated": "2026-12-11 01:27",
+ "news_updated": "2026-12-11 01:27",
+ "bids_updated": "2026-12-11 01:27",
+ "updated": "2026-12-11 01:27"
 }
