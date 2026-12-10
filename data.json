@@ -1,6 +1,42 @@
 {
  "news": [
   {
+   "title": "공정위, 증권사 6곳 현장조사…퇴직연금 원리금 보장형 상품 수익률 담합 의혹",
+   "source": "폴리뉴스 Polinews",
+   "date": "12.10 13:44",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56T2hkMnFPa1JIZmlsaDc2dEZsdzFpRU16aXlxUWJuMXpOc19PYm83Q29LZnB5NzQwX3hUbEJRUWVaQ0VyVmxZLVgyeHcxSWxrQXJLR1IzZHhTN2FWRjU4LVEyV3hNYm12b3oxM0d3?oc=5"
+  },
+  {
+   "title": "삼성증권, 퇴직연금 사업자평가에서 우수사업자 선정",
+   "source": "센머니",
+   "date": "12.10 13:33",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Pd2w5OTVlV0NZa0h0Z2VBSW5zWlp0YVFnaDBTcFJUWWdpdXJDbnRtTTQ3WWlCejItVE16eWRWRlVpTGs2eG4yY1c1S3NzU1QzWVdfRUJQLUVKMW00TVhiOHo0X283RHlEbjluRQ?oc=5"
+  },
+  {
+   "title": "공정위, 증권사 6곳 현장조사…퇴직연금 금리 담합 의혹",
+   "source": "PRESS9",
+   "date": "12.10 13:18",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xVjBMUTdQaVE2Q0FKZUcybF9IMjNGejdZb0ZYNUo2VGpYQmcybEdjXzBEWnR0aXVPZFVNOGthd3VMbUNVU3VpTzF3VzU5aEFQRC10ZnJHSlAwenhVT3dud1RGRVc?oc=5"
+  },
+  {
+   "title": "박종문 삼성증권 사장, 국고채 담합 과징금에 퇴직연금 조사까지",
+   "source": "CEO저널",
+   "date": "12.10 13:09",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FeUY2ampXbjg0UzhjaThZOGk0T1BJU21KelZ5cXc3VlpXN1kwVmo4UklDNzcxY1ZUR3hBb3NJVVVCSWhvTm9vbzJiSHhEdGQ5RzBaVGFPZXAyYm1DTUZNR2RNcUw3N1nSAWtBVV95cUxPTi1WQVJLRlhmV2RkVzk3RXU1bDZLenNCTTdrTHktMklZQ0NXVmpKYTJjMF9UTTVkTXNGdW9sWWdRWDVoN0ZuS3NENVpLN3ZnZE1JZzVVUDBab1lGUFlCVzRoT056UEo0T2hISQ?oc=5"
+  },
+  {
+   "title": "2경원 美퇴직연금 가상자산 ‘빗장’ 풀었다",
+   "source": "헤럴드경제",
+   "date": "12.10 12:34",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yajVwZkVuYkxsMlM0OUlBS1RTZ0Y4c1I2c0d0dF8zRWY2YzlKQm9JWGU2ajlJQkRYbURUS1ppbURCblA2c0ZYbFVjWE9sVi1TR0s0VjBB?oc=5"
+  },
+  {
+   "title": "공정위, 6대 증권사 퇴직연금 담합 현장조사…국고채 이어 또",
+   "source": "CEO저널",
+   "date": "12.10 11:35",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GZUlhS0lvbi1vT1hseTd5T3QxcVU0VjZHUGR5dk1QcGZZdnNHN0hRd3lReXNIV2piVzBrb2xsVTNSdTZPT2g5UDNmU0NBSkgxblN2SHBJMlRxXy04SUtleU9YUzZkcTjSAWtBVV95cUxPZFN5dmV3NlUwaDJENmlyZUtod1lPTG5PX0szVGExVFdzTVhjQWgwVlJJVzdzeTVPTzVCb3RNSXZidk1ZS190MW05bmJIZDcxNDBrNVNOalFCUnVoaDZlcXNHQnp3amEza2ozZw?oc=5"
+  },
+  {
    "title": "함영주 하나금융 회장, 기금형 퇴직연금 TFT 출범…수탁법인 추진",
    "source": "CEO저널",
    "date": "12.10 11:18",
@@ -10,7 +46,7 @@
    "title": "공정위, 대형 증권사 6곳 퇴직연금 담합 의혹 현장조사…4곳은 이달 1년물 ELB 연 4.35%",
    "source": "뉴스워커",
    "date": "12.10 11:14",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmTG1NdzE2WnlQTFcxenlRdWNrdUNlajhQUHk4VUNiRWFjNW5IVVlzNnNRY3VaWW9hcDVmREJGb0tLNndUNnlUUVZ0cW9yUWJ4NWx5b3p1NmFRaTdJMUs1WURYd19xZ0k0UjZsZjB5SjHSAXRBVV95cUxPMDdBX2dDekVyaGFyR3BYWXlkNWFPZFo2c2dMUmRXSF9Tbm93b1BYM3o0bGlHdGh1RWtuRzBMZ0hwTTZ0OXZtSjdKbWM1aXNQS3FuZWpicnViVzAwRzdYaWsxaWRvc3N5VjNKX2dMbXo2eVgtOA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wN0FfZ0N6RXJoYXJHcFhZeWQ1YU9kWjZzZ0xSZFdIX1Nub3dvUFgzejRsaUd0aHVFa25HMExnSHBNNnQ5dm1KN0ptYzVpc1BLcW5lamJydWJXMDBHN1hpazFpZG9zc3lWM0pfZ0xtejZ5WC040gF0QVVfeXFMTzA3QV9nQ3pFcmhhckdwWFl5ZDVhT2RaNnNnTFJkV0hfU25vd29QWDN6NGxpR3RodUVrbkcwTGdIcE02dDl2bUo3Sm1jNWlzUEtxbmVqYnJ1YlcwMEc3WGlrMWlkb3NzeVYzSl9nTG16NnlYLTg?oc=5"
   },
   {
    "title": "수익률 꼴찌인데 가입자는 늘었다…퇴직연금 디폴트옵션의 민낯",
@@ -43,12 +79,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wblFTdWZFTFVybHRRd1czZGxEVnF4SnYzUmRic0NCWWdQMXo0aUlnT0FnUTkySGo3Nk43YU1CbkFkUHNXRU02ajhFMW8zajdfLUV5bmkyb2Rrd9IBWEFVX3lxTE0yQ1MtS3hfZG9BSUhiWUN1bFFEVFhmZ29DWHJrbDRRZUtIYXlORFU2MVp0dGRlT1BGUl83WDVweklQd3pUdWJBVUowWTJCS2U4MkRWYXZiLTc?oc=5"
   },
   {
-   "title": "삼성증권, 퇴직연금 사업자평가에서 우수사업자 선정",
-   "source": "투데이코리아",
-   "date": "12.10 09:14",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vcmlMUDdiMmRPb2tEUGM1R2dRQjNxYkREN2hTbFRpYWN4UG1HYUtPSDRSTUZPcGJlVnhYR1kyNzBYQk1MNENPX2xIUHgtaFJEdGMtTHVvVHN2cjNVWmxId2xCTTFzUGF2OEZ4Tm1LWUE?oc=5"
-  },
-  {
    "title": "[심양섭의 정론직격] 코스피 폭락과 근로자의 잃어버린 노후",
    "source": "펜앤마이크",
    "date": "12.10 09:07",
@@ -59,12 +89,6 @@
    "source": "한국금융신문",
    "date": "12.10 08:55",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsR29qWFY5X1p5dGFHaGsyVnBRd0EzSVJuY3NpRHRXRndMd1RWbnpGOW52bVllYl9LX3VlRkFBUmFmZ0pidGdrNW8yeFcwblNqZ3BtNkxhRlVCMy1ad2tOWWw2djBESVF2aGZBTVYxc0FDdDliSzlGTFZXa18?oc=5"
-  },
-  {
-   "title": "‘2경 원’ 美 퇴직연금, 가상화폐·사모펀드 문 열었다",
-   "source": "헤럴드경제",
-   "date": "12.10 07:36",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqQlMxVG1laXNtb1dyNkVzYkFNYWhOY2xBSGROemhWdnd5MEpiOWlVcmwwdmtVdG9pdjFTb1R1UHJJbldodGVITDVITzVHTjdjUTlDa2R3?oc=5"
   },
   {
    "title": "인뱅 3사, 540조 퇴직연금 잡아라 …연금사업 속도",
@@ -157,18 +181,6 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQODFEVjlzMXdNb3JPSXFvVmo0SlZWNVhRY0RFMTNudlBHbjFfNjllb0I2bUxBY0dMdVdESDZkLXIxVndhcGt2X2pNVm1zdXNXUGZ6YUtSMktHeXhYdFNqWUdtNUY0T3B4U1B0NlZua1FXSjBvM2I3aW12cFBleGZ6c2NmTzJDYVlqVEpfSnVpVG9BVXc?oc=5"
   },
   {
-   "title": "[코인 시황] 비트코인, 4만8000달러선 등락…美 퇴직연금 투자 허용에도 경계감 지속",
-   "source": "뉴스핌",
-   "date": "12.09 18:46",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDaWlmMjdDY3piUUFmUExHTkxMYlAxY204dTBZRUswTVFMVWFyQmdBVURMTUlkNlZULVNRbXRTdmY1S0lnTkI5dXBCQ0lRVG1JSk5TT0hwM1plbmR3?oc=5"
-  },
-  {
-   "title": "국고채 이어 퇴직연금도 담합 의혹…공정위, 대형 증권사 6곳 현장조사",
-   "source": "중앙일보",
-   "date": "12.09 18:27",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SMDlPQTFBYkt3Z0lHN0JJd2RleDlNdzRLZmQxTmtZMXNYQnVJSWhQUVVoTHRYSHFfQW0yNHc5emlDRmIzc0l4azEzdWNiZ1E4cEd2VVZn?oc=5"
-  },
-  {
    "title": "공정위, 542조 퇴직연금 수익률 담합 의혹…한국투자·미래에셋·NH투자 등 6개 증권사 현장조사",
    "source": "알파경제",
    "date": "12.09 18:05",
@@ -193,28 +205,22 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDeWRnb3poOEMybWV6YmFFMkFoOU1MWFdiMDJlZGZBOF9YQUdkUnM1aVJjdFB4TFlZMFhtY1Y0enRNYktaeXZraXgxNmNDalpYV1dLV2x2VzJXcGg0bXN0ZE1BMnhYVFBWcHBsY2h3?oc=5"
   },
   {
+   "title": "퇴직연금 수익률 담합 의혹…공정위, 대형 증권사 6곳 현장 조사",
+   "source": "KBS 뉴스",
+   "date": "12.09 17:14",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pay1INlpiVXc1QlRYWnUxeGU2eUY1WlRtdElQS3RCNHM2RWVLSUNGT1VXT1A2WGZFM05nbmxvbktUZGR0VkhCRG0xU1QwSlQzQ1kxTWFpaldyRFk?oc=5"
+  },
+  {
    "title": "삼성증권, 퇴직연금 사업자평가 상위 20%…적립금 25.9조원",
    "source": "매일일보",
    "date": "12.09 17:06",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0bW51QXY4WUtzZThzZHhaZ1UtbEpoX0FRZHRZVVgxWkNMRFVVcXdBWUN5cW5EaFFaOHlRTU11Y0l4SURBWkZ4U0hMSGhpT3BISUVsaXFmZXphQnJuS3gtSzhvTGw?oc=5"
   },
   {
-   "title": "'퇴직연금 수익률 담합 의혹' 증권사 6곳에 공정위 현장조사",
-   "source": "한국일보",
-   "date": "12.09 16:46",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92Z25QcTUzUU16MlpFd3FrYU85YWpURmhZbWhwR2o3S3FVcnBoTnlBeDJ1Zk12akpoUWxwbm9Cb2lQR2RkSmFvR1N5bFFpbjM4c1dmVEFJX3Q5Y1piczJybkdCcGJpTzRTRnBSSFo5SnFaX0HSAXNBVV95cUxPdmduUHE1M1FNejJaRXdxa2FPOWFqVEZoWW1ocEdqN0txVXJwaE55QXgydWZNdmpKaFFscG5vQm9pUEdkZEphb0dTeWxRaW4zOHNXZlRBSV90OWNaYnMycm5HQnBiaU80U0ZwUkhaOUpxWl9B?oc=5"
-  },
-  {
    "title": "삼성증권, 퇴직연금사업자 평가 상위 20% 선정",
    "source": "FETV",
    "date": "12.09 16:44",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iLUZoTV9IeERuTmtEVzA5STM1TjFLZ0xhV3dzTzJsQlhhUUY0Q2ZGbHBOSmdJdGIteFdxWVFrZHNLTkNkTU9mUGl1UXNvbHVnc3pFVndjNzJ3UHFRaUoydGQ5Q1AwZnNC?oc=5"
-  },
-  {
-   "title": "금융권, 대학생 창업 공모전 개최·퇴직연금 사업자평가서 우수사업자 선정·그룹 차원 AX 추진",
-   "source": "여성소비자신문",
-   "date": "12.09 16:44",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wMEtGMi12dGJaXzhvbV9zb2d3MTFpR0k1R3k4ZExWeERvbjJVc1pBdmFDVGtyVkl4a1YwT2hrSzlQNFRTTklqZnlDck1QSDR0ajFCLV9LRmJHWHd6X1J4U3ktdWx3bnc?oc=5"
   },
   {
    "title": "노후자금 지키는 ‘원리금 보장형’ 퇴직연금…증권사 수익률 담합 의혹",
@@ -241,12 +247,6 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5saHhfeE1nMDNoZG8yTEhvdzdxZEh0d01XZjZPZEx1N3NrVmRLUDNSU2t5WlRWalhucHBkZm8xU0hrUEo5SGJwT1NQdm5XbXhHZzlwUnNldk1KaXlmVnVvR05nRDdQSVNjRkRLYTJzblo?oc=5"
   },
   {
-   "title": "삼성증권, 퇴직연금 적립금 증가율 1위…고용부 우수사업자 '연속 선정'",
-   "source": "블로터",
-   "date": "12.09 16:11",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qUDFRWGxVTTdldE5fbVVMZnF3WW1zVDFaWWctU0Q0UnZBVnBEcGdwUzQxbGU2Ny1SZFc1VzBaY1pzVy1XbXowaEhsNFZla040aEpuMzFhaHBlVTFkOHdQUTZvWDN0ZVRX0gFsQVVfeXFMTnYxMlc0S0Y3Q01QN1JrMGNHb2tacjhpQWhBNkVyRWg2QUVlOXFwLUU2VkZJQ09tWXpQRTd1SXo1OEJab3BXRDRaUzhwTjVSazQ4SE4wREpmbXRUOTh4MDZGaklEdTZkSjZJNE9P?oc=5"
-  },
-  {
    "title": "공정위, 한국투자·미래에셋 등 증권사 6곳 현장조사…퇴직연금 수익률 담합 혐의",
    "source": "뉴스핌",
    "date": "12.09 15:59",
@@ -259,40 +259,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1USDZLTkVMYV9yTHNUV0Q5eTlFR3QySGVqM3Qwenk2SERadDBTNlhMLWM5dnMxMW54SU1nUXkxRXpQYzlNSVlqWFI1aC14bXNpRHprb2xIZTIxc3FkdzBkRnFaaXU?oc=5"
   },
   {
-   "title": "하나금융, 기금형 퇴직연금 TF 출범...\"그룹 차원 선제 대응\"",
-   "source": "파이낸셜뉴스",
-   "date": "12.09 15:43",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5odnkyTk5KeHRHTGg3RG95M0NtZlFnZzlKTnlrYUtPbml4VFZGaGduWVluRkdjVnB1R1g0cmEtVVZUZ1RIeWxwemRPR3VkTl9pTk1laGgtZW11QQ?oc=5"
-  },
-  {
-   "title": "공정위, 증권사 6곳 현장조사…퇴직연금 금리 담합 혐의",
-   "source": "연합인포맥스",
-   "date": "12.09 15:23",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tc281R1FnODlJQUtLWHRWTWxHSnFGaElhOVp3a3ZIVjk5eHVuYV93SGhkVHF6WDBQYk9IanVxakpmZUgxTUpLbFlnMjRhVnpTVi11dWR6aVpRNjVLTlp2NWdkckpqRDdQaUtZNUgxb1M?oc=5"
-  },
-  {
    "title": "미래에셋운용 퇴직연금 RA, 출시 1년 반 만에 계약 7600건 넘어",
    "source": "서울경제TV",
    "date": "12.09 15:19",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zMXdxUWY2OFg2TVdFNjVFa1lFOHR4QmpVenJ3ay1lODZNRGhhbDNyX0t6WG1GOTJWb3pfSDFobEJVTUUxaGQ1Y1gyajV0eVBrUkJVRWZvaHZPdUdnSTdnWnhYdjk?oc=5"
   },
   {
-   "title": "하나금융, 기금형 퇴직연금 TFT 출범…관계사 역량 결집",
-   "source": "중소기업신문",
+   "title": "하나금융, 그룹 기금형 퇴직연금 TFT 출범…고객 노후 안정 지원",
+   "source": "파이낸셜신문",
    "date": "12.09 14:45",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tRWduYnlsUFFzelZ6YWFjSjhGbUFhcUNkdGZKbV9ET2NUdC1nVzJjVjFHZmwyakFRZWExUFJ0MFpUNVhxWTZOREhnSnZicjhoRFhzalVpcUdWOW5xaWI4Y1F5eEtoNjNFdVl2QmVB?oc=5"
-  },
-  {
-   "title": "삼성증권, 고용부 퇴직연금 평가 2년 연속 우수사업자 선정",
-   "source": "뉴시스",
-   "date": "12.09 14:45",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xWnpRTmFhUWYxOE1xbTFzUnNaMjdoZGMtemdwTEJ0OE9mZEFLdTZpbVctb1RpWW5tN3dwWnJka3hGbDd3TWY2aDRhWVZmX2hjWVpzdVdKcnUtaGViV0NSQdIBeEFVX3lxTE1yS3NobWV5WVk2T0NNYTFDVzAxZGZhWERiYTFmN0MxNTBUZ1RUYjZVV1RjeE1mUGlVX1Fld3NOeW5iRkxPVDRDa3JhblczMnNvOTlBaUhubVhtWl9KaGxuTmdBRWstNDV5Vk9JRF8wZDdPZDMzckZTMQ?oc=5"
-  },
-  {
-   "title": "하나금융, ’기금형 퇴직연금’ 시장 선점 나서…그룹 TFT 출범",
-   "source": "연합뉴스TV",
-   "date": "12.09 14:13",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TbG9sUzh6ZXlPX3hET3hWMm5IbkI5dFNqRmotLU0tcFIxQ3JQS1J4WUhkcEw2TDd4TDdSX1l6SnRjMU9yeDc5TzIxemxBb0RnRjRSUDk0YXJkS3k5TURUNFMwTEVJRTA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Va2hfZVRiaGlBSEF6clhTd0dFT1RuWHhYYXdtcDlsOEFSWi1zME9FSVFtQTBVdFpXYjk2WVdvb1Jma0IycWs4RU81ZTIzR1lodmR0TUFDXzliRDFNWXl5dGY3WV9DcEJ4a05v?oc=5"
   },
   {
    "title": "손보업계, 퇴직연금 잡아라…만기·증권사 이동에 '이탈 방어' 총력",
@@ -343,16 +319,34 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfREVlb1FraVJKZkZORldsYWhhSzgtOHhhZTFSU3NEcTlrQmNfQmpMOXFMcHNCOTVyRnNCTnBqa0s3SFc4NzVWYUFNQ0hhUQ?oc=5"
   },
   {
+   "title": "하나금융, 기금형 퇴직연금 선점 나서…수탁법인 설립 추진",
+   "source": "연합인포맥스",
+   "date": "12.09 09:48",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04a09ST0F6azlmSVBDQ01mM0FlWWE5cElFdjMycTVYWkVQeXBYZTlvb1pLbkFXZkZCNjdZQnd0UktZTDFpS3hHSDZoRktVemlYWWFfSzliQUNnUU9JMDItbzhPZC1iMTNrcXZUS1h6Q1I?oc=5"
+  },
+  {
    "title": "삼성證, 퇴직연금 적립 증가율 1위…2년 연속 ‘우수’",
    "source": "스트레이트뉴스",
    "date": "12.09 09:47",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uRXgwMFc4RVNjbHhsbktENVhvYzZEekVQQ3F0b0dSUy1HNUYwUW8wS2hyTXpZSklzdmJFX3QxdEM2RFBab2xmWUZMN05JTk9zcGV2ckx2RVdyc3ppSmFMeXdmMS1LMFUxMng0bTdJaTZFNmPSAXdBVV95cUxPVGFXSVk1cFRJU2U0aHpZMUIxUFI2dUZVRlRTQ1pPSDJUT1BIVEVUMlI2bWZVeXRFQ0lGNkZGeGQwbEdVY2YzMjhVeDByS3I4U0M0MS1aVnJBUXh5WFZyZ3ZSdkE0bTc5ZEZjYjh3b0RlN3d0Rm8tVQ?oc=5"
   },
   {
+   "title": "하나금융, 기금형 퇴직연금 시장 선점 나서…그룹 TFT 출범",
+   "source": "오피니언뉴스",
+   "date": "12.09 09:40",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54WWZQVDRIUjlQZ0pIVUtqYnNrX0tnVDZKQXlFRWN1VGluUF9iak9aZXZZSlowbGFlZl81NUNnbUowQUswbTB0OXlVb3locGdERVBaUWR2bUg2ZVJVOS1JU200anhWbHBMeGNEblFWYXE0dw?oc=5"
+  },
+  {
    "title": "“퇴직연금 적립금 25조9000억원”…삼성증권, 2년 연속 우수사업자 선정",
    "source": "디지털데일리",
    "date": "12.09 09:26",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mNGRjdnZyby1QN0FRYW95YW9YZ1dWcFNwVldmUlR0UWdRd1dodVp2LTcxaW04NUFaOTFGcjdZbnJ1eDl4MXgxMjl5NE9iSG9WUGlTeXdRQUNnMlBsUjY2cmJjNU8?oc=5"
+  },
+  {
+   "title": "하나금융, 그룹 기금형 퇴직연금 TFT 출범…수탁법인 설립",
+   "source": "디지털데일리",
+   "date": "12.09 08:59",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xMGhmbHNsTExmOVlBM0xzZWlkTDhMR19xNnpnOHppelZDVV9WMUt0bmVEdktJTTJxQm5yZ2ZQZXdtRXBIbVlfTVBIZ3hIS19EYkk4cnRaRDNGbWRwZENqbk5LdVg?oc=5"
   },
   {
    "title": "美, 퇴직연금 대체자산 투자 장벽 완화…사모펀드 업계 '화색' |",
@@ -430,7 +424,7 @@
  "retire": [
   {
    "company": "롯데",
-   "count": 3,
+   "count": 4,
    "people": "",
    "latest": {
     "title": "제로음료마저 성장 둔화…롯데칠성·코카콜라 잇단 희망퇴직",
@@ -444,6 +438,12 @@
      "source": "이코노미톡뉴스",
      "date": "12.07 15:53",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFM3Q2eGhSQXdEVF81M0xrWjZRUDAwazZWQ1NiMTJoa1BXd1RoVHRyejN5Rkpzc05NN1JfcVZDWm0wM0ZQdVMwSmVrM2sxaE0yY0hEVVV5dVVBdlJKdjN0UUJpTFhDUE05Y2Y4VU9R?oc=5"
+    },
+    {
+     "title": "“희망퇴직·이자 부담에 백화점 급브레이크…홈플러스 67곳 셧다운에도 못 웃는 롯데쇼핑”",
+     "source": "뉴스퀘스트",
+     "date": "12.07 10:52",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oRjlpa1V4NjhXTGEySnV2YjRPd2xOZUpZbnVFcUIxNXdRb2g3UGU2UUoxZ0JvZ2RZdU5ZMkpWRUVzWDM4UG50NzJkazdkeGpYM3FZVkdINzZ2VURPaGRJdHo0VTFOZ29JcHZFT0VDYw?oc=5"
     },
     {
      "title": "[단독] \"조직 재정비 통한 효율화 제고\"...롯데손보, 희망퇴직 등 인력감축 추진",
@@ -486,15 +486,27 @@
   },
   {
    "company": "기타 기업",
-   "count": 39,
+   "count": 41,
    "people": "",
    "latest": {
-    "title": "MS 희망퇴직 대상 6만명…임원 \"1000% 헌신 필요\" 발언 논란",
-    "source": "블록미디어",
-    "date": "12.10 04:10",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xMVo1bUlzemVGLUpuUnZwajdoN2pzTEIwZ0k0N2VJZHZLTlFRZTN2UENmcVhFX1gwQ1dEVG1hZ19zNllHbkhJelpxcU1Lb1h5WGhycDh4WU4?oc=5"
+    "title": "김희선 팀장 사무관 내정, 김우현 의회사무과장 명예퇴직",
+    "source": "옥천신문",
+    "date": "12.10 13:42",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zM0NtNGJXSll4NjVfNHV5Rk5zVGNQcEo5ZWRiY2p4ajhKQkM1NGZQWkpSc2YwZnBOSG9IN29UV2NSNXE5NXFkQ3dYdTc3Z3BrelBieUkxZC1vU29Pb2ctYmptTm0wUWNBT1E?oc=5"
    },
    "articles": [
+    {
+     "title": "폭스바겐, 희망퇴직자에 최대 5만 유로 추가 지급…인력 구조조정 가속",
+     "source": "헬로티",
+     "date": "12.10 12:22",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KcnpCRldlZzhUbUp1V25GX05SdFNkbjRoWGFKV0padllZVzI0WXFwTzk5VTE4dDgtUGtLWVRBVndGcHduaHBMelRnMWpKR2ZVSGVaX1dqNVdUT0VZQlNN?oc=5"
+    },
+    {
+     "title": "MS 희망퇴직 대상 6만명…임원 \"1000% 헌신 필요\" 발언 논란",
+     "source": "블록미디어",
+     "date": "12.10 04:10",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xMVo1bUlzemVGLUpuUnZwajdoN2pzTEIwZ0k0N2VJZHZLTlFRZTN2UENmcVhFX1gwQ1dEVG1hZ19zNllHbkhJelpxcU1Lb1h5WGhycDh4WU4?oc=5"
+    },
     {
      "title": "[나가라는 말은 하지 않았다 ②] 희망퇴직인데 희망하지 않아도 나가야 하나",
      "source": "한국뉴스투데이",
@@ -512,24 +524,12 @@
      "source": "인사이트",
      "date": "12.09 11:24",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oMG1XQXRKcHBtSVQxVUdOUnFZN0NyMjg2ZXM2dVNSMmRVNkluQXVEc2lBYTNBb291U19vcVBJYVBZSy1jT2lvZ1Q2YWtRUQ?oc=5"
-    },
-    {
-     "title": "희망퇴직의 일상화···3040 금융맨의 딜레마",
-     "source": "뉴스웨이",
-     "date": "12.09 07:15",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhSjNFaUpZUF9ucF9JeGhHRnJlT1ZaZ0dxWlpDWW1vYkx0eW9VOUdCQ0E1azNvbmFOM0dsRWZjc1RFOE84Q0xvczNIUDQ5WVNRa0xIQ2N1Z2hib19mQzl1QWtsak5ZMHByYlE?oc=5"
-    },
-    {
-     "title": "대동, 비상경영 체제 돌입…희망퇴직·자산 매각 추진",
-     "source": "서울경제TV",
-     "date": "12.08 22:49",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1laUJyTTI0ZDRPbk9uX3F1LS1DUGJhYkp1VTV5cWpwVjd5MWV1R2x6aGRRb0syaGNzWF9KT1Y0RWhoUXhuakt2dE1qN3NjeEdFWF9XOHJZUHJxRjR0ZzJfc25kTjY3NDJtSlJz?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-10 12:10",
- "news_updated": "2026-12-10 12:10",
- "bids_updated": "2026-12-10 12:10",
- "updated": "2026-12-10 12:10"
+ "retire_updated": "2026-12-10 14:11",
+ "news_updated": "2026-12-10 14:11",
+ "bids_updated": "2026-12-10 14:11",
+ "updated": "2026-12-10 14:11"
 }
