@@ -1,10 +1,40 @@
 {
  "news": [
   {
-   "title": "[더밸류 브리핑] 오늘의 증권사 소식...KB증권· 대신증권",
-   "source": "더밸류뉴스",
+   "title": "[인사이트] 퇴직연금, 적립에서 운용으로…현대차그룹과 미래에셋증권이 보여준 변화",
+   "source": "데일리팝",
+   "date": "12.11 18:34",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0d0VXRGZpampTdkZTSEhZblU4Z1RxZ3VFVmNvRkxmeXBBTGZSMEd5d2hUeDRMY1Bza2UwMFBjUFAxZm1DMUVMZDJQZ05Vc1JrTDNjb1E4T1ZiT255aU9wd2RNMlVMUjJT?oc=5"
+  },
+  {
+   "title": "우리은행, 퇴직연금 전산 개편 한 달…오류 조치 완료에도 현장 혼선",
+   "source": "뉴스저널리즘",
+   "date": "12.11 18:09",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3aVBOU210NFRnX0twTG9LVWI1eHpoRXF1VE80aGlZTkFWOUhtSnA5WC1haEtDQ3BsTFdmS1huNXYtamlDclBWdFlKSktENXFaSXRUMjc4aGVsNnh6YUx6Z3hTblpYYk9MU1hV?oc=5"
+  },
+  {
+   "title": "미래에셋, 현대차그룹 퇴직연금 꿰찼다…임직원 선택도 '1위'",
+   "source": "뉴스1",
+   "date": "12.11 17:39",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mdXNKU09CNVI3M2FITkFVSHJwN1BsVS1tWWlYMHR0Ui1nMDNoakpNaUhOWHFRV0xsdl9NRzJTd1lvdHc1WDRqNllTbmlLMS1Fc0xaQ0VSRVhySjdYLXZv?oc=5"
+  },
+  {
+   "title": "농협은행, 퇴직연금 ETF 당일 매매서비스 도입…신속한 연금 자산관리 지원",
+   "source": "비즈월드",
+   "date": "12.11 17:35",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HdDI1cHpuNEpxQzktXzYxSHNyMVBwTnYwaFQ1aU13a25ibzZKVWJMbkcyMTZOcE9jbHk1TEFFNVNmb0N0RlVWckxpZ21ZWnVJWnJQWm84ZlVLcUlodUFrRWJRb21FbVkwbTE4?oc=5"
+  },
+  {
+   "title": "적립금 100억이면 연 500만원 절감··· KB증권, 퇴직연금 수수료 인하",
+   "source": "그린포스트코리아",
    "date": "12.11 17:10",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yWkJ1Z0JiMEs4elhYQnZEeDR6Wmw5RDFjTnFTUVJqUHZva0l3cjJMamtVYTI1bkVrSFZTRzFXZG5CMjRyUzlRTUhhcWlqZ3hxbWpMTA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZN2trWkRpWFZnQ2dCRnlZVUZ6Z0tGWlZhbV9Rc0phbWlIU0pINEU2SlY1UFF6ZzdZSTQ5RXVQYVREbl9kdXE2Q1BySWk4SE5XNlJZemdYV0ZadTBrTWtKMHlXS3c4a2dVZTZaVm5PZ25teTR6OEhYOGNB0gF6QVVfeXFMTlk3a2taRGlYVmdDZ0JGeVlVRnpnS0ZaVmFtX1FzSmFtaUhTSkg0RTZKVjVQUXpnN1lJNDlFdVBhVERuX2R1cTZDUHJJaThITlc2Ull6Z1hXRlp1MGtNa0oweVdLdzhrZ1VlNlpWbk9nbm15NHo4SFg4Y0E?oc=5"
+  },
+  {
+   "title": "KB증권, 퇴직연금 DC형 수수료 인하…장기고객 할인 확대",
+   "source": "www.fetv.co.kr",
+   "date": "12.11 17:05",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRWEpfdm9fVjF0bUxXWnRXWWpfSkU4YW1FNUUzT3I5SnF0T1BWQlI0VXE5eFZJRG9acU1WbGF2QUN3YldHb3NjU1BrUHpNcThucVlueFVReC1FS0ZfY2FWbklqd2s5ZHJJ?oc=5"
   },
   {
    "title": "NH농협은행, 퇴직연금 ETF 당일매매 도입…새 자금 정기예금·펀드 즉시 투자 가능",
@@ -34,7 +64,7 @@
    "title": "연말 ‘퇴직연금 대전’ 앞두고 흔들린 전산망…우리은행, 시스템 개편 직후 잇단 오류로 진통",
    "source": "뉴스로드",
    "date": "12.11 16:22",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hNURhd250YW5JdUx3aE1MTi1SZENIeDVOaThEZmRkWWhYVk5Gd1V6VTdYaTc3M0h0a2pXWWw3bnRFMGtDMEJ2Ykp1X1M5VF9Fejd5NU8tRjVCVlREa2l0c0FiZ3NaRXlyNXEwYtIBb0FVX3lxTE9JUklpblJ1czB5cVFnc2RhUnJIdjNGUjdqOGxWYzVWUk9HYzNQbGl0VzhzaHpmTDFudTlFNFYwQzNGR3d5NnB0d19tbGV4LXc4WG1ic25ueFFWSFRaSHlubWs5RXYtdVJQelItQ0NNSQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ES01wNnptdG1wT2JhOFZvQzU0UUpmcG9vSnZBZENsNWRibHVxREhHQzA0UDVlOWJzcWRFYmlMUVVkNEpvc0h6WHRSUy1acXFXRm93REV3WXlYS2Fwclg2N1JZWmsyRGpPY0xJ0gFvQVVfeXFMT0lSSWluUnVzMHlxUWdzZGFSckh2M0ZSN2o4bFZjNVZST0djM1BsaXRXOHNoemZMMW51OUU0VjBDM0ZHd3k2cHR3X21sZXgtdzhYbWJzbm54UVZIVFpIeW5tazlFdi11UlB6Ui1DQ01J?oc=5"
   },
   {
    "title": "퇴직연금 운영비 부담 던다…KB증권, 수수료 체계 손질",
@@ -49,18 +79,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wVDhGRTBQYk1FS0NvckZlS0NwLWg1Mk1DMG5PdndZZ0NRS1FvbjVOVWRFSnJmRlNJZkhOd0dsaS1pVVcwOWY3ZVZsYXp4blg5bno5UnAzblRqZVRsa2owcGJWeDY2d3c5?oc=5"
   },
   {
-   "title": "NH농협은행, 퇴직연금 ETF 당일매매 서비스 도입",
-   "source": "BBS",
-   "date": "12.11 15:54",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LbnJ1YjdSeGFlZHpNYVJXMm14UXA0c0pOQW1QXzZfdWZQX3ZHS3NycjVWQ2RuRTFUMUZqa1QwMTB4U3hGcWRmYnZPcndqdklPSGxnMGpCNkhYdk5hd3ZienB5ODVQNlJmRTFj?oc=5"
-  },
-  {
-   "title": "KB증권, DC형 퇴직연금 수수료 인하…장기 고객 할인 확대",
-   "source": "주간한국",
-   "date": "12.11 15:14",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dFBpR01GclQtbER1Q3ZObHhKWWktSVAtNmFtUTNaeFlOa3JHVXBNVHdkSU8xbEN2MllTMGFhWTFRVjZabnNJazZZNnl0dGZXRkgzZXdvZldVVl94eXU1cmJIRGluMHNsaERNbVEzRGvSAXRBVV95cUxNMjBLa2EtMmlEck5VT3VtWnhZeWVHWjhCMFJwOTE5Z29YUmprU1dQRkdDMEZoWjRTbFJQQkgwODJZVnVnaWNjRC13UlRLMUFmZTFvclNFMkV6QV9qSVpVRW5lSXZLMlp2RHRRUWV6Y3J3dTk5Qw?oc=5"
-  },
-  {
    "title": "15조 달러 퇴직연금 문 열렸다…가상자산 편입이 바꾸는 미국 금융[엠블록레터]",
    "source": "매일경제 마켓",
    "date": "12.11 15:09",
@@ -73,16 +91,16 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQdTVPdEpNUFZUS0dCSEMzeXlNUWxjbGg2VmQzSm5jMmNoUEYxT29zb3g1YXA0eks5VGZFbXJnN0czTXdDSmJEeW5jbFNNMm5TbW1KYTFpWW1Db3RMZjFVVU9iNTdlcnpTSGtIX2FRcUNRS2d2U3BISDZmdw?oc=5"
   },
   {
+   "title": "농협은행, 퇴직연금 ETF 당일매매 도입",
+   "source": "디지털데일리",
+   "date": "12.11 15:05",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tN2l3Z3BDckc5dFVYWkdFbUZObVA1dkFZOW1fZzBBS1Z2VVd2cEFSUkVJX19weXlvM2lmYVZVcVhVOEtQRV9JWWhFOGJxd2ZFZDNpcVFZNzB4ZXViNTVGSVBKRHA?oc=5"
+  },
+  {
    "title": "대형사 선점한 퇴직연금 시장···중소형 증권사 생존법은",
    "source": "뉴스웨이",
    "date": "12.11 15:01",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdndFV1BxYzI0b094RWpHNF94ZWdyWVBkZEl2QmlhbVpVSW1Tel95YmRwd3hMcm9DZEVGVU5vWDJRMWUtQ050NTF2dXVmMmlyajMtTjhFWFJRNTRaZl9wUW5HNXdFdUFGanc?oc=5"
-  },
-  {
-   "title": "KB증권, 직장인의 노후 준비 돕는 퇴직연금…기업 운영 부담 낮춘다",
-   "source": "이코노미사이언스",
-   "date": "12.11 14:57",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xdmtkcnVlTGh1a2VxNFNnTjF6LTJXUXdxdHlPXy0tS1BPQzJlZGRvUEJsZUtJS3QzektGaVNhYmEtb0RjSnZsOThMWnhfUDBfazQ1RjEtMXJNc2JDaWVlem1rMnJwUG9Cams2ZkZ0dw?oc=5"
   },
   {
    "title": "국민연금, 퇴직연금까지 맡아도 되나…수익률 뒤에 가려진 책임",
@@ -91,16 +109,16 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QSkkwTzdYT2lWdldoczVVVHFGcDBRbnYyYnk5MjFma2d3QUVndG5wS2lRdFBLRmJyekZqUFRjSkc3NTltWDhFemVnNDdkY2VyYnhoOHFPWndnZmhQXzU3SWtiN09LTXlwa0I4WVRzRi1EOWo4THhnTG9KRHA?oc=5"
   },
   {
-   "title": "KB증권, 퇴직연금 수수료 낮춘다…청년일자리 강소기업 50% 할인",
-   "source": "비즈월드",
-   "date": "12.11 14:51",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55djhQQjdLRVE1WTlaNDNWQndyRW5uTVU1bXV6R2V5MUhWWEFoRmRrQUQ2a09RU1A4QlJvRnJjZFNWekh3VnFZQTFEUDZsbzFCbXpYWkREV3pRRDhXUEpSb2VTSUFVTVB6ZHZV?oc=5"
+   "title": "퇴직연금 수수료 인하 경쟁! 은행의 생존 전략은?",
+   "source": "SBS Biz",
+   "date": "12.11 14:48",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43NFh5c2NDRnV5dHluVDF5MTZZM3ZNNWNrTWN3VTg4YW14ZEJzRUxiZy1VLWZfaENKeUtJNGwyd0R0Z3ZlMWhhSTY2TWVwYVNwUU1B0gFYQVVfeXFMUEYyU2dEdVNQbW1Dd2tGWjAya1FfeUpIckVHdnlYVkJlTU1nLUhPbXVnUl9kTERXNURXZjJYalZuOVZWQUNDRzY4N0JpVWdvTldqY09RMU95Yg?oc=5"
   },
   {
    "title": "NH농협은행, 퇴직연금 ETF 당일매매 시행 … 상품 300종으로 확대",
    "source": "뉴데일리 경제",
    "date": "12.11 14:38",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nRWVheW15M3R2RWlrUHczYm44MGstN0c4NDIxcFY1SkF1a3RLU3FTYnFqV0RFVW9jX2lvY0xDRkEzSFgxc0JJSTg2MnlVWVZkclctX0M2WGJ1TzNZR2QzTmhFZWszVE9tOEpkbEFyYUdRU05NY2dMdzFhNNIBgAFBVV95cUxPRVdfUjZzczZZeFVDdmhzR0xTMzhBVndJMVpmdy00U0RRY3g4SnZxLUpOUjhnQzEzc0VZWnZwZm5Lc2h2SWxmaUVEWGloWlhiblUtd1JBV2hSc3FvMUp6N2ttRnJwcjFkd0ZmekV5QnlsOVVuU2c1cEF2QjVLUGVKNA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRVdfUjZzczZZeFVDdmhzR0xTMzhBVndJMVpmdy00U0RRY3g4SnZxLUpOUjhnQzEzc0VZWnZwZm5Lc2h2SWxmaUVEWGloWlhiblUtd1JBV2hSc3FvMUp6N2ttRnJwcjFkd0ZmekV5QnlsOVVuU2c1cEF2QjVLUGVKNNIBgAFBVV95cUxPRVdfUjZzczZZeFVDdmhzR0xTMzhBVndJMVpmdy00U0RRY3g4SnZxLUpOUjhnQzEzc0VZWnZwZm5Lc2h2SWxmaUVEWGloWlhiblUtd1JBV2hSc3FvMUp6N2ttRnJwcjFkd0ZmekV5QnlsOVVuU2c1cEF2QjVLUGVKNA?oc=5"
   },
   {
    "title": "퇴직연금 수익률 담합 의혹 증권사 사흘째 조사…강화된 과징금 첫 사건 되나",
@@ -145,22 +163,22 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sb05JUVJ4eDR2ZGM5UjJrNEp3cXdsWFcydW50MERQcWNzOVk5cTRuMVFudDYzQy1pSUxVdzZVdnhiWnJ0VEFlaWtMYV9OUDJiTG1WdGNHQ0hPUjVqdjBuTA?oc=5"
   },
   {
-   "title": "[금융상식 바로 알기]퇴직연금 실물이전…사업자 변경 전 확인사항은?",
+   "title": "NH농협은행, 퇴직연금 ETF 당일 매매 서비스 도입…연말까지 300종 확대",
+   "source": "전자신문",
+   "date": "12.11 13:17",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CVUVrQ2RwNU5IR0FPTUlBV1ZEalduTG9UbUlPS3c5cVdKaW1vVnh2cDg4WnhfZ1FUekpjcDk3UkxtZlhFT2ZMbmNFYXVBQQ?oc=5"
+  },
+  {
+   "title": "[돈되는금융상식] 2% 수익률 깰 퇴직연금 '갈아타기'",
    "source": "경제타임스",
    "date": "12.11 11:27",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ObTFrYnNiRHJmT1k3NEdsYWVFSm90aG51eHJPT2NkYWhrOWhfeGF1MmlLNDNYVC1oNEx6ODJmNDNwc3hrQlk1eWR2TkJBeTkzNC1N?oc=5"
   },
   {
-   "title": "NH농협은행, 퇴직연금 ETF 매도 당일 재투자 가능…연말까지 300종 확대",
-   "source": "소셜밸류",
-   "date": "12.11 11:22",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQNE9qTW9aZW5qWjBHb0VUVXVJYmpTRDY4ejMtV1lYVkNZOUcydzdtN1ZYcHVxU1pNZDhTajdmZ2otd3NkankyejFQTTF5QzF1dWE0dEpVSllSTVM4MkxEU0lzNNIBbEFVX3lxTE5fb0VXeHpqU0cxYjJ5djd2RWxYQVNXemRJLWRuSUtqVWhDVDktWnUyaFhJV1lYOXBtYkY5UndHdFRrZG1qaEtPUG9WZmJvZUE0WXNrd0lXSHhzT2JObDhlWkJaOXVPTWFCZDdPUw?oc=5"
-  },
-  {
-   "title": "NH농협은행, 퇴직연금 ETF 매도 당일 재투자 가능…거래 편의성 강화",
-   "source": "팝콘뉴스",
-   "date": "12.11 11:11",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yVkJWQUMtdWliUms1THo2TFBIWTJuaER4V2hsT09uSTR1WFBEcmQyS3NoLTZMSjJ3NlowXzkzRnR4cUhVS1c0TFBETTEybVRBRmJJZFNaaFZDNFNsRmRNcmZ0eTR4aXZtTnZ4WWV3UdIBckFVX3lxTFBCQ0VzdnFXOUNqM1kwV1N3Sk9mQk5MR2YwOGFLMG9ocmFyNEp4eHlYMm1uR2ZkVC1HOHVkemR3bmNwTzItVEVDdmluUjFEUHRkNnJLUWRweXN6dmVTVVROOXYxNmxYQmw5SVNvV2ZuZ3d2QQ?oc=5"
+   "title": "퇴직연금 연말 쟁탈전 가열…하나·기업銀도 수수료 낮춘다",
+   "source": "SBS Biz",
+   "date": "12.11 11:24",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YaGVHbjBsRy1IUmMzbUpPWmdQVGh1Sjl2VmFRU1VtQVBxVlFXT09uVVJVbGJDeVlDaE9LVzJuNTlwYXg2RS1GM1NZS2JzZ3V5d2Y40gFYQVVfeXFMT1FzQlo1c0luTklJUkpzOGs3a1JCMVFJZ1lXSDJfT2VFcGtfMHYyMi1UU2tMbThlRFJOSDhGVDAtVWVhcENUNC1PRGxEUE1ORUlRSVFwYzVFTQ?oc=5"
   },
   {
    "title": "‘증권사처럼 바로 거래’… 농협은행, 퇴직연금 ETF 당일매매 도입",
@@ -184,13 +202,19 @@
    "title": "KB증권, 퇴직연금 수수료 개편...수수료율 내리고 할인 혜택 늘려",
    "source": "논객닷컴",
    "date": "12.11 10:37",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0dWtmTGJ2SFN1bDBTTVAzcVdiSDVnMWRHWGROejhFUS16UFVPOTZYZlVyQXhZYjdqNVcxRElwM2ZuaGt5cTdxUzF0Q1ljRHloZEw3VGMtdGpLQzRIN0JtRnQydFVfTmvSAWtBVV95cUxNdjIzSGxZTUNqV0Z5VnZ2ZWV0ZWwwb1VleldvQllRc1B5Sl93YnozaUFneTNtVllKWVRoRktDS3BKeUhCWk1EV0V2bGprX1JzTEFjWVF3Q2lSeEU0UXE0T2FocWtOZTZyLUFYSQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjb1d5bjZmeDRQRjR0OWNxQjdoaUZGUU41blN3WWtDWTlMSzBJS2kwNTk1YnB3eTdybkF5S0NTUHpJdTdNNndDRklSMzNMRnRZS2RBeDV6eDY5S3hoZFVPR1RNdVdTZUFU0gFrQVVfeXFMTXYyM0hsWU1DaldGeVZ2dmVldGVsMG9VZXpXb0JZUXNQeUpfd2J6M2lBZ3kzbVZZSllUaEZLQ0twSnlIQlpNRFdFdmxqa19Sc0xBY1lRd0NpUnhFNFFxNE9haHFrTmU2ci1BWEk?oc=5"
   },
   {
    "title": "KB증권, 퇴직연금 수수료 체계 개편…수수료 인하 및 할인 혜택 확대",
    "source": "뉴스핌",
    "date": "12.11 10:32",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55eDA0VERkWEZiemN0VjBiWHJNS1VlLVZ4STBPeUZWeHZPR2YzNTc4OXJTbGdWY3l6aXYwT2ZzbVFZdlBacWhjODZIUXd0aEI1OWRMWW1UaGhDMFVr?oc=5"
+  },
+  {
+   "title": "KB증권, 퇴직연금 DC형 수수료 인하…청년일자리 강소기업 50% 할인",
+   "source": "조세일보",
+   "date": "12.11 10:20",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRODhieDN4MkprNWlZS1dLX1ZnY1kzUlRINzdwRVZEUm5oQUY1TEZZUGZNUU5mZk9SSy03TkJNb0ZueDVTMXNNb2xQVm5KTXJ5UFYyZDctdE1JcnJiS1BFVEVkWHdDZ0FjMkhXWFlzeWU3LXZH?oc=5"
   },
   {
    "title": "[증권톡톡] KB증권 퇴직연금 수수료 인하·키움증권 DRX LoL 선수단 팬사인회·한투증권 2027년 1월 오프라인 투자자 교육·대신증권 연말정산 절세 라이브 세미나",
@@ -217,16 +241,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LUUdDbFNhUWpNdDk2VGxCeVJUdG9rNmwtWHUzc2RLXzFRajRWWXRWV2M1RExERXlmaTRXOFM3Si0tREp1ZWEwaXJicnNucGxUUjBuOGpPQV9xRWZwb3ZGWWRRVGE?oc=5"
   },
   {
-   "title": "NH농협은행, 퇴직연금 ETF 팔고 당일 재투자 가능",
-   "source": "PRESS9",
-   "date": "12.11 09:44",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxR05kQmg0UUFjbWFPd3BhcTByczdFQjkwX3pwV1lWWUxOaHdjUTJaaDZsV3M3azU5WF9jSHJOQXo4SWRmVlg1bmhtSTJnREdiYmkwWXlxNDVVN2Nsb1dhbDRaaS0?oc=5"
-  },
-  {
    "title": "하나은행, 4년 연속 퇴직연금사업자 평가 우수사업자 선정 및 고용노동부장관상 수상",
    "source": "사회적경제뉴스",
    "date": "12.11 09:42",
    "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBQNkI1T0tPUHdLeFlKMWFNdTZyYVJsV1l1RjlQcUo5TTd1b2d4bjUwdVNhRXFXODhhdVhlY0Zpaw?oc=5"
+  },
+  {
+   "title": "NH농협은행, 퇴직연금 ETF 팔고 당일 재투자 가능⋯연말까지 300종 확대",
+   "source": "이투데이",
+   "date": "12.11 09:39",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UbG5CODllOXhobWVtZldTMnAwWGpiczdJVUM5RjRFMnZGZTY4NVdiRFNnbDVjbGFjM1BnU3lFN0NkakhBYWxHTTZGcThncjhMTzBVMQ?oc=5"
   },
   {
    "title": "KB證, 퇴직연금 수수료 인하",
@@ -241,6 +265,12 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5QUpIMlozUUxmQlBsUUpNOVRyU0pDQ29WWVdWSlZIRE1ubko2ZjVBeWVybVhyOFhRak1fRFBVTzdwOE02TWJDdXlBY25pYUQza3JRV09rOFZfVE02VHc?oc=5"
   },
   {
+   "title": "NH농협은행, 퇴직연금 ETF 당일 매매서비스 도입…매도 당일 재투자 가능",
+   "source": "퍼블릭뉴스통신",
+   "date": "12.11 09:29",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PTHRXRDZqcEVzR1BVaFBxWjM0QkFHaFlBRnlnS3E1YklEQlMwUm9UTkFpSTVoOUJxUngxQzkyb2NhM2NVM0hRRk5MQ3FxSlV3UmVvbFlreU1weFBYYWtmZDJPV3cyOHdsN0Jv?oc=5"
+  },
+  {
    "title": "농협은행 퇴직연금 ETF, 팔고 당일 다른 ETF 살 수 있다",
    "source": "뉴스퀘스트",
    "date": "12.11 09:29",
@@ -251,6 +281,18 @@
    "source": "아시아에이",
    "date": "12.11 09:29",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HRzFhaDBkTDBET0lNUDFtYlc0bkN2alhNcV90VU1ZeG9vQkxxTV9vRnh6cHdMSGNQbGZDUkpFNXhkenBFZl9zOHV0LVA2WXZKaWhkRG9tRWlfUEk0SjJHVFRRUW5ZQjVqSHfSAW5BVV95cUxPWXp3eS1oNElwc3dCQ3FGeHpZeXBxNGtNc3FTS1NoN3VMSV9WRDBmSktqazJ1cW5Tck9OVE1rbnFqT1A1UFh3dnlRRWhnenFsNjVkR0lidldLTlVhZVhLRHp2VnNjaGdCeTJPWDFOdw?oc=5"
+  },
+  {
+   "title": "자산관리 효율 높인다…NH농협은행, 퇴직연금 ETF 당일 매매 서비스 도입",
+   "source": "월요신문",
+   "date": "12.11 09:25",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VNjdULV9pMUFlMlRKdU1ld0tZaDJYcmxtaWNSZkVUdm5uaVZnQWdnWWQ1S0lsMVI2ZWE5MGFiZm9NeFdYWDN5VG1wb0lGeXl0QWVRYzhvSEgwUm1YYkJnVTd0Z0FNZ0lhNUE?oc=5"
+  },
+  {
+   "title": "[경제스냅] NH농협은행, 퇴직연금 ETF 당일 매매 서비스",
+   "source": "연합뉴스 한민족센터",
+   "date": "12.11 09:23",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wbTJSSUZKWlVVMEg3V05fbzJNNUlqUXZkMThhdUFDZksyeHdMSlowU0tlNTdxbHNiWWJ2VVNxSXdYZmVnNUo0QTRncGd1QjJ1RGFrQTQtbENhM3J2dzBLZ2NBUzhzODNtSkhCRkYxelB6UjdP?oc=5"
   },
   {
    "title": "수수료 낮추고 기업 맞춤 컨설팅…증권사, 퇴직연금 영토 넓힌다",
@@ -271,24 +313,6 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yeW01VWV0MTNETS03VXJHb3BFVWZvdXh2V3JvWEh4VW9ySUNDcUJUMTdLa2FuaEZOM3JGMmRUOGRMOWlDdFRpaDNpYmN5TDVEcFJ3QV9iTGQta2PSAWBBVV95cUxOTEhnRmJCWnItZ2lud0NSSjhsMGFpWUtSVVBOdnZYUTM1VlAwVzZZTkhGLWZ6d244Z05DMDE1b0xvek1JemdkczA4RVVPT3Zjdk1MX0F1a2tvMlZ5NU1VcFU?oc=5"
   },
   {
-   "title": "노동부, 기금형 퇴직연금 입법 ‘차질’",
-   "source": "글로벌에픽",
-   "date": "12.11 09:01",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RZHBSUy0xY2QtdHAwaFBZQXk0QUJRQXNiS2cwNDcwSG1qcVBCUUQtSlVvTU9xYlZLS1E4YjR5ZjBoTklSeUoxaFhYc29GQjdpQ1RSUGViV3YtN0Q3XzQ1NXpZU2RZdnJRNWNyUlR0b0I5T3VwdGVkbjdwMFI?oc=5"
-  },
-  {
-   "title": "NH농협은행, 퇴직연금 ETF 300종으로 확대…투자 선택권 넓힌다",
-   "source": "일요주간",
-   "date": "12.11 08:58",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vNHAwdEVJcUFENDdLX0c1b1dJWnVSQzh3M01YOHNwQUFLWEZEUmpaVFRERkN6RnNvcl94RFI4QjBadDlWQ0FIRVN5emNIV19odk4tV2Q1UEx6R2p0SFA3WXJfTlBSMUhHT2htc3BsWTczd9IBckFVX3lxTE9vNHAwdEVJcUFENDdLX0c1b1dJWnVSQzh3M01YOHNwQUFLWEZEUmpaVFRERkN6RnNvcl94RFI4QjBadDlWQ0FIRVN5emNIV19odk4tV2Q1UEx6R2p0SFA3WXJfTlBSMUhHT2htc3BsWTczdw?oc=5"
-  },
-  {
-   "title": "NH농협은행, 퇴직연금 ETF 팔고 당일 다시 산다…연말까지 300종 확대",
-   "source": "리드경제",
-   "date": "12.11 08:52",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRamItbENObWI3R2VnbzlDd0ZNLXVBS2NDLXBNUnptV3Y3bDk1UmhDQlJuQkU1bW5xXzFBUEZYb2RLM1Q3TmJQN05OeUkxNHR6SmlBWlVzOEp2SERjY2g5QXVFV1pwZVlmdUFFNFJ3SDc?oc=5"
-  },
-  {
    "title": "우리은행, 퇴직연금시스템 초기 진통…연말 거래 이상없나",
    "source": "연합인포맥스",
    "date": "12.11 08:43",
@@ -307,16 +331,16 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrOWFLV1FVbmlGaW1ldnNIdXNJeHEwcVVKU2RvM0x5ZWdBcEIzaU1jZEQ1U0ktYUZGTnk2V2hoQWh0OGF6amNjZDlCTUJiQ0dVS1VzbzZtRDgtLVBhR0tTdnNNSW5Yc2RFSzk1NFlQd3lWYUJk0gF0QVVfeXFMUGs5YUtXUVVuaUZpbWV2c0h1c0l4cTBxVUpTZG8zTHllZ0FwQjNpTWNkRDVTSS1hRkZOeTZXaGhBaHQ4YXpqY2NkOUJNQmJDR1VLVXNvNm1EOC0tUGFHS1N2c01JblhzZEVLOTU0WVB3eVZhQmQ?oc=5"
   },
   {
-   "title": "연내 통과된다던 퇴직급여법, 정부안은 어디에",
-   "source": "뉴스퀘스트",
-   "date": "12.11 07:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qNllHVHJaOEE3RllQWTB2VjJ1anNrLVNWYVJvYi1PQW1uYTdmVUxoREdzZDZkOW5NZkhRcUVtWk85MV8wdG9rckpicHpCWVdNZlhOU0p2ZzNZUUl2OWd4WWplV1BFNGFXY3FLWEdUdw?oc=5"
-  },
-  {
    "title": "교보·한화, 퇴직연금 보유계약 증가…수익률 1위 경쟁",
    "source": "FETV",
    "date": "12.11 06:00",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TQzFxMDJybENQZW1zd0duNnRjWXBvNGNCaVpyZEpkWDc3bW82QVd1UWFXeDV1blRERXc1bVgtOWpDcFc1ZTNaR2J2QVhBNDF1RWV2M1FtRUVHb3k5QUJkNDZsaW8tSWJF?oc=5"
+  },
+  {
+   "title": "국고채 이어 퇴직연금까지…증권사 관행에 '불법' 낙인 찍는 공정위",
+   "source": "인베스트조선",
+   "date": "12.10 14:57",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVU5penJQaFJaUmV0WjJTaFVWZzlJZ0ZoMHJfUXpLYnBmMGMwMmVVcERFcDF3R0Z3aDEzcnU2UVZ3R0lWQWxkWlFTQWpYQTU0ZUFpaVJWdncxS2lPb1l2Q2JjczBFekhKSlRyUEhzWWJ4c1l3UGVoZmhJWERPNlI0ZnZsaw?oc=5"
   },
   {
    "title": "어쩐지 비슷하더라니‥퇴직연금 수익률 담합 조사",
@@ -331,22 +355,10 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sSTJmejhwbXJ3QTBGaENxcjVXbnd2cjEweVhqeFRTVTUzM05yc28tcDAtNEtVR04tcVBCd0ZVb2RSNGliTU9TOURyUnVIUi1GaTlYM0VpbE02ZlRvWDJLaTUtelQybkU?oc=5"
   },
   {
-   "title": "2경 원 규모 미국 퇴직 연금에 가상화폐·사모 신용 문턱 낮아져",
-   "source": "YTN",
-   "date": "12.10 02:17",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGd2pJRXdJRjY4eThkVW82MmExXzRCVTBIbTRoMnM5V2pvRDdEN1A4eXJyOExSdmZ3SmlxSWFOUTJYbzRQamttOTEwZ1FDa3M0aWFlWnZOM256NXZ4eUE?oc=5"
-  },
-  {
-   "title": "직장인 노후자금 수익률 짰나…공정위 '퇴직연금 담합' 증권사 6곳 조사",
-   "source": "KBC광주방송",
-   "date": "12.09 20:14",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJU3NWMHpuVVRDV0Y5d0JtWC1vTFlmNzhSa0UzT2loSjd6aEV6alR6NkdxcXMyOE9pYkJqcURxMUN0TjhTeTJWREFrTTR4VHhMUFFCUzRRdXJNcXlIcjhleQ?oc=5"
-  },
-  {
-   "title": "기금형 퇴직연금 시장 주도권 경쟁 예고…하나금융, 선제 대응 나서",
-   "source": "이코노미톡뉴스",
-   "date": "12.09 17:15",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDeWRnb3poOEMybWV6YmFFMkFoOU1MWFdiMDJlZGZBOF9YQUdkUnM1aVJjdFB4TFlZMFhtY1Y0enRNYktaeXZraXgxNmNDalpYV1dLV2x2VzJXcGg0bXN0ZE1BMnhYVFBWcHBsY2h3?oc=5"
+   "title": "2경원 규모 美퇴직연금에 가상화폐·사모신용 문턱 낮춘다",
+   "source": "연합뉴스",
+   "date": "12.10 01:21",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSTVPUjZYRDIyRG5DcU05NFBrNW5SUXF6VU54QVdmMThIRzN1bkU4b2cwMzFCc2I0QTNHMXM4OWdYTEFyZ3g0SW96MFJ2Zkd2RWsteFZ1cm1kTzTSAWBBVV95cUxPdlZCcW42d3NjaU1VWDdRaURmdlNHX0FlZDFUVHZqRlVZQnE0RXNTVS1nNWhhdU9qSmZzOFNlaGpTVUdXU1FFbW1VTndpZkc0eXB2bGZnSGhCRHVYeDdDV3I?oc=5"
   },
   {
    "title": "美 퇴직연금에 사모시장 투자 대문이 열렸다",
@@ -424,69 +436,75 @@
  "retire": [
   {
    "company": "롯데",
-   "count": 7,
+   "count": 11,
    "people": "",
    "latest": {
-    "title": "신한금융 품에 안기는 롯데손보, 희망퇴직 실시…최대 40개월치",
-    "source": "연합인포맥스",
-    "date": "12.11 17:09",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GekRoOEJFZkIzT2JXNTREUWRVSkx2blJBTGxzX2poVzR5OU1SYUpoSVdoVlFuQjZFVjNkX0R4SVA3eVhhbEtQc3RaUjFKODRZWWs2d0FQbm9TRUI4MV9yX1dGb0FXX2NFQ1RTWjl5Y0Q?oc=5"
+    "title": "롯데손보, 신한금융 편입 앞두고 인력 감축···희망퇴직 실시",
+    "source": "뉴스웨이",
+    "date": "12.11 18:28",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIRV9KWXFxYm9FeHNHU0RWMFg4bEhPMWpBMERoQmZ1a3B3OGoxYTR3OGJoc3laVjFYalJkOE5zMW9aU1ZEYk82QXdHVUVTSWlndDU2elZLNHhCTUx2cVdhT1dvSEFLd1Fy?oc=5"
    },
    "articles": [
     {
-     "title": "롯데손보, 희망퇴직 실시···만 40세·근속 7년 이상 대상",
-     "source": "서울파이낸스",
-     "date": "12.11 16:28",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lTWZPeFJIUGp0QkV0QmFPR3pHTFFOSzF1bWlfWEVBcVRyaDhuNlBNRTVsV09VU2VnbWZpdndwR2FVTHVheGZXc2dxVGJGaTZzbmM0QlQ3bG41c2w0elhtNVlscG5ZQ1VlUVE?oc=5"
+     "title": "롯데손해보험, 희망퇴직 실시...신한금융 편입 대비 효율화 조치",
+     "source": "헬스케어N",
+     "date": "12.11 18:28",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wOTRnc0dLdTZqcU1pRDdDVU1MZWt4S2FTYzJBZzV0ZGRvdU14dlRuOEVsdnhJZloyMlZRTHRwWEJIMWJLa0ozTXBZZGJkVm5FbGl5YjhfRWpVYWl4MVNNWVQ2T0R0dmhkcHl6WDh4bUpyTEIw?oc=5"
     },
     {
-     "title": "단독롯데손보, 희망퇴직 돌입…근속 7년 이상도 대상",
-     "source": "서울경제",
-     "date": "12.11 15:35",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zSkpsYjc3anZmVVZiSEptZkZXN3VYWmx4UUhIYXpHbDVmYktIcXkwdUdSbnVSRlA0c2pxclhwNjkwcFQwdFpIYUZTMFo3aW0xekE?oc=5"
+     "title": "롯데손보, 신한금융 편입 앞두고 희망퇴직… 기본급 최대 40개월치 지급",
+     "source": "Chosunbiz",
+     "date": "12.11 17:59",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ09NcmxBR200eXNBYXB3TVQycWRpTjJZSlFRNlAzZ2w1TjFEY2pyMjJEVUVLUC1xVjZNM1pGeko5WlFIMVNvcGxZVTRMRlI4enI3aFhES1ZUZnNVM00yVUhaNjNmUTVTY0tmTWpncVBOeHp0eUU0aWdzdkY4clh1N9IBlAFBVV95cUxOdWYySXA3YkdPX0JHTzF3REYyRzlqdEJ4cFBZRVc5Q1Zja1h6Wjc0RmMxREFvX2xTaTJ3aVUtUVNrWHhrUmR3UTM0cGRwMDR0NENySmlLY091WDItZUFLMnF6SWpNSXVFQ0s2Rm83N2JmV1VhMkJYbllFV0E2YVdpXzhNQjBGMmlySURHRVkwTFlvckdf?oc=5"
     },
     {
-     "title": "제로음료마저 성장 둔화…롯데칠성·코카콜라 잇단 희망퇴직",
-     "source": "KPI뉴스",
-     "date": "12.09 17:59",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TSTNsd1pxdXFkQ3RxTHZGUUhhRFRINUZRZGhlZlBvTVNVd3Z4UmVEV3Y4WEI0cjkxb0M3M0NyU3ZhVWlGa05ZSGpiRFNfVTBudmlSRVNMUdIBU0FVX3lxTE1GenZhSGx5NHVxQ0s1aVpDeDE2QnBmSmNMeC1JSGtSc2I1QVk5ZlhkcHFGbzRJeUNkaTRnT3c0a0ExU1BfQW9oMnotVjB3ZndJLXdr?oc=5"
+     "title": "롯데손보, 희망퇴직 실시…근속 7년 이상 대상",
+     "source": "아주경제",
+     "date": "12.11 17:48",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRTFnTi1JNzJSSzFaSmUyQ3hmS1g4bFN0WVJHNjNnTmRVWHlGMEg5RUFHWlR2MHhUUkZubzF4eVRzQW81N1FwLUxrMTJjV05TRFFLX01yZldtZ9IBWEFVX3lxTE50TUh6SklGOGpmQUhwOUVpaWEyZmFzSXZFRUJjb3pzakdKTnBrZEI4T05jcEFKWHBMc0w4bHhvWkZPeGhJTzZ4ZFB0ZGFlYkFHSzQwV2tkZ0k?oc=5"
     },
     {
-     "title": "[Q4 전망] \"매출은 돌아왔지만 이익↓\" Q3 롯데하이마트…\"Q4:희망퇴직·40대 전면 배치로 정면 돌파\"",
-     "source": "이코노미톡뉴스",
-     "date": "12.07 15:53",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFM3Q2eGhSQXdEVF81M0xrWjZRUDAwazZWQ1NiMTJoa1BXd1RoVHRyejN5Rkpzc05NN1JfcVZDWm0wM0ZQdVMwSmVrM2sxaE0yY0hEVVV5dVVBdlJKdjN0UUJpTFhDUE05Y2Y4VU9R?oc=5"
+     "title": "신한금융 편입 앞둔 롯데손보, 희망퇴직 실시…최대 기본급 40개월치 지급",
+     "source": "뉴스1",
+     "date": "12.11 17:47",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nTjJyMU1lZlVsVnFvdzBPVkRmZDEtaEhndUlJZmNBXy1SRU1wTkJ2dXZYX0xoMlR4R3lSMUhmZ0JueUJlMFFBRGFkaENYdnQwTDFnMlZMaW51ZkFNZWM0aQ?oc=5"
     },
     {
-     "title": "롯데손보 정상화 칼 빼든 신한금융…내달 희망퇴직·중장기 인력 30% 감축 전망",
-     "source": "인베스트조선",
-     "date": "11.30 17:00",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazd4M0Y2dXZrUTR3RWNoYl9tQVBCZlMyN3I0VUpkdVNXMjhaMFNXa2RZaTJPX1A4R29UZXlMUFVrbEVIYjR6UWhfSmNqQ3ZEajRuOVgwQzZOWldyRzRzMDhITWI3cWxvRWY3ek5XOGh4ZE1qNmF2QWkzM2sxaXhpYTdZQQ?oc=5"
+     "title": "롯데손보, 신한금융 편입 앞두고 희망퇴직…7년차도 대상 포함",
+     "source": "www.ebn.co.kr",
+     "date": "12.11 17:27",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rUkZ0YVM2dEZDejgxc2FJdWdrWTZiak5LeGRRUGlGbnVNSDI1YjYyWG5PQzVMSG0tdGtjdkpxcFdYb05Tb0ROYjhRRFJBMlpwVEF6N094NlNLc0pPcHAtd1MzXzhnb0hL?oc=5"
     }
    ]
   },
   {
    "company": "신한은행",
-   "count": 4,
+   "count": 5,
    "people": "",
    "latest": {
-    "title": "신한은행 희망퇴직 접수 시작…1987년생부터 대상",
-    "source": "세계일보",
-    "date": "12.11 17:02",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYb2hyMXpDczFWeGw5dmZPVDJOSkc5MVhtS3ZnMlpVV1A4Q0hmaWVCM1k3cXpwaU8zOVROVUhJdlgyV2htTmFfUDlRSjU3T3laX19zVjB0VUR2Z0JkVEdZS2VOYkpYME1rVzRn0gFUQVVfeXFMTXpVWjZVTzJpazg3YWE1YTFoYnFqZ1lRc1U1aVlMMFJteVE5WFZSLU9qb3FJeVlCRG9zOU43Q0dZUVB4UkZXSnMxQmdiSmFtWUlQaDJy?oc=5"
+    "title": "신한은행, 연말 희망퇴직 실시…최대 31개월분 특별퇴직금",
+    "source": "PRESS9",
+    "date": "12.11 17:35",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41QkNjRGUybnlwdkxZRzNkY0VTbHpuZGJub1lxc3hjOVBsbGNsRFdJWlg4WGttcTlyUFBLanJBUm1ESnhucFNjc19WQlJ4eW5Kb0lVZFhvU0xfRkIxOEFzOW9JRnU?oc=5"
    },
    "articles": [
+    {
+     "title": "신한은행, 희망퇴직 접수…근속 15년 이상 대상",
+     "source": "데일리안",
+     "date": "12.11 17:32",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQV1NlV1N2S1JtaDRlWmlQb1FKVi0zbFVIQmhTeVZfSEhHS25jLUwyOXpTSzJXOWRZM0cyTUw0dEpBcGJkTUF1RjliOFlpTXpsNExxamJldTBGSHJqYUNEaS1IUUE0aEdMLU1iNEtiSV9EdG14cnVZeC1sVU5sSEw1YkZsSDNLMEhqWnF1SUpid3dtZm0zZW9rQVJwOE5jYWQ0QXFGZTRQTlZseEIzRTlSeHFBazI0VExpRnI3WXhFS2ZMNW9Yc1l5V3FLQTVWbkhRSXNkTE92SEtfYnJKNnRkRTZKX1FzTGxENU1jUl9NNm1oOE9XUUl6SkxCVENFZjF3R3VPdFZQWU96dW52Y0E?oc=5"
+    },
+    {
+     "title": "신한은행 희망퇴직 접수 시작…1987년생부터 대상",
+     "source": "세계일보",
+     "date": "12.11 17:02",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NaXRrYjFhOTI4MW1CVVQzNks0N3NOYVJrZzc1SnhIV0toV2U5V0k1UVlMZUpxMjZWYVhfcXJKQTJITGJ5U1kyZjZBTnhtVk1UYmREUlR30gFUQVVfeXFMTXpVWjZVTzJpazg3YWE1YTFoYnFqZ1lRc1U1aVlMMFJteVE5WFZSLU9qb3FJeVlCRG9zOU43Q0dZUVB4UkZXSnMxQmdiSmFtWUlQaDJy?oc=5"
+    },
     {
      "title": "신한은행, 희망퇴직 접수…특별퇴직금 최대 기본급 31개월분",
      "source": "컨슈머타임스",
      "date": "12.11 16:59",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YeDBLVDl2UHRrZE9LZkctUXY2UXBPOEZyaVhnUXFrM1kzcGNGc3lKa0xBdGdneVZ0dE1fVGJhUFg5MklIWlVITkszUjVMdGJhWlJCd1h4aGlELU5PRWpZNlRCS0k5eF9CNXc?oc=5"
-    },
-    {
-     "title": "신한은행, 희망퇴직 접수…근속 15년 이상 근무자 대상",
-     "source": "연합뉴스TV",
-     "date": "12.11 16:41",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CVVJ0b1lwQVExcGpSWlRZbG5maFI4XzZ5dExhdy1Yc3dVX3cxMEZPZTgxbUdLa0sxRWV6RjFXbEhydVVzM3lVZ09RVW1PZE9uLUxFNnJRSnhPdzZ0eVI1NkF4M3ROdE0?oc=5"
     },
     {
      "title": "신한은행, 고연차 직원 대상 희망퇴직 신청받는다",
@@ -517,15 +535,27 @@
   },
   {
    "company": "기타 기업",
-   "count": 38,
+   "count": 42,
    "people": "",
    "latest": {
-    "title": "[핫이슈] SK텔레콤, 연말까지 700여명 규모 희망퇴직 완료",
-    "source": "뉴스워치",
-    "date": "12.11 08:58",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JOHpza1lyNzRrSUc5VWQ1aVpfa01Wdzk2R0JpblJHdjN6YzVSNzl0aU9DVG9Ud2FWN0hZT25SeFJtai1vazNUQnBOaVc3UHZQbk1tNGozQ21IMU55cGFVWFUxMmtzdkxYN0E?oc=5"
+    "title": "신한銀, 희망퇴직 접수…근속 15년 이상·1987년생부터 |",
+    "source": "연합인포맥스",
+    "date": "12.11 17:22",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xV0FiZ3IxLXR4ZHkxbzVDVUhqd0NONU9xa3E3RWhaN3dseGowcXZBQmk1azRhejZMZlJzN1FLRm5HZkp3dktZZzQ2ZDZhZUU4NTJxVDYxV1U2NVZWcXBEQUFTcVllZ0pFWml4c2t5MlZlU3RW?oc=5"
    },
    "articles": [
+    {
+     "title": "농협 40개월·신한 31개월…은행권 희망퇴직 전략 엇갈려",
+     "source": "뉴스웍스",
+     "date": "12.11 17:12",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tVDBQMS15cTVGa0ctT09Udk15a2JqQ0E4NUt1OXlGU3FfMG9leGZ4c2VheTRTeG0zOEpUM1ByRXJTOC1Rckd6TGdkc2lEVGZGc1MtWHB6b3ZnZnVvcFpUbG0xQ1NieTNQUi1WTk1pb9IBc0FVX3lxTE83NmdaUFl4ZzM0MkRkbW0wVHc4U2N6MTZQYVNhaGZnbDBtb3RFdXhGWUtKUWNMUngybkJ3QWp0WExwa2Rkd21FeTl5TGkxMGxieVdhNTAtYWIxMllyX3lKYVZJclRiWkphc2RYRVhKNUZUSDQ?oc=5"
+    },
+    {
+     "title": "[핫이슈] SK텔레콤, 연말까지 700여명 규모 희망퇴직 완료",
+     "source": "뉴스워치",
+     "date": "12.11 08:58",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JOHpza1lyNzRrSUc5VWQ1aVpfa01Wdzk2R0JpblJHdjN6YzVSNzl0aU9DVG9Ud2FWN0hZT25SeFJtai1vazNUQnBOaVc3UHZQbk1tNGozQ21IMU55cGFVWFUxMmtzdkxYN0E?oc=5"
+    },
     {
      "title": "김희선 팀장 사무관 내정, 김우현 의회사무과장 명예퇴직",
      "source": "옥천신문",
@@ -543,24 +573,12 @@
      "source": "블록미디어",
      "date": "12.10 04:10",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xMVo1bUlzemVGLUpuUnZwajdoN2pzTEIwZ0k0N2VJZHZLTlFRZTN2UENmcVhFX1gwQ1dEVG1hZ19zNllHbkhJelpxcU1Lb1h5WGhycDh4WU4?oc=5"
-    },
-    {
-     "title": "[나가라는 말은 하지 않았다 ②] 희망퇴직인데 희망하지 않아도 나가야 하나",
-     "source": "한국뉴스투데이",
-     "date": "12.09 23:29",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zb2s2SlNlWUxkTW9CVEVNajVtOVk2ejNyeElGSDhSZnQ4TkFfWVN4NWJpTEctVG53bFVwSFFaTkw2X25PaFVoNFBtX3lOeHBkdGxycjRZcmFHVGtPWGlQSWFScWQ3TV8yUWJubTlMVTBrcFc0?oc=5"
-    },
-    {
-     "title": "SK텔레콤 희망퇴직으로 15% 짐 싼다…마케팅·네트워크 일부 통합 추진",
-     "source": "https://www.the-today.com/",
-     "date": "12.09 13:56",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83cEt1NGlaRWR5TDJ4cHBhZHpvQmd1WTFDdUtwX1EzM19FQWpwUXJrb3p6TUZFTEktaE9ZLWozblpPVFhXcVNrT004ODh3UC1rTHdrV0tRNG9iZ2hQY3dfb2w4REtjSnlISlgw?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-11 17:21",
- "news_updated": "2026-12-11 17:21",
- "bids_updated": "2026-12-11 17:21",
- "updated": "2026-12-11 17:21"
+ "retire_updated": "2026-12-11 19:07",
+ "news_updated": "2026-12-11 19:07",
+ "bids_updated": "2026-12-11 19:07",
+ "updated": "2026-12-11 19:07"
 }
