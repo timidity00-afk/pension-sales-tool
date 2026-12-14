@@ -1,6 +1,24 @@
 {
  "news": [
   {
+   "title": "리젠시 센터, 401(k) 가입자 대상 거래 제한 기간 발표",
+   "source": "Investing.com 한국어",
+   "date": "12.14 20:17",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzejBCRGlpeWl5THFPbjJUY0xVTnU4RVdvbmxtMkt5QkEzdGExRVVyQUUzZlBNLUFaZEdBZ2VaVGNHSkIzWm04MFZiYlVnd29lMDRicUlvdVN4TVZIQXFNczBBbnZDbmRkQnVBVnE4WQ?oc=5"
+  },
+  {
+   "title": "리젠시 센터스, 위탁관리사 시스템 중단으로 퇴직연금 블랙아웃 발생…임원 거래 제한",
+   "source": "데이터투자",
+   "date": "12.14 20:16",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82ZjM1cFI4emR0WUlab2l5b3Y1UEFCcnhWWGFsUElVU21rZXZCVGtQeFM5SXF6Ykpwek9aeS05RUxmbnJtYjVxdEdLdGU0YkZhRDFYMnZqNVY4a1FIcF9Xa2NrWEs0VjY1NGNjZ2phanBMRkE?oc=5"
+  },
+  {
+   "title": "15조 달러 퇴직연금 문 열렸다…가상자산 편입이 바꾸는 미국 금융 | 엠블록",
+   "source": "매일경제",
+   "date": "12.14 19:57",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45Z2JrOHhSejJyay1IWWZiRC1SdzNtOUkxRl9BOUdhUURCdGx0Zng4eUN3b0lub1NJMEptdHk5RE13eDRRSGxaQXdDRWt5T2ZLakQ0?oc=5"
+  },
+  {
    "title": "[경제, 알고 보면] 국민연금 매달 200만원 받으려면 월급 얼마에 몇 년을 일해야 할까",
    "source": "폴리뉴스 Polinews",
    "date": "12.14 17:58",
@@ -16,25 +34,19 @@
    "title": "\"감정적 판단 최소화·알고리즘 일관성\"…미래에셋증권, 개인연금 로보랩 출시",
    "source": "데일리안",
    "date": "12.14 17:24",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NMUVMOUhLZ0IyUmRGZ1lxNVpzaVAyWk9paFpZeWN0cDltcUdYV3c4SWpycW5JVFhJS3ZzY1VlRXU4RDFwaWpLd0FGQWE4aEdGYXdn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RdUxUeWxRT1N3VXEzQU1mMUFYRE1fY0QzYWZwcVN6bDJTOEF0Q0FZUlU4NGdJR2FRZ3R3b1RBWFhPWTE3WjQ1bnVsTnBBalZqMnh5Ng?oc=5"
   },
   {
    "title": "미래에셋증권, 연금 운용 맡아주는 ‘개인연금 로보Wrap’ 출시",
    "source": "산경투데이",
-   "date": "12.14 17:09",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxVUZSbDlZRGhHeDNXLW5scVlmZGJ6bG5JUjdRemt5Q0F0Mml0VmFOWDR5QkZ1Q2d5a2lfNmJVdGpuMjBwcEZGTDhwdDFaT2pRemZQRTE5MGFSS21yVVFTR0NFZGEzb2JNWHROZEZIdlHSAXRBVV95cUxPd1JYT0ZPa1UzX1Q3WmwtRHBZdE01WWJOekFPWWszZ0ZFTHAxUlYyU2pHeGxnbHFkUFRsQ0h3ZFZrNVN4bFdaNUVqd1ZQRmMzZnFOaFFJYjUwZ0lmUk8zWjNtMzRnd2oxUWZ2Wnk5QW5ybElERA?oc=5"
+   "date": "12.14 17:15",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93UlhPRk9rVTNfVDdabC1EcFl0TTVZYk56QU9ZazNnRkVMcDFSVjJTakd4bGdscWRQVGxDSHdkVms1U3hsV1o1RWp3VlBGYzNmcU5oUUliNTBnSWZSTzNaM20zNGd3ajFRZnZaeTlBbnJsSURE0gF0QVVfeXFMT3dSWE9GT2tVM19UN1psLURwWXRNNVliTnpBT1lrM2dGRUxwMVJWMlNqR3hsZ2xxZFBUbENId2RWazVTeGxXWjVFandWUEZjM2ZxTmhRSWI1MGdJZlJPM1ozbTM0Z3dqMVFmdlp5OUFucmxJREQ?oc=5"
   },
   {
    "title": "연금저축펀드 83조원 돌파…\"절세보다 자산 배분이 먼저\"",
    "source": "머니투데이",
    "date": "12.14 16:58",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YUzFlWE85SVMyQmhCbzJELVVSTDFNcVlISnREUmlFbGtSbVpULWMyTVhvYTdxa0hhXzRHbjFnc1doSFBBbFVtb3llM2pzeXRtMTloU0paRk9nMmFQcEJib0ctZnN3YVdn0gFuQVVfeXFMUDg4ZzRaMGhhTDNKSDY0ckc3QXBDeTNNX3NNbUZuVGstZVpQZk1UajZnSGxtVnJJWkxVMUh4d1lTZEtiNmhFVXk2b2x1eF9LYzhkSzhHR3EzVGZvUVN4WmROeVhvR3BTbk0zTE9YbWc?oc=5"
-  },
-  {
-   "title": "15조 달러 퇴직연금 문 열렸다…가상자산 편입이 바꾸는 미국 금융 | 엠블록",
-   "source": "매일경제",
-   "date": "12.14 16:55",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45Z2JrOHhSejJyay1IWWZiRC1SdzNtOUkxRl9BOUdhUURCdGx0Zng4eUN3b0lub1NJMEptdHk5RE13eDRRSGxaQXdDRWt5T2ZLakQ0?oc=5"
   },
   {
    "title": "[구민정의 크립토포커스] 미 15조 달러 퇴직연금, 가상자산 투자 문 열린다",
@@ -47,6 +59,12 @@
    "source": "서울파이낸스",
    "date": "12.14 16:28",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3SjRLOXhVdXZLMVV0d1d6QTFUdk0xNlFEa3ZncUlXZkxZRGUzWGhnaVhkb0FYMWVXdW9rSG5PRWF0Qlc5Yk9kVFRrNDRBMDdISkxTWC1EUUg1aFcza29pMXRsSlRMOGsxblE?oc=5"
+  },
+  {
+   "title": "미래에셋증권, ‘개인연금 로보랩’ 출시…글로벌 자산배분부터 매매까지 자동화",
+   "source": "투데이e코노믹",
+   "date": "12.14 16:12",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tcU00MGNzQ2VUSUQ0UkdhdHdMSzJWMUZaQngwZDJvdkFLQW1jeFJ2Z3FnVTBLMENhNWYxNmJDOGFyMnBveXhoX3RXbHNjT1EzYTNGQTFHcFNfYkhhT01PczZlVGhId00?oc=5"
   },
   {
    "title": "미래에셋증권 ‘개인연금 로보Wrap’ 공개",
@@ -91,16 +109,22 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwLWlvWmVsVVNHbndfRHhNQWdkOEZoOEpyMUlyZ3hXeHAyUVZueDZDaGxJTE53LUZ2dzU3bDgzTnVDQ2I2UmZleU8yLWVoTE03S3oxa0ZYMGlKQ0hYMV9sQ3RBZTJ4UHRhano4dVJn?oc=5"
   },
   {
+   "title": "정년 60세·연금 65세…공무원 정년 연장 4법 발의",
+   "source": "뉴스후플러스",
+   "date": "12.14 14:35",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zSWcxM2k1UzJsTVgtSm5OWFZNMG9ZU2xONHpmcnllalc5aGhfQWt4TG5JSVRnYW04X1dHWXdCLWFkak1yVXVvbnhWWnBxVE9DSVA0YXpDblpmZG43ak05MTFYSnNBeGtlcGhGYmtR?oc=5"
+  },
+  {
    "title": "미래에셋증권, 연금저축 로보어드바이저 투자일임 서비스",
    "source": "뉴스포스트",
    "date": "12.14 14:24",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBub3ZFZHh2Ui0zWTQwVWtObHJPOVJYS25zYmR4M3dvZFdxNGNLaFNrdEdFNDZBbkFlZkMwZWxsNVk0ejNiNlZpclNxaHFYOUNEU1RGd1JiNEFvZFhhS0h4am5rZVZqb2pR?oc=5"
   },
   {
-   "title": "미래에셋증권, '개인연금 로보Wrap' 출시…연금 자산관리 강화",
-   "source": "더팩트",
-   "date": "12.14 14:17",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WSlByZDk3cV9tOGQwckZreTFwcy1MQjkzLURqZERmSXdjM0JrTjNKLWYweTJPVXMyMS1HclZ1TkxCdS1NanlaalhnY0ZDc2ltUk84ZnpvSjY0Z9IBVEFVX3lxTE1fdktfMWY3bDFaOFd1TVFKbWtFNmhNNkE3b3pOQ21wWjg4X3B2TG1YbGNLWnp4V2todDFidXZ3YThlTVh5RHlPNG5wR2hVSkFKb0NBUw?oc=5"
+   "title": "미래에셋증권, 개인연금 자동운용 서비스로 시장 공략",
+   "source": "스페셜경제",
+   "date": "12.14 14:13",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kanVvbUM1eXJsaHgxZ25NcFFSQVRFc1pjN0ZPVWVoTE1uaFNoMlVzczFZajJJaG1EWXJIQmhSNk9uRnNKZktfb3A1Z0pvVUdwWU94T1h6czdvUHFBTW92UDdnMEZDaVdGV0VaSg?oc=5"
   },
   {
    "title": "미래에셋증권, 로보어드바이저 기반 ‘개인연금 로보Wrap’ 출시",
@@ -115,10 +139,10 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vc201U0FLSlhWeGdOaUlQendKZmUzNmNpanMwVDZlXzZkdTctMDQzcWRHd1R0VVB0aUxkS185UnNBMVN6YWRuVERPYWNfUGF5Sk9WcHpVa25WcVdLY0FMa1ZTTFEtZDVBRnc?oc=5"
   },
   {
-   "title": "미래에셋증권, '개인연금 로보Wrap' 출시…글로벌 자산배분부터 매매까지",
-   "source": "파이낸셜뉴스",
-   "date": "12.14 13:49",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9US3lrYmk5VTN2UUROVk9pdS1XVVRrTkhBR1hvMlpEdFZFR0NYWG9SbGgzTnJ6Wi1YS0VBR2dmU1JPclV3dWYxcHNNejZNR2dmSXQwR0c0ZUtYUQ?oc=5"
+   "title": "미래에셋증권, '개인연금 로보Wrap' 출시… 연금 자산관리 고도화",
+   "source": "비즈트리뷴",
+   "date": "12.14 13:39",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92M3pENDJxdkpXYlE1LWZCMVgxRWQxWXBaYmpnRkY1b2wyNzJxdTVDTWs2NS1DLWVQS3pjYjFEQ3ZRQ2stcjdEcTMtMWZ5N3IwbW9PVEhyUGlKTkJjbkl4NDBjR0YyMGFCQXh3QXA5OGI?oc=5"
   },
   {
    "title": "[금융의 호랑이 성적표편] 엄주성 키움증권 대표, 상반기에 작년 연간 순익 추월했지만…대형 증권사 중 전산사고 누적 배상액 1위",
@@ -223,6 +247,12 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rUWdFTFd4SWJveHVlNllVZGpNODJJaTROQmk2ZU1yaXBnWmhHNFlHclBqcmJSTGlYdmVCWjFRd0xNQmFCWThjb2RuX2pZSjFpZWVMTGRqZlQ2Wl96SzJYZXE0MVBoU19fbERHTmdoMNIBckFVX3lxTE0yZ0otQ0lTVl9JMG1HcXJuLTFmTE1hRDRFelQ1ZmNseWVicTRJS3pzVEhVS1hsU18wWVY0YzRHdjhoNmtRcXBaekliNkVEN3NPdzMtZWxycDY5WmZncTNEZHdQZHEyTXVhbGJsUkhZeGc5dw?oc=5"
   },
   {
+   "title": "\"글로벌 자산배분 및 매매 자동화\"…미래에셋증권, '개인연금 로보Wrap' 출시",
+   "source": "글로벌에픽",
+   "date": "12.14 10:43",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKV21ITGdBN3gwZzQzQ0t3RDNkU2twVEJJNkktQkZaYUdrUEpFeTd1QlpyWGx1ZjdfcmZFbmNFQ3JqbEVwVG54MHBja09fSkNWNW1FUGhNeFM2ZE9aZlVJWi1KR18yQjJnN3hfbVhfTEhQMTJFNUtGNWM3Y24?oc=5"
+  },
+  {
    "title": "미래에셋증권, '개인연금 로보랩' 출시…\"실제 매매까지 수행\"",
    "source": "연합뉴스",
    "date": "12.14 10:32",
@@ -325,12 +355,6 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPeGpackhKS0pGYlBRWEhSRTJObDFIeHNVSkZJMXV3aWc5QlY3R0JNYUo4UEJUd1BlbWJIMTVqeWhBZkZGVDNod3NvR3liSy14azBRV1ctU3h4NUZTU3BjN3F0RzczdXh3VmN0dDlXRDh0UQ?oc=5"
   },
   {
-   "title": "KB증권, 퇴직연금 수수료 인하·할인 혜택 확대 外",
-   "source": "리얼캐스트",
-   "date": "12.13 20:20",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tR0lLTlJIeS0xckhmenRHYjhJY1hUOWlaSTZfTjNEQmdoRXJCSGp3eERCUjdfc3M3cUhNMURlY3ZtaC1HMkJ3RFV3WE1IWExfYU5FRE9OX1RfS0NxZmFnVGdfYmxBcmppNHdZT9IBbEFVX3lxTE4tR0lLTlJIeS0xckhmenRHYjhJY1hUOWlaSTZfTjNEQmdoRXJCSGp3eERCUjdfc3M3cUhNMURlY3ZtaC1HMkJ3RFV3WE1IWExfYU5FRE9OX1RfS0NxZmFnVGdfYmxBcmppNHdZTw?oc=5"
-  },
-  {
    "title": "연금 상품 해설: 미청구 퇴직연금은 1,710억원이고, IRP 수수료율은 개설방식에 따라 평균 0.31%와 0.09%로 나뉩니다",
    "source": "네이버 프리미엄콘텐츠",
    "date": "12.13 20:00",
@@ -341,6 +365,12 @@
    "source": "세계일보",
    "date": "12.13 19:09",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SOXFsXzJud1YxV0k0OFo4V3haamMzUzJRTGV3NV9oV1RmN1VsSDNnSWptVDJyQ3dZanFwMm1wcHpqTENjcnRCNncyZXlQajdU0gFUQVVfeXFMTVdiYTY4b0ZYUXRpbXRPVGZfdmUwWUduZWNrQkFEMnZ1c0RiYmQ2aEtHa3JaTklDRHg3MW1jeUpCUGV0QUZNT0pfeDJZSGpsMWlfdDJP?oc=5"
+  },
+  {
+   "title": "KB증권, 퇴직연금 수수료 인하·할인 혜택 확대 外",
+   "source": "리얼캐스트",
+   "date": "12.13 19:05",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tSzI5Zll2NXJjSHNKVkpnTzZreGRSU0p3RUhlTm1QNkdxRm1NRmhCaU9KVmJtWFhsaXFyc20xSkRIS1ZZOWlwMEVabE53YzU5aUV2cEtiWWw0X2pETG16YW9tNEdpZE9k0gFsQVVfeXFMTi1HSUtOUkh5LTFySGZ6dEdiOEljWFQ5aVpJNl9OM0RCZ2hFckJIand4REJSN19zczdxSE0xRGVjdm1oLUcyQndEVXdYTUhYTF9hTkVET05fVF9LQ3FmYWdUZ19ibEFyamk0d1lP?oc=5"
   },
   {
    "title": "542조 퇴직연금 시장 판 바뀐다…은행권, 장기 수신 확보 시험대",
@@ -421,12 +451,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NZGZBT3g5X3pzWXYwa1dlUXh3Y3NUeTJDa3lNV0xwQVk4NG1IRlcybzJiaWRXSmYydUVMWG1rZnVUUHgxbmtNQUpfTkI2V3ZHU3BzQ2N1LVNZRm1nV3hqaGRtMTZJdw?oc=5"
   },
   {
-   "title": "[은행] NH농협, 퇴직연금 ETF 당일매매 도입·300종 확대…KB국민, 7개월간 프리미엄 고객 포럼 / KB금융, 소비자생활협동조합 AI 전환에 10억원…하나금융, 인천경제계와 상생협력·로봇산업 특화대출",
-   "source": "웹이코노미",
-   "date": "12.12 21:23",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfQTdqT1dSUnd0R3k0a2s0VnFNSFFHSzNhOTRkcjkxUkxTbUV3NVpBVUVuUUFmZ0RNS29ENHRqQ0ludGQzcGVFQmpGMFVCUnBsanFIc0hURldpNDFEQWZmT1IzYlF5UG5UNndhNk9ZYl9ndw?oc=5"
-  },
-  {
    "title": "[기자수첩] 퇴직연금 '안전자산 30%'의 역설",
    "source": "오늘경제",
    "date": "12.12 15:00",
@@ -449,6 +473,12 @@
    "source": "OBC 뉴스",
    "date": "12.12 10:19",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83X1V3UHY4ZzBoZUZuLWJja2R2MW53T2x3eHZtVERCM1BOZVZ5anhLVDRxVXJCS2ZJa0M5TXFINUlNMzhNbnlxd2pnMTB4VU1hTUhpaUdRcV9JZHdIcnJXT0Q4MVhKcy0yekE?oc=5"
+  },
+  {
+   "title": "미 대형 퇴직연금 업체서도 사이버 사고…9일째 계좌 접속 차질",
+   "source": "연합뉴스TV",
+   "date": "12.12 08:43",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEeWlTc0YxaWpvSlg5MnFha1JfMWRaOEEyN0M3ejQteWh2NF9xbXhYVkZlanQ0OGQ1akppeTlremQ0Z3F2elJ2Yk5kbmNVdzMwbDhOSEg3RHNmSlF6VkxNVHVfU3NiTWM?oc=5"
   },
   {
    "title": "“평생 모은 노후자금 어쩌나”…828조 굴리는 금융사에 무슨 일이",
@@ -481,40 +511,10 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwekV4dHlxeGZrQlJaSnItQ0M5cXR4MUpMV3VUb2ZPX0tKd2ZkdEZpMF9SZkpkNzNIRGp3Y3NIRWhFRU5UZHRQMElEcDRmVThxbWhMNFl0X04yRlJFVWVUWnAzWXlXYTdaVjBWaEM4QQ?oc=5"
   },
   {
-   "title": "美 대형 퇴직연금 업체 사이버 사고…9일째 고객 계좌 접속 차질",
-   "source": "연합뉴스",
-   "date": "12.12 07:17",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zQ0tRS0ZndEtKTzU0SWgtNExFZEZoQW83bkFpQVA3eDVQaTktZWVaVkhGSVhSMDNKcFFQMXgzRndoTjhfRHluWEs5ZHhZQ2NmTGZKYTdqYmtGZTTSAWBBVV95cUxPN05Ib01jMVlJNkpiSjZVTjBBQXJJQXBKdk4zQXhHck9pNTFfYmt6RzdIOGlTa081TWxoU05hcHlCWlE0cEVwalktcnRhYmRxWXplRE9PSE9jNDZiV1MtZ3k?oc=5"
-  },
-  {
-   "title": "Principal 서비스 중단으로 Amex·McCormick 퇴직연금 이용 제한",
-   "source": "remio",
-   "date": "12.11 21:51",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHFGNGNIeUJnRjhDZGRZbXJsVUQzVGN0dzZkOUVKZmR0Yzc2VDFydWZSckVMWG9PM2Rkbl81ZlI5UDkxY2QwZDBaYUtSZnRzTnprUUk3QkttR1hya3ZkRFR6MzBxbWVSYm8xZDJSRk43eDhMYUN4LUVzOHp1UkFCNGM2dVpCbWgxeEE?oc=5"
-  },
-  {
    "title": "프린시펄 파이낸셜 시스템 장애로 여러 기업 퇴직연금 이용 차질",
    "source": "TradingView",
    "date": "12.11 21:49",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SVkl1amdKZXpVaXdNeXNZRktxaXdsRWQxeWNrZlNDMmxPZ3hxMEtJbUhJMjVMNjhjZjlkemtuWmN0ZGE0UzlGaHZTZUxiY1dBUVI3RFo5UHBHaWwySDk0Z3FKUGxFV3hyTVpzcGI2UDFWV1lyNE5R?oc=5"
-  },
-  {
-   "title": "2026한국광고대상 최우수상 - 퇴직연금의 우수한 경쟁력을 ‘답 하나’로 압축",
-   "source": "한국일보",
-   "date": "12.11 20:20",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkdzVoeUdreEtBRDJXUTkyeW1ubHFDY3kySVV4YWpZQy1Ueno4V2stZl93WXQ1eDExUDZGczlpa2IyYWswelVyMW5nU2dXZlhEZnhSNzVibXRIZFVlQkNqaC1OTU85UFp2WUc0MmMybGs3RzjSAXNBVV95cUxQZHc1aHlHa3hLQUQyV1E5MnltbmxxQ2N5MklVeGFqWUMtVHp6OFdrLWZfd1l0NXgxMVA2RnM5aWtiMmFrMHpVcjFuZ1NnV2ZYRGZ4Ujc1Ym10SGRVZUJDamgtTk1POVBadllHNDJjMmxrN0c4?oc=5"
-  },
-  {
-   "title": "현대차그룹 퇴직연금 선호도조사에서..미래에셋증권 존재감 부각",
-   "source": "초이스경제",
-   "date": "12.11 18:48",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZnBYODBaVDF2WTI1dk1FV0JBYnFVTW9WQVZEbFIwUWF0akF4OUViSHhOLXBodDAzWEw3eGVFVEhFUzBMODlaRWZzX0I3UjM0RFhZODBHcVl0bllLM0psVnZwdjIwQ1ZuczJ6Tk9Jc9IBc0FVX3lxTE1mOUowUFI2cEo2M2g4TUhQYTNWVWZ4enByU3c3VUFrb0FUMzFGZ2taMEVWVnp4SnZtSjhVeEViNWJ5VHBKVTVaSHF3dEJGLXZ1a0FCYWZEWm1LRk1JWWw1UUE3SHF0T3d4ckY2NlREZl83Vnc?oc=5"
-  },
-  {
-   "title": "[인사이트] 퇴직연금, 적립에서 운용으로…현대차그룹과 미래에셋증권이 보여준 변화",
-   "source": "데일리팝",
-   "date": "12.11 18:34",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0d0VXRGZpampTdkZTSEhZblU4Z1RxZ3VFVmNvRkxmeXBBTGZSMEd5d2hUeDRMY1Bza2UwMFBjUFAxZm1DMUVMZDJQZ05Vc1JrTDNjb1E4T1ZiT255aU9wd2RNMlVMUjJT?oc=5"
   }
  ],
  "bids": [
@@ -579,7 +579,7 @@
      "title": "롯데손보, 신한금융 편입 앞두고 희망퇴직 돌입",
      "source": "PRESS9",
      "date": "12.14 08:48",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pb2VOUENhWWVYeTJKOVlNSUZnWWtDcko0LUtZTUVFT1c3Nnl4ZV9SSmdnSWhKX3gtOTctLVUxa0wzTFdmLXlpcGIxc00zZFBDN19zNGZ3d04yOEE3ZC1SUGU3ME5IQQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bHBzQV9pX192b2hMZHp0djUzRWtKeWJGUGRNcGdzM3VJTVJOakV5c3VmYlJIMTNRWHgwa2V3WHFJQy1jcjVwa1hiNm0zcHFKTFh4RzJrLW5iTlJRaU5xcW43OGM?oc=5"
     },
     {
      "title": "술도, 음료도 안마시더니…롯데칠성·코카콜라 등 도미노 희망퇴직[얼어붙은 유통가①]",
@@ -609,15 +609,21 @@
   },
   {
    "company": "신한은행",
-   "count": 9,
-   "people": "669명",
+   "count": 10,
+   "people": "",
    "latest": {
-    "title": "신한은행, 역대급 실적에도 희망퇴직…669명 이어 또 감원",
-    "source": "https://www.ppss.kr/",
-    "date": "12.11 18:05",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05dld5Smk0ei1OQ3J2MVdQYl9tQjZwa3VmNU5pSW5XT0lkOUxIZUJ5bi1jeWV3ZDdFZ3pKYlBzOGZlRGp6a0pIc0cwVVU0b1ItMFJMZXJka254dEpXOUxBLVBuUzc?oc=5"
+    "title": "정상혁 신한은행장, 역대 최대 이익에도 희망퇴직 접수",
+    "source": "CEO저널",
+    "date": "12.14 12:20",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPMmdHRXlVN0JoeEJucVNaTVZnS0htTzRGY185QmZEaERrMVQ2ckRnUzNpaG1SNXc0ZlpuaGpld0pmV2g2WkoxV3EydXJ3YlA4dFIza3RjclZFcDBDcG1NS1ROenVMazNrN2dn0gFrQVVfeXFMUE8yZ0dFeVU3Qmh4Qm5xU1pNVmdLSG1PNEZjXzlCZkRoRGsxVDZyRGdTM2lobVI1dzRmWm5oamV3SmZXaDZaSjFXcTJ1cndiUDh0UjNrdGNyVkVwMENwbU1LVE56dUxrM2s3Z2c?oc=5"
    },
    "articles": [
+    {
+     "title": "신한은행, 역대급 실적에도 희망퇴직…669명 이어 또 감원",
+     "source": "https://www.ppss.kr/",
+     "date": "12.11 18:05",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05dld5Smk0ei1OQ3J2MVdQYl9tQjZwa3VmNU5pSW5XT0lkOUxIZUJ5bi1jeWV3ZDdFZ3pKYlBzOGZlRGp6a0pIc0cwVVU0b1ItMFJMZXJka254dEpXOUxBLVBuUzc?oc=5"
+    },
     {
      "title": "신한은행, 희망퇴직 접수…근속 15년 이상·출생연도별 대상 확대",
      "source": "미디어펜",
@@ -641,12 +647,6 @@
      "source": "연합뉴스TV",
      "date": "12.11 17:20",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CVVJ0b1lwQVExcGpSWlRZbG5maFI4XzZ5dExhdy1Yc3dVX3cxMEZPZTgxbUdLa0sxRWV6RjFXbEhydVVzM3lVZ09RVW1PZE9uLUxFNnJRSnhPdzZ0eVI1NkF4M3ROdE0?oc=5"
-    },
-    {
-     "title": "신한은행, 근속 15년 이상 대상 희망퇴직 접수",
-     "source": "노컷뉴스",
-     "date": "12.11 17:05",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xSTBOSEpZWnBzTFpjcUluQ0NvQ0ZrTHkwUzlDVFVHRTBrLXE5U0tnaU9CLV9ZSmZCeGttekRIdDA1bG1qUWFNOTUxUlZTMFc3ZHc?oc=5"
     }
    ]
   },
@@ -713,8 +713,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-14 18:24",
- "news_updated": "2026-12-14 18:24",
- "bids_updated": "2026-12-14 18:24",
- "updated": "2026-12-14 18:24"
+ "retire_updated": "2026-12-14 20:25",
+ "news_updated": "2026-12-14 20:25",
+ "bids_updated": "2026-12-14 20:25",
+ "updated": "2026-12-14 20:25"
 }
