@@ -621,7 +621,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803949&bidPbancOrd=001"
   }
  ],
- "notes": [],
+ "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다."
+ ],
  "sample": false,
  "retire": [
   {
@@ -706,7 +708,7 @@
      "title": "신한은행, 근속 15년 이상 대상 희망퇴직 접수",
      "source": "노컷뉴스",
      "date": "12.11 17:05",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xSTBOSEpZWnBzTFpjcUluQ0NvQ0ZrTHkwUzlDVFVHRTBrLXE5U0tnaU9CLV9ZSmZCeGttekRIdDA1bG1qUWFNOTUxUlZTMFc3ZHc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ITEk0YXpoR25nVzRhbldWRXJvLU1LSDk5WlFzbEFGVzd6ZmdkcDBMeklVbk1aLW9POGFEek5lN0tLeTZKMDdnNFBHYXMxeC0wbldtWTh4MXc1NDUyVVB3aS11M24?oc=5"
     }
    ]
   },
@@ -785,8 +787,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-15 14:06",
+ "retire_updated": "2026-12-15 16:07",
  "news_updated": "2026-12-15 14:06",
- "bids_updated": "2026-12-15 14:06",
- "updated": "2026-12-15 14:06"
+ "bids_updated": "2026-12-15 16:07",
+ "updated": "2026-12-15 16:07"
 }
