@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "ELB 발행 1위 한투증권, 퇴직연금용 12월물 신규 발행 중단",
+   "source": "머니앤로",
+   "date": "12.18 08:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4N01zaF90a2hNNDVwaHZZNHlNSzNkRVlTQXY5dFU4b0RROFQ5bXJ3eElPUGFBT3lZcnZLc1hJeUpYeGdHWFJzS2xnZDVORTJXa3RMZllTSjZtSnNzcXgzUXJmZG0wMVFmRkpFbw?oc=5"
+  },
+  {
    "title": "실무 닮은 150조 은행권…증권가 이어 공정위 퇴직연금 조사 '촉각'",
    "source": "인베스트조선",
    "date": "12.18 07:01",
@@ -23,12 +29,6 @@
    "source": "머니투데이",
    "date": "12.18 03:54",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13MDBiMHFwQUFUZWdFODNUNjhnbXBGQTdRR2F1eURTRlRfSzgyQk1IWGJMSTAyVFo0QU5WVWlnTjRCbDZrV3BlUVZ1Z0l1R2J4SWhxX18xSWxqdmhrdGd2WGM4UzZrdy120gFuQVVfeXFMUFhxQjY2c19QWWZ2T2RwcjlQbU85TjFteDlFU0FoZnFldDJQMnNrQ0hma2VvZ281eHRYNmhkUExKOGNnNnVmc1h0RUpScGRtTjdzckN0cUg3TmlWT2E2RzJJRDJoc0J1T2k3MEVYMnc?oc=5"
-  },
-  {
-   "title": "확정급여형(DB) 수익률 제고를 위한 간담회 개최",
-   "source": "서울Pn",
-   "date": "12.18 00:04",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0pseThNY2piT1cta2xxYU5aenlTVHJxWTZhaGV2Ukl2ZjdORjRlVzd4eFFKWTBMNlU5Q29fNy1VUXhGQlBXZ3pUQUl2RDNfS3VUVG56WGRPcl85MjI2NDhRd0N6SnNKeWhIVFpEWFpLWkJ4VWs2ZXA1S2NEMG5YX0xoOGU?oc=5"
   },
   {
    "title": "하나금융, 기금형 퇴직연금 선점 나서…시장 경쟁 격화",
@@ -151,12 +151,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTS1lXZjYtY2tBYm15dVZMb1lZQkRIOFgwbElFU2VhUEJiOTBXZzdETTBpZDNVWFRxOXN3Z3NtWE9VV3M0MjhoYlNiVWx0YUdSbnJ3cW12M1g1NUVMbjUtY2F4ZG1jQS1NTmc?oc=5"
   },
   {
-   "title": "퇴직급여 사외적립 단계적 의무화 법안 발의",
-   "source": "한국세정신문",
-   "date": "12.17 08:47",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zTlJ4Qk0zd0h6SW1WTHh6WkVpWXlTbWU0MkdqSnNFZHJ0TXhEeVE5d1V2N1pYMlJxTXVQeW1tWENwYkNVYTRjeUllQUtBUkpJMEN5aUJfWF9ERzA4bWFXckZxcmlFYzQ?oc=5"
-  },
-  {
    "title": "신한투자증권, 퇴직연금 원리금보장상품 수익률 평가 최상위 선정",
    "source": "인더스트리뉴스",
    "date": "12.16 18:02",
@@ -199,12 +193,6 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTeUFHWnJxR2tBNTZZeGQwTWg1NVBQblZtTUlYbTc3R1o2WTNKUUVQWFQ0T0pTZ1lvUlhVVEczR1pQUVpHSjdGSktsdVFBVVk0VjBTNl9WUUVWYkdzUEtoUkU4anl3TWhsQUJwdjBqR19vQQ?oc=5"
   },
   {
-   "title": "“수수료 부담 낮추고 수익률 높이고”…신한투자증권, 우수 퇴직연금사업자 선정",
-   "source": "매일경제 마켓",
-   "date": "12.16 13:57",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Sci1iZEY4NU01UU42dmdnYkRkOVRwUVNCb2VfNXF5TW9uMGx1Vl9vU3dFMkR5Uy1fM0s1ZkhYcVlmOVRLWXhSQXZ5SS15NDJoRFE?oc=5"
-  },
-  {
    "title": "퇴직연금 ‘아는 게 힘’, 신한銀 제1회 도전! 연금벨",
    "source": "스트레이트뉴스",
    "date": "12.16 11:41",
@@ -245,12 +233,6 @@
    "source": "조선일보",
    "date": "12.16 00:36",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYU4zeUY4WTRObWxiUzJVUElqRzE4T0xkYkt5RXExcTA4NC1iOVVwMnNZQXVwWEVSMS1UTXFBTnFWTjR4R01NYmlWUUdqM3N6MW1tT0lFcWZPM1h4MHZKbE1oSVZZMVFBNHVCaXlEM2ZmZ2ZlSHZ3T0RxX05KbjJZNG1Qa1UyMXllb2RjWU5B?oc=5"
-  },
-  {
-   "title": "증권사, 퇴직연금 수수료 제로 시대",
-   "source": "비즈월드",
-   "date": "12.15 21:37",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tZFg3SXdDeFlrZllTSFpidFMwZjhDVnFaZ0pnVlVwUTVPTWhTdHlBYXo1U1U1S0M4czVTemlybE1LREVCVjFPQVpwUUFrMEhma1hUTHMzTkVzZFJtSkNBWHluYWo4V3pzekE?oc=5"
   },
   {
    "title": "노후보다 내 집…퇴직연금 2.2조 헐어 집 샀다",
@@ -298,7 +280,7 @@
    "title": "집 사려고 깬 퇴직연금…주택구입 중도인출 '역대 최대'",
    "source": "뉴스토마토",
    "date": "12.15 18:20",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00UGx1dkgzc3ZDbUdEOHhaSmlhemhKazA1bF9MRWEtWFNwZG5vY0pGWTZYVU9DV3FZdWZnWE1RdmJLdFNJOHNOVFdzUEh2VzZIejJwNV92ZmN4ODIxYl9jWQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ySzN5cXllN1ZyLVo1aEdyRUpRTHN4YjRsMDQ3QUdXZmdNRmFGVmotRXNzV2xjMTV2emJRNF9wYnhWNWhwalNDZFVRMEt0VThSdmtvc19EVzVsaGpNT1dUZA?oc=5"
   },
   {
    "title": "국민연금, 미래대응기금 투입 제안…퇴직연금 공공기관 진출(종합)",
@@ -433,6 +415,12 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVNGUDU4ckdPVldQMlhlLURmYUdUUW9rc1BlcGxkRkEtZ3FDX2JRVDdxdDdvWkpIY2k1QmR0UXo2OFZvZEowdDN0OElLT1JrZWlsYVJ3LXZ5RWZXRWNvMmNNSXhVZFRQR1VnWnd3d3VKYnd0VVJmZHU0dldrZU5PNTc1VkhtQdIBmgFBVV95cUxOZnJzUl9rQTN2X1I4QTdzY0dCY2RSa2l3cUVlWkNRdlBnSkprbllUOXE3MmR2R1hybjg3TkFETUJmSmN0THphcE1kckZuclQ2R2J0UlhhM1pQY0tISDFwNmpHdjZvb2s5Z21PXy02ZVBHTnFyZzdfcnA0YkFLN05iNFlsWnQ5SzE4VWhXZ2N1TEkwWF9YYzQwcm9R?oc=5"
   },
   {
+   "title": "집 사려고 퇴직연금 깬 사람 3만9,000명…역대 최대",
+   "source": "데일리굿뉴스",
+   "date": "12.15 13:43",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01SGN6TGdEZlYzVkRXWWJsanhlc054ejhmRHFuNEVLQnhhdWhBbkt6aUkwOGlfYzhubzlqR2MxSGxzMENiSjBEcXluSE5TS3JEeXdsM2lCa3Joc2xBMHo5c0FDMy1FZUdFZ016TtIBcEFVX3lxTE9vSTg4ZktQQkc2NVh3bklpZWRoVGdVS2pVYzR4WTBQTlZwNEJlLUszal90UVBRT043S2Vtc2dSeEhGNlFOT0hzUkc5NU5BQkRkTVNCZjFVMENyaEwwZERQUnhkN2JtWlV4cTN1V3QzaGY?oc=5"
+  },
+  {
    "title": "김성주 이사장 “퇴직연금 운용·1인 1연금 추진”",
    "source": "전자신문",
    "date": "12.15 13:40",
@@ -449,6 +437,12 @@
    "source": "한국경제",
    "date": "12.15 13:19",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ScFR5dWJUM3Roa2dnM19rUGNYbEJob3hHT3djMktUYU1oXzJ4MFJaaEFxMWFBRzJvWV82Z3hHQy1yLXQ3Nl8tckhDYkgyMFR0bHN1cmV2UUt6QQ?oc=5"
+  },
+  {
+   "title": "김성주 연금공단 이사장 \"퇴직연금, 국민연금 참여해야…공공기관부터 시작 계획\"",
+   "source": "뉴스핌",
+   "date": "12.15 12:40",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBISDFhU19hTnhhS2VBWUoxcDFzRTBSdmF6UVhxMER0aWI5czlscTBBVHJ1bkdDZjg0X0lsSDhBdDMwQmctNnhQV3F4R25VcWxscGtfbFZxb1pCX2hZ?oc=5"
   },
   {
    "title": "김성주 국민연금 이사장 퇴직연금, 가입자 이익이 최우선…리밸런싱 소모적 논쟁 끝낼 때",
@@ -548,14 +542,12 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [
-  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
- ],
+ "notes": [],
  "sample": false,
  "retire": [
   {
    "company": "신한은행",
-   "count": 10,
+   "count": 11,
    "people": "",
    "latest": {
     "title": "신한은행, 희망퇴직으로 청년 채용 여력 키운다",
@@ -571,12 +563,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hREZPa3RrMHBOWFhsQV9OZWR6dTQtQUVNdnNCTnppamdhREd1VW9Ia3JObHlreTkwSUVUQVhzbzYyYm9HU1hVVHRwc2tHX04ydWE4T09STGpOOWZ5ejJHa0VvSHVHWWs2ME1GRA?oc=5"
     },
     {
-     "title": "신한은행, 연말 희망퇴직 실시…일부 직군 1987년생까지",
-     "source": "뉴스저널리즘",
-     "date": "12.16 18:12",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81YnlhOElUV3Y5Ym1TaWxjOEhaaFBLdWdDQkxuYndrbk5yMUEtUl85Y0h4Vi1CM2E2TS1nbm1pblJYdjk2Sng0c3hWR00xb2I1MWljQkpVUFpnbjJyUk5UZ3J2VVJ3SFkzOUJR?oc=5"
-    },
-    {
      "title": "신한은행, 근속 15년 이상 희망퇴직 시행 … 만 39세도 대상 포함",
      "source": "뉴데일리 경제",
      "date": "12.16 17:17",
@@ -589,6 +575,12 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0TGNUclpGR1Y4dnVLMkhQelZMWk56dFh1VE1Nd1JOQ0V3MWN6MHdfYm5pRXBDbjBKcmVnQUs3cWgwaWdJMkNRN2l2NGpCOThwQTJGWmk3S280N29VNC0xT3VHalpOc09qN1ZpSzFn?oc=5"
     },
     {
+     "title": "신한은행, 연말 희망퇴직 실시…1987년생도 대상",
+     "source": "아주경제",
+     "date": "12.16 17:04",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yYklDQlNUdGNPMERGY25TUjJ1Mlp5c3M5VHdaYVN4VVBiZXdiejVzQ0RicExzZlYwcFl0YlRobjhpcVZ0SEZfYmhIcThZZFljRW1zV0Q2bTI0UdIBWEFVX3lxTFBXLTZucVh4bGJXVGNvbnlDT0RxWG8tcGVEOGY3Yy1Yekp0UkQxelhBMTh4NFNGWU05aHJIZ0MzLXdSQ0NaRUhZTzNYV3BPWEotckRnZGwyY2o?oc=5"
+    },
+    {
      "title": "신한은행, 희망퇴직 실시…근속 15년 이상 직원 대상",
      "source": "스마트투데이",
      "date": "12.16 17:00",
@@ -598,13 +590,13 @@
   },
   {
    "company": "우리은행",
-   "count": 9,
+   "count": 7,
    "people": "",
    "latest": {
-    "title": "우리은행, 40대도 희망퇴직…2.4조 순익에도 인력 재편",
-    "source": "OBC 뉴스",
-    "date": "12.17 23:54",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcjc5QVZnTWQwMk0tSG1tQVlZV215YjlPWjY3M1IzVWhKeGxsMTE1ZE96UGxvV0pXTzlvUWZNOGJEYmVfN2UyQ3oycFFwU3h3NXRTNnFJMkttZlFzTlhMOU5xTFJQd0YtLUE?oc=5"
+    "title": "우리은행, 희망퇴직 실시…기본급 최대 31개월치 특별퇴직금",
+    "source": "SBS Biz",
+    "date": "12.18 07:11",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lTXJiQUNiZUloMVRYZUNVR1lMcjVBU0hKLURGSFFWXzBzcjNWcmpuS3VnMnpPa2gwVU9ScEk3eG9qUTVCSE5PZmxzT01UeHc2c0dR0gFYQVVfeXFMTW1UNnF1X2NqTnhTVTc4YllCWWFzSkhvcElmaElQUVhUcTVhaVVqYm9hMm9oX0JMbFVxRGxvUTFwNUloUUpiOHlhUDVsZTFwR1J6a3FyVzVVTA?oc=5"
    },
    "articles": [
     {
@@ -612,12 +604,6 @@
      "source": "생생비즈플러스",
      "date": "12.17 21:03",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtaVlXZEliUHVMTUxQdmRHX2ZCeVMtZld0MlhRdmxwYWNySkUzbzZNYjd0LUdKMDZ3LXlhYjVWYU5wZHZ1SU1hUUJBZXQzTzRzTXJya01xaTZocXlqa3NYSEpuektNeDBYN1BCSg?oc=5"
-    },
-    {
-     "title": "우리은행, 희망퇴직 실시…최대 31개월분 특별퇴직금",
-     "source": "뉴시스",
-     "date": "12.17 21:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sWG90YlQ0QzVyX1FtdTAwY0htNGtzSEJOR3RZRnBjbTJ3cTRWMjd2LUtIdUl1Q1FsWThLeEhCbHgwajRsTVgtaDR5STlqWERNVjRxcE16d29hc0ZDZll4bNIBeEFVX3lxTE5JZElCZUl0RlNWWnRpS3NFckx2MTYzTlEzUWw3cTJfVnJNN2wtT25aQUYtNy1LUnVYek9oNjFKaXhGcVlCTTRyNWduNWdKXy1pSVFIQ3hmNkRHd1k5QzJVTGhTR3l0Y2pVYWQ3UVdoS01ZZ1loOUVpSg?oc=5"
     },
     {
      "title": "우리은행, 40대 중반까지 희망퇴직…기본급 31개월분 지급",
@@ -632,16 +618,22 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pZXdYazFLdFUtV21pazdXU2NJdnFhOVB3eXRmcVN5dUtlQ0VQdkVLSVkwYWN5ZG1ueE5VWGtETUp5TDBnekN1V1hud1NMUlBTbnNoX0lNZ2tjeGktRnBaYjF5S050UjUwNXNrdHo0VdIBc0FVX3lxTE02Qm1aR0Zuak9wV2Y0TEJkS1dlVGVaM1JjRUJsSk4xTnZkRXpPWHdQSk9WNWVNWEF4RWNnNFl0SkVKaFRVeTZfSE9wcF9EUnNIMnpHdU95MERla2dqZGdTNWFadEM1ZjVuOW9WLU1YeUlEZTA?oc=5"
     },
     {
-     "title": "우리은행 희망퇴직 28일까지 접수…1972년 이후 출생자 ‘기본급 31개월치’ 지급",
-     "source": "세계일보",
-     "date": "12.17 18:07",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jbWNabkw1YjFpU0tSenRKdXVBaEdXWngzSk5JX25YWlZWWG80anpiUUVxTS1XMC12dXVYQUJiZHBsbzB3N29FSldSVVZVdkMzZzdZanNXano?oc=5"
+     "title": "우리은행, 45세 이상 희망퇴직 실시…최대 31개월치 기본급 지급",
+     "source": "머니투데이",
+     "date": "12.17 17:56",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uaU45MnZFdTZGNWdqa2kwY3h4Q05Ba0dpWDM2aHUwVFhZTjlKNno5SFp6cFdxUGlFY2NSaW5jaHBNUHkwdEdKbWJhV3NkNHgyMXRkcS1mekM4b1ZuVGlleFdRSmdjemh6dHdJ0gFwQVVfeXFMUFB4UEg0TnBKeEtlMHU5Z2M0M2luNklzV0F0RXlUZmZoNFNLMnUzS3ZhbWdHVF8yMnRfMXF0ZFppa1J4Y21XLXJ4dFl1UWkzcS1rX2pNb0lSQ0hTRWUta0dXUzczSU03bTQxdmkwb1pMWQ?oc=5"
+    },
+    {
+     "title": "우리은행, 희망퇴직 신청 접수…최대 31개월치 특별퇴직금 지급",
+     "source": "뉴스1",
+     "date": "12.17 17:42",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84YVNsWmk0NUhzNWtHX1VTUTRHeHkxQ0tMQmlSenBKVDlkZzc0RlV0bFVzMnBtZHJOZVFjMVdGdWpabnlSZHh1LWVjcEgzRXVrbjE3am1vOGpmalNOUHhsX2ZR?oc=5"
     }
    ]
   },
   {
    "company": "롯데",
-   "count": 7,
+   "count": 6,
    "people": "",
    "latest": {
     "title": "롯데손보 희망퇴직, 신한금융 '실질 인수가' 낮추기 포석",
@@ -720,15 +712,33 @@
   },
   {
    "company": "기타 기업",
-   "count": 49,
+   "count": 52,
    "people": "",
    "latest": {
-    "title": "은행 희망퇴직 나서는데… 10년째 구조조정 못하는 국책銀",
-    "source": "아시아투데이",
-    "date": "12.17 17:47",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WNHpEMWZzMnQta3BTZV9UWFRzazZDeGpQdjgyRmlFXzBJQ1NOSUZDeElDN0Z5djhKOU52Xzl4aWU0ejBjQkN0eXkxLUFyUjVKcms0SU9mT3hEcng5SUJpbFVzd0tKVUJlYWVhM0Vn?oc=5"
+    "title": "\"SKT, 대규모 희망퇴직에 4분기 적자전환…내년 이익 반등\"-IBK",
+    "source": "한국경제",
+    "date": "12.18 08:22",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pMXV4MXFLYVY4NkN3Y0tvQmdncHdOYkJyemx0TU9Id3RDRGV5LW9jeG1vQVdHRnVNZXhMWTU3QmFleUprUFRSTGdSNkJmVzZEZmYzREV0OEhxQQ?oc=5"
    },
    "articles": [
+    {
+     "title": "IBK증권 \"SK텔레콤 4분기 적자전환 전망…희망퇴직 비용탓\"",
+     "source": "매일경제 마켓",
+     "date": "12.18 08:18",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xaWZfa1lWN1dMREFZSTRHbzRwQUhLNVBxLWVmU2E4Tk80VGhKN0hLVTVMTDI1anB4cTRLdU4wb3QtekowNnNMRlZkejRKdDNLY0E?oc=5"
+    },
+    {
+     "title": "IBK투자證 \"SK텔레콤, 희망퇴직 비용 털고 내년 큰 폭 이익 개선\"",
+     "source": "이투데이",
+     "date": "12.18 08:05",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ycmhBMUI1X2JoeFpLZ3UzS3lFaUduUDluQUpyejdKdzFEUFNmOXhlcGVBX1FDT2ZDRUJNMXg5ZkUyTzE0MGRUajF3SVhsTlZmcGNnTA?oc=5"
+    },
+    {
+     "title": "80년대생도 짐싼다...AI發 은행권 희망퇴직 러시",
+     "source": "쿠키뉴스",
+     "date": "12.18 06:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzMVZiZ3RoQkxPOWZtY1ZGVTRibUk2RTVsTGY0eUJqWVVETkJIa1UtSmsxVndYNDRVUGVLR2NRMGRxUHF6ZlI1dGxEQ1VOTjM4SVVxVmZSdDZxVzBaWDM5WlAxcw?oc=5"
+    },
     {
      "title": "연령은 낮추고 보상은 높이고···'역대급 실적' 은행권 희망퇴직 칼바람",
      "source": "서울파이낸스",
@@ -740,30 +750,12 @@
      "source": "이코노미스트",
      "date": "12.17 16:03",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kS08xazVWYUp6aWJrSnBtRmNrTnVhZnowOWE0UFVHaWRfd0Nrby1wY0M3OXltLXBjdEdnS3JxbVVhTC1JdUlJaG9kalNLRnFWbS1NOGFMSFFlSGk4b0lVOHBB?oc=5"
-    },
-    {
-     "title": "대신증권, 희망퇴직 대상 확대 \"배려 차원\"…노조와 '사전협의 부재'",
-     "source": "FETV",
-     "date": "12.17 14:51",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XSjFRT1J4Rld6RzkxRDRHa2JKcndRT1A3S3JWajRzN0F1VGdpSmlDclNFVHpneTZPS3JpZnh4SVZpSTEtRXlBRTdza2JSM0ZhOE5KRmFlUTduSm0xQ2h4NC0xc1RibDI4?oc=5"
-    },
-    {
-     "title": "영업점 인력·신입 채용 동시 축소…은행권 희망퇴직 본격화",
-     "source": "매일일보",
-     "date": "12.17 13:38",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SSV9NcUhsNWFYUWFJSWFWNmxFckd6MWhTeFFBUDI2VHpVMmxLeHdHLXVad05lWllEVTJLWnRxSmpyN3BPb09pb1dUN3NkLS0wMm9VYlRXM3BIT1NhclJXemVhdFI?oc=5"
-    },
-    {
-     "title": "“국책은행도 희망퇴직 길 열어야”…정부 규제 완화 목소리",
-     "source": "디지털데일리",
-     "date": "12.17 11:28",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEd2RhRFU2aGFZX2FzYkt1dDJEdmMxOHc3OUdCbjBoemRwTGROMHRKM1dYVzlBeXhYd1YxRnc2OXVPYzlkQThuRHdNRkVCTlhlenRDVDZhX3E5MEdobTBoXzZTTTY?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-18 08:19",
- "news_updated": "2026-12-18 08:19",
- "bids_updated": "2026-12-18 07:54",
- "updated": "2026-12-18 08:19"
+ "retire_updated": "2026-12-18 08:51",
+ "news_updated": "2026-12-18 08:51",
+ "bids_updated": "2026-12-18 08:51",
+ "updated": "2026-12-18 08:51"
 }
