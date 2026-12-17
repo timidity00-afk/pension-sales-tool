@@ -3,7 +3,7 @@
   {
    "title": "15조 달러 퇴직연금 문 열렸다…가상자산 편입이 바꾸는 미국 금융 | 엠블록",
    "source": "매일경제",
-   "date": "12.17 21:25",
+   "date": "12.17 22:55",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45Z2JrOHhSejJyay1IWWZiRC1SdzNtOUkxRl9BOUdhUURCdGx0Zng4eUN3b0lub1NJMEptdHk5RE13eDRRSGxaQXdDRWt5T2ZLakQ0?oc=5"
   },
   {
@@ -73,12 +73,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmaW1DYVJybkdPdkx3RkFLV3ZFRnVWYlgwaVZmaTBrZV9Kbl9wUTc3ZUhEX1NLUS1XczhqZXl6MkphY3JaeWJxd3ktcUpBT3ZCVmFhd2Z0U0E5Q0tPelFtcFpGR01aUWllYXc?oc=5"
   },
   {
-   "title": "공정위 조사 여파…‘ELB 발행 1위’ 한투증권, 12월물 발행 중단",
-   "source": "미주중앙일보",
-   "date": "12.17 16:17",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVZEhsS0twd1hITkxpSjZIYnA2VjFWdGRxN21iN0Q2V0xrM3ZYTXVSbHRvUnpuQ3hUaml1d0pfMmdiWFEyaDIwdXhkXzFVSFNSdElPbnoyM0ViUmxJLVZnZXF3?oc=5"
-  },
-  {
    "title": "중장년층, 집 사려고 퇴직연금까지 깬다…상급지 진입·갈아타기 나서",
    "source": "자유일보",
    "date": "12.17 16:00",
@@ -143,12 +137,6 @@
    "source": "뉴스데일리",
    "date": "12.17 10:17",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaTzk4QnZrRzk3M1FKbGdxTUNFNlBJTGc4MlR3NmJQMHBaeDlCMmlsWGRuUjg2bUxKMUgxSDFNano2RXd5SVpGUEg3WVJSWkdlNVdHT0JGZ0duVkFRaWEtZWFMQWZYeERWYUhB?oc=5"
-  },
-  {
-   "title": "삼성금융 “모니모에서 예·적금부터 연금까지 한눈에”",
-   "source": "디지털데일리",
-   "date": "12.17 10:13",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aZi04RnlqVUJVMkZQeWU0MExLWERfd0l1by0tUEtPXzNETHl2cXFZVkZjX1F5WmtvVXZvLXBQN3NKT2FzZzdYRUxYQ2p2ZXFHVnMwS0dzd2NRam9wNHVCZDF5M2k?oc=5"
   },
   {
    "title": "issue｜퇴직연금 막히고 항공기 결항…美 디지털 인프라에 무슨 일이",
@@ -433,6 +421,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xc3JsdFk3TVAxS0hRamZNZE8zR0lqQnQ3Y2M3cktSRnp3RmJ1Nm5wa3dtOUZ0LVlyWU1LOVpac3F5NmxFMl9SM3RpR3dMSFBleXZ3cnlVdzBhMEE0c2VYLUotSlc?oc=5"
   },
   {
+   "title": "김성주 이사장 \"퇴직연금, 가입자 이익 최우선…1인 1연금 개편\"",
+   "source": "cpbc News",
+   "date": "12.15 15:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mYWgzNFlGNzh1dmFnNExoaXRpMVVLSmpTYmx0ZmtFQ2p1N2pJWHBjVXMwWmhnYjJzLUNkd01xWU9wT3hXTXg3ei1RclZ0QTJJ?oc=5"
+  },
+  {
    "title": "퇴직연금 적립금 500조 원 돌파…IRP 적립금 ↑",
    "source": "KBS 뉴스",
    "date": "12.15 14:38",
@@ -554,7 +548,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
+ ],
  "sample": false,
  "retire": [
   {
@@ -602,7 +598,7 @@
   },
   {
    "company": "우리은행",
-   "count": 6,
+   "count": 7,
    "people": "",
    "latest": {
     "title": "우리은행, 희망퇴직 실시…최대 31개월분 특별퇴직금",
@@ -630,16 +626,16 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uaU45MnZFdTZGNWdqa2kwY3h4Q05Ba0dpWDM2aHUwVFhZTjlKNno5SFp6cFdxUGlFY2NSaW5jaHBNUHkwdEdKbWJhV3NkNHgyMXRkcS1mekM4b1ZuVGlleFdRSmdjemh6dHdJ0gFwQVVfeXFMUFB4UEg0TnBKeEtlMHU5Z2M0M2luNklzV0F0RXlUZmZoNFNLMnUzS3ZhbWdHVF8yMnRfMXF0ZFppa1J4Y21XLXJ4dFl1UWkzcS1rX2pNb0lSQ0hTRWUta0dXUzczSU03bTQxdmkwb1pMWQ?oc=5"
     },
     {
+     "title": "우리은행, 희망퇴직 신청 접수…최대 31개월치 특별퇴직금 지급",
+     "source": "뉴스1",
+     "date": "12.17 17:42",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84YVNsWmk0NUhzNWtHX1VTUTRHeHkxQ0tMQmlSenBKVDlkZzc0RlV0bFVzMnBtZHJOZVFjMVdGdWpabnlSZHh1LWVjcEgzRXVrbjE3am1vOGpmalNOUHhsX2ZR?oc=5"
+    },
+    {
      "title": "우리은행 올해 희망퇴직 접수 시작",
      "source": "파이낸셜포스트",
      "date": "12.17 17:41",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PaWVzenNZQTdSSTQxTUZBTkFyVzZYZTVlYzg4ZGhpZU82dXBPNlBqSGRrclliMVVzQ1hDVmlTUk1oZS0zWFZTdkJWNFdxUjZwUDhaUTdCU0wyMUFVdEdFdHVIaER2RWJfRVVxNHRrY1g4UHFZ?oc=5"
-    },
-    {
-     "title": "우리은행, 희망퇴직 실시...\"1967~1981년생 직원 대상'",
-     "source": "파이낸셜뉴스",
-     "date": "12.17 17:41",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDRnFJeGdYQmY3Z2dwQzFuUkpQM2dSZnUzX3pPS092Ni12bmZTeHpzUmtaYjMtSk0xQ1hWUFhyRllvZG9OemZNMFJ2dlVkVEVCVUlWcEo0ZjJvQQ?oc=5"
     }
    ]
   },
@@ -724,21 +720,15 @@
   },
   {
    "company": "기타 기업",
-   "count": 51,
+   "count": 50,
    "people": "",
    "latest": {
-    "title": "은행 희망퇴직 나서는데… 10년째 구조조정 못하는 국책銀",
-    "source": "아시아투데이",
-    "date": "12.17 17:47",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WNHpEMWZzMnQta3BTZV9UWFRzazZDeGpQdjgyRmlFXzBJQ1NOSUZDeElDN0Z5djhKOU52Xzl4aWU0ejBjQkN0eXkxLUFyUjVKcms0SU9mT3hEcng5SUJpbFVzd0tKVUJlYWVhM0Vn?oc=5"
+    "title": "연령은 낮추고 보상은 높이고···'역대급 실적' 은행권 희망퇴직 칼바람",
+    "source": "서울파이낸스",
+    "date": "12.17 16:07",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JNWJ1UTVTQnBIT0RNSGhsY3hyelBra2k3aURIVWJaaDVLYVhMNjNOdXN2M2dnaW42SmtsSk5IbVpET2cwUTBVeTctSGVlX3JpckZPSlBaUGFnLUpLOVhCeTc5M0hoTjlXLXc?oc=5"
    },
    "articles": [
-    {
-     "title": "연령은 낮추고 보상은 높이고···'역대급 실적' 은행권 희망퇴직 칼바람",
-     "source": "서울파이낸스",
-     "date": "12.17 16:07",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JNWJ1UTVTQnBIT0RNSGhsY3hyelBra2k3aURIVWJaaDVLYVhMNjNOdXN2M2dnaW42SmtsSk5IbVpET2cwUTBVeTctSGVlX3JpckZPSlBaUGFnLUpLOVhCeTc5M0hoTjlXLXc?oc=5"
-    },
     {
      "title": "‘점포 감축’ 넘어 ‘AI 세대교체’로…은행권 희망퇴직, 달라진 풍경은",
      "source": "이코노미스트",
@@ -762,12 +752,18 @@
      "source": "매일일보",
      "date": "12.17 13:38",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SSV9NcUhsNWFYUWFJSWFWNmxFckd6MWhTeFFBUDI2VHpVMmxLeHdHLXVad05lWllEVTJLWnRxSmpyN3BPb09pb1dUN3NkLS0wMm9VYlRXM3BIT1NhclJXemVhdFI?oc=5"
+    },
+    {
+     "title": "“국책은행도 희망퇴직 길 열어야”…정부 규제 완화 목소리",
+     "source": "디지털데일리",
+     "date": "12.17 11:28",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEd2RhRFU2aGFZX2FzYkt1dDJEdmMxOHc3OUdCbjBoemRwTGROMHRKM1dYVzlBeXhYd1YxRnc2OXVPYzlkQThuRHdNRkVCTlhlenRDVDZhX3E5MEdobTBoXzZTTTY?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-17 23:35",
- "news_updated": "2026-12-17 23:35",
+ "retire_updated": "2026-12-18 00:28",
+ "news_updated": "2026-12-18 00:28",
  "bids_updated": "2026-12-17 23:35",
- "updated": "2026-12-17 23:35"
+ "updated": "2026-12-18 00:28"
 }
