@@ -458,7 +458,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다."
+ ],
  "sample": false,
  "retire": [
   {
@@ -625,12 +627,18 @@
    "count": 52,
    "people": "",
    "latest": {
-    "title": "4대 은행 평균 근속 15년10개월…30대도 희망퇴직 대상",
-    "source": "프라임경제",
-    "date": "12.18 14:18",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6RDdwc1pWblZZdGc3aC1tN3BlWFFhblVYSXJIN1VERUVuaFpzUFMxUUtjVDF2S1RheEZUYU5OMmJGUjhyLVNtVE9UcDhFbnZpcmRINjl1QnJZQ1VpU2IzSjdWLVZTZG1EN1RWR2tINDcxQQ?oc=5"
+    "title": "무용가의 길로, 은퇴로…MS 희망퇴직 택한 직원들의 선택",
+    "source": "시애틀코리안데일리",
+    "date": "12.18 15:19",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JWktjVEtQNUw5QU1pUHFTTkZveTVQWU1raXJlZlJrZExrNU9wMGlRYVg0dDB6VnAzcW0ySVR2MlpRNXJsbTNHSHlScVowVW10cnBiZ2VyTkZ5Tk05S1BBZ0NMbUFCUHRwaEJpYkc5UjfSAXNBVV95cUxPNUZpeFNXeXd0a0pkb1NkNXdVRGNXMjBCQzJhbkFGNGpTcnhuRmlhTjNKcjRzRmVvSVdjNzIyb29jTWgxMElhM2NzN2ktOW0xZ1hxcXQ5aGVXRkF6UENxUFNKZ1U3cHVyTGJxenZwV0EzWnY4?oc=5"
    },
    "articles": [
+    {
+     "title": "4대 은행 평균 근속 15년10개월…30대도 희망퇴직 대상",
+     "source": "프라임경제",
+     "date": "12.18 14:18",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6RDdwc1pWblZZdGc3aC1tN3BlWFFhblVYSXJIN1VERUVuaFpzUFMxUUtjVDF2S1RheEZUYU5OMmJGUjhyLVNtVE9UcDhFbnZpcmRINjl1QnJZQ1VpU2IzSjdWLVZTZG1EN1RWR2tINDcxQQ?oc=5"
+    },
     {
      "title": "IBK證 \"SK텔레콤, 4분기 대규모 희망퇴직 비용에 적자 전망…내년 영업익 48%↑\"",
      "source": "매일일보",
@@ -654,18 +662,12 @@
      "source": "잉크뉴스",
      "date": "12.18 09:28",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uOUhJN1FfYTBvbzhtVDktV19GNDZNaUpGMmlBeHAzWjhHY2ZwVFVZNW8yNWNaX0dybkQtazEwRDdBOFpfeERyTzIwZmhxMlFQZXFydy1WdElOUHVGSHAxcWpNWXZPZw?oc=5"
-    },
-    {
-     "title": "\"SKT, 대규모 희망퇴직에 4분기 적자전환…내년 이익 반등\"-IBK",
-     "source": "한국경제",
-     "date": "12.18 08:22",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pMXV4MXFLYVY4NkN3Y0tvQmdncHdOYkJyemx0TU9Id3RDRGV5LW9jeG1vQVdHRnVNZXhMWTU3QmFleUprUFRSTGdSNkJmVzZEZmYzREV0OEhxQQ?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-18 23:34",
+ "retire_updated": "2026-12-19 00:27",
  "news_updated": "2026-12-18 23:34",
- "bids_updated": "2026-12-18 23:34",
- "updated": "2026-12-18 23:34"
+ "bids_updated": "2026-12-19 00:27",
+ "updated": "2026-12-19 00:27"
 }
