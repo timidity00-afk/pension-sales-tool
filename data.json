@@ -440,9 +440,7 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [
-  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
- ],
+ "notes": [],
  "sample": false,
  "retire": [
   {
@@ -654,8 +652,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-19 01:58",
- "news_updated": "2026-12-19 01:58",
- "bids_updated": "2026-12-19 01:00",
- "updated": "2026-12-19 01:58"
+ "retire_updated": "2026-12-19 02:26",
+ "news_updated": "2026-12-19 02:26",
+ "bids_updated": "2026-12-19 02:26",
+ "updated": "2026-12-19 02:26"
 }
