@@ -458,7 +458,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다."
+ ],
  "sample": false,
  "retire": [
   {
@@ -635,7 +637,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 51,
+   "count": 50,
    "people": "",
    "latest": {
     "title": "MS 희망퇴직 선택한 한인 다이애나 김씨의 아름다운 무용가의 꿈 > 시애틀 뉴스/핫이슈",
@@ -677,8 +679,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-19 07:20",
+ "retire_updated": "2026-12-19 07:56",
  "news_updated": "2026-12-19 07:20",
- "bids_updated": "2026-12-19 07:20",
- "updated": "2026-12-19 07:20"
+ "bids_updated": "2026-12-19 07:56",
+ "updated": "2026-12-19 07:56"
 }
