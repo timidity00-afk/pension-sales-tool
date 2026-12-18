@@ -458,9 +458,55 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다.",
+  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
+ ],
  "sample": false,
  "retire": [
+  {
+   "company": "우리은행",
+   "count": 9,
+   "people": "",
+   "latest": {
+    "title": "우리은행, 희망퇴직 실시…기본급 최대 31개월치 특별퇴직금 지급",
+    "source": "메디컬투데이",
+    "date": "12.18 13:55",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBORk9aTFlXUU5WOGF6X1dRZ0tITXlWQlRXMGlSNThwa2lfaFk2X1FoRTdHeVRnaUV1VlpLUWZyb1lqWUUwVjNURUxPYjhKMm42eG1STjVwSFhYbkFzcVdGMkRMb2kxQlZqU0hNZQ?oc=5"
+   },
+   "articles": [
+    {
+     "title": "우리은행, 28일까지 희망퇴직 신청 접수…특별퇴직금 최대 31개월치",
+     "source": "폴리뉴스 Polinews",
+     "date": "12.18 13:54",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVNEhsbXB2Wk1MRnNLaHJKTWh0ZEFLcW8xNFk1YVRYSzJtTmgySzkxTkR6QU9zM1RMU1hwZG9keUpsWGpLeEJ5R0pVdnlfVWJtWEhfOXI4MW4yQ3RPUGN5UXc2RmtRai1WRVdOd293?oc=5"
+    },
+    {
+     "title": "우리은행, 희망퇴직 실시… 81년생도 대상",
+     "source": "IT조선",
+     "date": "12.18 10:53",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YcllJRmlJRTd0VHRnSWU3cVA1SzV5R0hRS1ZxeS10ZW5fT0VRaGk1ZmRrM2ZIN1JLQUJlNVp0WGszQzF3VnhsQVVJYXdsZlFPU2hWdU5iaGUycDV4NHEtN2ZienlRS3JaYWx2TkhEcXTSAXRBVV95cUxQQUlBWGZ6Q0dUczNnM2sxYjlmYzZLTVR1ZzlrU2hKT3VVdC0xMWtmb05rWnlGc2tqeEo3d2kxTXpWdWd4b3dhT25YUDdaYmdEZDNpNTZUMlg2aXV2cUlFVW9qRllFQlRmd1dPaDVlTTFOcGFMYw?oc=5"
+    },
+    {
+     "title": "우리은행, 45세 이상 희망퇴직…특별퇴직금 최대 31개월분 By 알파경제 alphabiz",
+     "source": "Investing.com 한국어",
+     "date": "12.18 10:42",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43TElXeGtJWVRsUGhjTmZHdU1RSTZidTBwNVJOMDAxSFNFckxQaUF3ay1JVHQ4LVUwbWo0b2YxaXBaNkxwYlRYb0NuSkdUb1JXRGVWckd3Qi1xcG5NTDhBdnM4TVljcTVhcFEtRzdXeEo?oc=5"
+    },
+    {
+     "title": "우리은행, 희망퇴직 접수…최대 31개월치 기본급 지급",
+     "source": "뉴시안",
+     "date": "12.18 10:34",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWmFycGkyclY2TmtoMVlKSjRsejh1WEdCY2V3ZVo0ZVFIenJPOVh3LWxqWWVMS0VuTU5QLVE3S1RaTkUyMVo2c1lqT0dkbkdQZUtNUHhRazdiM0lTUWExNkhCamRWSkhXZloxdA?oc=5"
+    },
+    {
+     "title": "우리은행, 1967∼1981년생 직원 대상 희망퇴직…특별퇴직금으로 기본급 최대 31개월치",
+     "source": "생생비즈플러스",
+     "date": "12.17 21:03",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtaVlXZEliUHVMTUxQdmRHX2ZCeVMtZld0MlhRdmxwYWNySkUzbzZNYjd0LUdKMDZ3LXlhYjVWYU5wZHZ1SU1hUUJBZXQzTzRzTXJya01xaTZocXlqa3NYSEpuektNeDBYN1BCSg?oc=5"
+    }
+   ]
+  },
   {
    "company": "신한은행",
    "count": 9,
@@ -505,51 +551,8 @@
    ]
   },
   {
-   "company": "우리은행",
-   "count": 8,
-   "people": "",
-   "latest": {
-    "title": "우리은행, 희망퇴직 실시…기본급 최대 31개월치 특별퇴직금 지급",
-    "source": "메디컬투데이",
-    "date": "12.18 13:55",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBORk9aTFlXUU5WOGF6X1dRZ0tITXlWQlRXMGlSNThwa2lfaFk2X1FoRTdHeVRnaUV1VlpLUWZyb1lqWUUwVjNURUxPYjhKMm42eG1STjVwSFhYbkFzcVdGMkRMb2kxQlZqU0hNZQ?oc=5"
-   },
-   "articles": [
-    {
-     "title": "우리은행 희망퇴직, 특별퇴직금 최대 31개월치",
-     "source": "세이프머니",
-     "date": "12.18 12:03",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rWU9zVlkwaVNRMFZtWkxKX2lIM0VPb01KR3U0MWFTM0FnUTR1TzM5VE5CeWZ6MFF6cTJGbUgyRWJrOGphb0U3a3hBOEhITGFtazR5cXpWcDVvRzFWYkhXZnZtd09MeXBUZDJ5Ql93?oc=5"
-    },
-    {
-     "title": "우리은행, 희망퇴직 실시… 81년생도 대상",
-     "source": "IT조선",
-     "date": "12.18 10:53",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YcllJRmlJRTd0VHRnSWU3cVA1SzV5R0hRS1ZxeS10ZW5fT0VRaGk1ZmRrM2ZIN1JLQUJlNVp0WGszQzF3VnhsQVVJYXdsZlFPU2hWdU5iaGUycDV4NHEtN2ZienlRS3JaYWx2TkhEcXTSAXRBVV95cUxQQUlBWGZ6Q0dUczNnM2sxYjlmYzZLTVR1ZzlrU2hKT3VVdC0xMWtmb05rWnlGc2tqeEo3d2kxTXpWdWd4b3dhT25YUDdaYmdEZDNpNTZUMlg2aXV2cUlFVW9qRllFQlRmd1dPaDVlTTFOcGFMYw?oc=5"
-    },
-    {
-     "title": "우리은행, 45세 이상 희망퇴직…특별퇴직금 최대 31개월분 By 알파경제 alphabiz",
-     "source": "Investing.com 한국어",
-     "date": "12.18 10:42",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43TElXeGtJWVRsUGhjTmZHdU1RSTZidTBwNVJOMDAxSFNFckxQaUF3ay1JVHQ4LVUwbWo0b2YxaXBaNkxwYlRYb0NuSkdUb1JXRGVWckd3Qi1xcG5NTDhBdnM4TVljcTVhcFEtRzdXeEo?oc=5"
-    },
-    {
-     "title": "우리은행, 희망퇴직 접수…최대 31개월치 기본급 지급",
-     "source": "뉴시안",
-     "date": "12.18 10:34",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWmFycGkyclY2TmtoMVlKSjRsejh1WEdCY2V3ZVo0ZVFIenJPOVh3LWxqWWVMS0VuTU5QLVE3S1RaTkUyMVo2c1lqT0dkbkdQZUtNUHhRazdiM0lTUWExNkhCamRWSkhXZloxdA?oc=5"
-    },
-    {
-     "title": "우리은행, 1967∼1981년생 직원 대상 희망퇴직…특별퇴직금으로 기본급 최대 31개월치",
-     "source": "생생비즈플러스",
-     "date": "12.17 21:03",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtaVlXZEliUHVMTUxQdmRHX2ZCeVMtZld0MlhRdmxwYWNySkUzbzZNYjd0LUdKMDZ3LXlhYjVWYU5wZHZ1SU1hUUJBZXQzTzRzTXJya01xaTZocXlqa3NYSEpuektNeDBYN1BCSg?oc=5"
-    }
-   ]
-  },
-  {
    "company": "롯데",
-   "count": 8,
+   "count": 7,
    "people": "",
    "latest": {
     "title": "술도, 음료도 안마시더니…롯데칠성·코카콜라 등 도미노 희망퇴직[얼어붙은 유통가①]",
@@ -577,16 +580,16 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ09NcmxBR200eXNBYXB3TVQycWRpTjJZSlFRNlAzZ2w1TjFEY2pyMjJEVUVLUC1xVjZNM1pGeko5WlFIMVNvcGxZVTRMRlI4enI3aFhES1ZUZnNVM00yVUhaNjNmUTVTY0tmTWpncVBOeHp0eUU0aWdzdkY4clh1N9IBlAFBVV95cUxOdWYySXA3YkdPX0JHTzF3REYyRzlqdEJ4cFBZRVc5Q1Zja1h6Wjc0RmMxREFvX2xTaTJ3aVUtUVNrWHhrUmR3UTM0cGRwMDR0NENySmlLY091WDItZUFLMnF6SWpNSXVFQ0s2Rm83N2JmV1VhMkJYbllFV0E2YVdpXzhNQjBGMmlySURHRVkwTFlvckdf?oc=5"
     },
     {
+     "title": "롯데손보, 희망퇴직 실시…근속 7년 이상 대상",
+     "source": "아주경제",
+     "date": "12.11 17:48",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRTFnTi1JNzJSSzFaSmUyQ3hmS1g4bFN0WVJHNjNnTmRVWHlGMEg5RUFHWlR2MHhUUkZubzF4eVRzQW81N1FwLUxrMTJjV05TRFFLX01yZldtZ9IBWEFVX3lxTE50TUh6SklGOGpmQUhwOUVpaWEyZmFzSXZFRUJjb3pzakdKTnBrZEI4T05jcEFKWHBMc0w4bHhvWkZPeGhJTzZ4ZFB0ZGFlYkFHSzQwV2tkZ0k?oc=5"
+    },
+    {
      "title": "신한금융 편입 앞둔 롯데손보, 희망퇴직 실시…최대 기본급 40개월치 지급",
      "source": "뉴스1",
      "date": "12.11 17:47",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nTjJyMU1lZlVsVnFvdzBPVkRmZDEtaEhndUlJZmNBXy1SRU1wTkJ2dXZYX0xoMlR4R3lSMUhmZ0JueUJlMFFBRGFkaENYdnQwTDFnMlZMaW51ZkFNZWM0aQ?oc=5"
-    },
-    {
-     "title": "롯데손해보험, 희망퇴직 실시...신한금융 편입 대비 효율화 조치",
-     "source": "메디컬투데이",
-     "date": "12.11 17:46",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TcGw2ZFppdDRtYXRiMmE4LVNDZ2tBVHhDa0VFYzYxQjJldmVmOG91V25JTVBrQ3BpbzRIM2NKdXpoLWZrYlhBZmlXX0Vud0ZlenR5ZmJrY0xlQnd2c3I2X285UVF3NW1JY1RJWA?oc=5"
     }
    ]
   },
@@ -604,7 +607,7 @@
     {
      "title": "\"차례 기다렸는데…\" iM뱅크, 4년 만에 명예퇴직 미실시",
      "source": "매일신문",
-     "date": "12.06 17:00",
+     "date": "12.06 14:33",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92bE9sbE5ndzk4R3J0VEdtejBkbFVxQll1Snhmb0hmU2pNSVk0aHcwOE54RTZzeXpBNkhLX1U5VDE1aVJRYUxnSmNXelpPQlk2dUpTREhMT3dvcVdMTFpYS19R?oc=5"
     }
    ]
@@ -648,7 +651,7 @@
      "title": "무용가의 길로, 은퇴로…MS 희망퇴직 택한 직원들의 선택",
      "source": "시애틀코리안데일리",
      "date": "12.18 15:19",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JWktjVEtQNUw5QU1pUHFTTkZveTVQWU1raXJlZlJrZExrNU9wMGlRYVg0dDB6VnAzcW0ySVR2MlpRNXJsbTNHSHlScVowVW10cnBiZ2VyTkZ5Tk05S1BBZ0NMbUFCUHRwaEJpYkc5UjfSAXNBVV95cUxPNUZpeFNXeXd0a0pkb1NkNXdVRGNXMjBCQzJhbkFGNGpTcnhuRmlhTjNKcjRzRmVvSVdjNzIyb29jTWgxMElhM2NzN2ktOW0xZ1hxcXQ5aGVXRkF6UENxUFNKZ1U3cHVyTGJxenZwV0EzWnY4?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzMHd0UFBNbWJ5QUxkSDFtVzl4bm5yazItZXA1WHlsMkhwSERkYUhpbDlyNTVFRkl4bVF1bDU4UkNtdWl0WjltSW1xR2cwc2F2VksxcW5vYnNieGtxSGZSQkZxYXQzTkJaY2N4aWJlNNIBc0FVX3lxTE81Rml4U1d5d3RrSmRvU2Q1d1VEY1cyMEJDMmFuQUY0alNyeG5GaWFOM0pyNHNGZW9JV2M3MjJvb2NNaDEwSWEzY3M3aS05bTFnWHFxdDloZVdGQXpQQ3FQU0pnVTdwdXJMYnF6dnBXQTNadjg?oc=5"
     },
     {
      "title": "4대 은행 평균 근속 15년10개월…30대도 희망퇴직 대상",
@@ -677,8 +680,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-19 05:28",
+ "retire_updated": "2026-12-19 06:01",
  "news_updated": "2026-12-19 05:28",
  "bids_updated": "2026-12-19 05:28",
- "updated": "2026-12-19 05:28"
+ "updated": "2026-12-19 06:01"
 }
