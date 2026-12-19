@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "“내 퇴직연금 괜찮을까?” KB국민은행이 전한 해답",
+   "source": "브런치",
+   "date": "12.19 20:41",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GQXRnS255U1I4VmhDN2trLXd2a3VrSFBNdXpwaWFrOGlmdFFNUEVaZVp1eVhOM1NTSDVqTEF0UnozS29oREZIaUdqbw?oc=5"
+  },
+  {
    "title": "돈 다 잃고 퇴직연금까지...27세 아빠 죽음에 머스크 '피소', 무슨 일?",
    "source": "머니투데이",
    "date": "12.19 17:16",
@@ -367,12 +373,6 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NbkZKWnBwNG1oR1BhbURKTjg5RHdDbUQ2cy1RVkFRaGotbndXVnNuR3MyNEtwVXI1dnVGc0pTMmctQ3JJSnViNEMxTE92YzRPNGVMa09xMTAzRDA?oc=5"
   },
   {
-   "title": "65세엔 얼마, 80세엔 얼마…내 노후 월급 미리 알아본다",
-   "source": "용인신문",
-   "date": "12.17 10:25",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrUlNXeERFQkRLYy1Wd19XRlExRDZaRFMyNHpaVFVkMUI3c0NXNzRTaUJGOHRhNUkybEhVcDZNWkJYY2NhdUtDZ1hwTjcwVDNZTHR2cnR3Z2NHYkE1T1cxUnl5Zkg?oc=5"
-  },
-  {
    "title": "issue｜퇴직연금 막히고 항공기 결항…美 디지털 인프라에 무슨 일이",
    "source": "OBC 뉴스",
    "date": "12.17 09:31",
@@ -458,7 +458,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
+ ],
  "sample": false,
  "retire": [
   {
@@ -684,8 +686,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 02:18",
- "news_updated": "2026-12-20 02:18",
+ "retire_updated": "2026-12-20 02:50",
+ "news_updated": "2026-12-20 02:50",
  "bids_updated": "2026-12-20 02:18",
- "updated": "2026-12-20 02:18"
+ "updated": "2026-12-20 02:50"
 }
