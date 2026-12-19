@@ -7,6 +7,12 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XUjZSbnpCa0paMVhoSEIzcTFDOE9MRm9zUHhuUHlPMERWYUowbGhxQTVPNW5qUnp5MXVZeURaTXotQlBlbFNFbFRldllodzFFTXZHUDJzSWt0ekE0UWU2M0pQNVZUQ1FR0gFuQVVfeXFMTkNTb3A0RFRwVUVhMFBOTnBKT1RKQUVLMnRiMlhtNkxtZ0ZPSHNHM1M3eTlNNDdZUGtKX3hNZUxMQkZ4ZjM1ekFGeHNnQlIzT0hGQVY0ei03dEUyemx5enBGZEh6VDNxUU8zLWZkSWc?oc=5"
   },
   {
+   "title": "퇴직연금 60→62세로 늦어진 공무원…",
+   "source": "이투데이",
+   "date": "12.19 16:54",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XS1NOeFhaVVllcE14MHk0SFZCNWV4MlFVYUtPMGxZM2V5azEzODhzck9NYmtmMjE3NDFQUjNrZmNkUVpZLXFaRXNCcFBsSWpZV214X0tUZFJvZ29GUHpybUc4NGV0VjI3?oc=5"
+  },
+  {
    "title": "교보생명, 퇴직연금 운용 경쟁력 보험업계 1위",
    "source": "스페셜경제",
    "date": "12.19 15:54",
@@ -53,12 +59,6 @@
    "source": "세계일보",
    "date": "12.19 05:12",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85czM1czVYeFB3UWpHdWNSU1pyMVN2blp6eUdPR3J0MUNHSlk5TWxCZ1kxSnlVc29BZzhNcDJMYjJIaDdDNHhvNVc5N0NtRWxVM1hJcGVTSVM?oc=5"
-  },
-  {
-   "title": "고용노동부-IBK기업은행, DB형 퇴직연금 내실화를 위해 손잡다",
-   "source": "서울Pn",
-   "date": "12.18 23:11",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tcUVzaEJSc0lySjRPTU1GSWtOcEp5NXNGbnRaLVVUcTV6N0V6NE51MWtoczhpTXU5WWZ3OHBmeDZzSFU1c0RmUTRpcTMxeF81T3hYTHRhMjdUZFBiQzY4cXM2T2RUVkZRXzR1RnhTSFV6aHQxUkF2VC1TVQ?oc=5"
   },
   {
    "title": "퇴직연금 기능강화, 노사정 합의정신을 입법단계에서도 이어 나가겠습니다.",
@@ -458,9 +458,7 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [
-  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
- ],
+ "notes": [],
  "sample": false,
  "retire": [
   {
@@ -686,8 +684,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 01:57",
- "news_updated": "2026-12-20 01:57",
- "bids_updated": "2026-12-20 01:20",
- "updated": "2026-12-20 01:57"
+ "retire_updated": "2026-12-20 02:18",
+ "news_updated": "2026-12-20 02:18",
+ "bids_updated": "2026-12-20 02:18",
+ "updated": "2026-12-20 02:18"
 }
