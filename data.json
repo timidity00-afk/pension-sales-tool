@@ -452,7 +452,9 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다."
+ ],
  "sample": false,
  "retire": [
   {
@@ -678,8 +680,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 00:54",
+ "retire_updated": "2026-12-20 01:20",
  "news_updated": "2026-12-20 00:54",
- "bids_updated": "2026-12-20 00:54",
- "updated": "2026-12-20 00:54"
+ "bids_updated": "2026-12-20 01:20",
+ "updated": "2026-12-20 01:20"
 }
