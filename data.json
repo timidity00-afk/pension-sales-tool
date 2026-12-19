@@ -1,10 +1,22 @@
 {
  "news": [
   {
+   "title": "“내 퇴직연금 괜찮을까?” KB국민은행이 전한 해답",
+   "source": "브런치",
+   "date": "12.19 20:41",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GQXRnS255U1I4VmhDN2trLXd2a3VrSFBNdXpwaWFrOGlmdFFNUEVaZVp1eVhOM1NTSDVqTEF0UnozS29oREZIaUdqbw?oc=5"
+  },
+  {
    "title": "돈 다 잃고 퇴직연금까지...27세 아빠 죽음에 머스크 '피소', 무슨 일?",
    "source": "머니투데이",
    "date": "12.19 17:16",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XUjZSbnpCa0paMVhoSEIzcTFDOE9MRm9zUHhuUHlPMERWYUowbGhxQTVPNW5qUnp5MXVZeURaTXotQlBlbFNFbFRldllodzFFTXZHUDJzSWt0ekE0UWU2M0pQNVZUQ1FR0gFuQVVfeXFMTkNTb3A0RFRwVUVhMFBOTnBKT1RKQUVLMnRiMlhtNkxtZ0ZPSHNHM1M3eTlNNDdZUGtKX3hNZUxMQkZ4ZjM1ekFGeHNnQlIzT0hGQVY0ei03dEUyemx5enBGZEh6VDNxUU8zLWZkSWc?oc=5"
+  },
+  {
+   "title": "퇴직연금 60→62세로 늦어진 공무원…",
+   "source": "이투데이",
+   "date": "12.19 16:54",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XS1NOeFhaVVllcE14MHk0SFZCNWV4MlFVYUtPMGxZM2V5azEzODhzck9NYmtmMjE3NDFQUjNrZmNkUVpZLXFaRXNCcFBsSWpZV214X0tUZFJvZ29GUHpybUc4NGV0VjI3?oc=5"
   },
   {
    "title": "교보생명, 퇴직연금 운용 경쟁력 보험업계 1위",
@@ -53,12 +65,6 @@
    "source": "세계일보",
    "date": "12.19 05:12",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85czM1czVYeFB3UWpHdWNSU1pyMVN2blp6eUdPR3J0MUNHSlk5TWxCZ1kxSnlVc29BZzhNcDJMYjJIaDdDNHhvNVc5N0NtRWxVM1hJcGVTSVM?oc=5"
-  },
-  {
-   "title": "고용노동부-IBK기업은행, DB형 퇴직연금 내실화를 위해 손잡다",
-   "source": "서울Pn",
-   "date": "12.18 23:11",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tcUVzaEJSc0lySjRPTU1GSWtOcEp5NXNGbnRaLVVUcTV6N0V6NE51MWtoczhpTXU5WWZ3OHBmeDZzSFU1c0RmUTRpcTMxeF81T3hYTHRhMjdUZFBiQzY4cXM2T2RUVkZRXzR1RnhTSFV6aHQxUkF2VC1TVQ?oc=5"
   },
   {
    "title": "퇴직연금 기능강화, 노사정 합의정신을 입법단계에서도 이어 나가겠습니다.",
@@ -413,12 +419,6 @@
    "source": "Investing.com 한국어",
    "date": "12.17 06:21",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yYThEaUtnbV90MU50Q0Y4LWdIRm9USEdsM0FGN2xic2FPbmZOaThacS1zMUtIbU9JWmltNVFhVVZ4eDY0bEpZb3RtTW1XMUlOZS10RU96NjF0NVBkeXlDV29yZ0NQUC11YTZTZ0dNSQ?oc=5"
-  },
-  {
-   "title": "540조 퇴직연금 쟁탈전⋯4대 은행 수수료 최대 59% 인하",
-   "source": "이투데이",
-   "date": "12.17 05:00",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Dd3hxVGZzcVBwNGJhNk1Kd1luQ0IxdFlPdm9iZ2lESVRvQkpFTkY2LTVMQ2JVcUdMTFpkRHpnSTc2MUtjeFRxV2FFV25MNVR1WFdyUw?oc=5"
   }
  ],
  "bids": [
@@ -684,8 +684,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 04:52",
- "news_updated": "2026-12-20 04:52",
- "bids_updated": "2026-12-20 04:52",
- "updated": "2026-12-20 04:52"
+ "retire_updated": "2026-12-20 05:15",
+ "news_updated": "2026-12-20 05:15",
+ "bids_updated": "2026-12-20 05:15",
+ "updated": "2026-12-20 05:15"
 }
