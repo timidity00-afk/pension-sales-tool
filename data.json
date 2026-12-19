@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "전업주부도 국민연금 가입 추진…보험료 더 걷겠다는 걸까[연금술사]",
+   "source": "이데일리",
+   "date": "12.20 07:07",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUG9mSEJFSndxMWpQRGJpb0ZKNFhURmZGLU5QVTJqVEdYbHppai14bkVQaGQyelVNTlFneFRUT2UzbHUwdDd5VlE3Q2FGdmh2Y3REMlA3azNacU5OT1FnNi0xSXJjQVRNUWowOTZ3ODRnamRDbmc3Nmd2aGhVUUdtSQ?oc=5"
+  },
+  {
    "title": "“월급 끊기면 어떻게 살지”…은퇴 후 생활비 관리하는 법 [퇴직금 들고 나왔습니다]",
    "source": "매일경제",
    "date": "12.20 06:15",
@@ -169,12 +175,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwTXdySC0xQ29SY2RVWF90clduSlFrRFJqU1JTajlOMGtQdElHX3UwdDNobjNuY3pDZG03ZWRud21CLU1TN1RsMnVib2pyQnphZmhjeW9YMXc5UQ?oc=5"
   },
   {
-   "title": "김성환 한국투자증권 사장, 퇴직연금 ELB 12월 발행 중단",
-   "source": "CEO저널",
-   "date": "12.18 14:31",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZHF1QktxYkN5WHVkQzRRY0cxUUFQLWZ1dGdBdG0wSkhrRHIwQTBhN3BENVBFSGtBQ19Tb3ZHLTNfdG96NUpVRTZsYmIyZFk2dElwT0N0Ymt5WUMwNmRRQkZ3OFZNbzjSAWtBVV95cUxOY21PdlZCSTZDbU9WSEdvOHhKQWdtbW1aVC02RVNac3NBdTdvVlFHelhyTFBPT3pBVFJQNEJxeHFmdHJya1Z3SGJHb2JSaDVwaWhBRl9aU29aeFJLUE5ick04OG41QUlob2ZXMA?oc=5"
-  },
-  {
    "title": "수익률·맞춤관리 통했다… 교보생명, 퇴직연금사업자 평가 보험업계 1위",
    "source": "한국보험신문",
    "date": "12.18 14:25",
@@ -211,12 +211,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORkFEcWY2c2N5aVBvXzlWMkJNYmdRV2w5T3RSeUFfaWplLUVMQWVna2NRMDZOanZlWkg0aHdPc3JtNUFualdXbmRkTTdzaEhrOG9KSXlIZ09HLVIyUmJTWHNjbWw3dURkaW5nRm9zMFcxQk95bThiOU5nUEU5blQzdlFUMnc?oc=5"
   },
   {
-   "title": "교보생명, 퇴직연금사업자 평가 보험업계 1위",
-   "source": "코리아리포트",
-   "date": "12.18 11:25",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pQWNvWVdHUnFla0FmVkJOUlRvU3BsNDYwa1pNaWxsanQzSVlmODYwUUxOVnJESkpIbDNLbjVDby1FMUVTUzBVUnprVDJGZ2t6ZnZ2a1d6NDJBWWJzUnp0LWRxYTJrWVdPVWh4NHJRakM?oc=5"
-  },
-  {
    "title": "교보생명, 퇴직연금 수익률 전 구간 1위…장관상 영예",
    "source": "포인트데일리",
    "date": "12.18 11:07",
@@ -251,6 +245,12 @@
    "source": "더트래커",
    "date": "12.18 09:32",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFWTJlZFkxLUhfaTBhbE4xWUlqSlNHMjV0YzVuamJZSC1TeFNfX2pLN2VvajFuaEZ1VmV5UkotQnZXZ0xPNkV0WXRkOWFLN1BKM2FFMmI0Q0M?oc=5"
+  },
+  {
+   "title": "교보생명, 퇴직연금사업자 평가 보험업계 1위",
+   "source": "전자신문",
+   "date": "12.18 09:24",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ySTVDbUd6aXNoTlF3RlFEUFR1YXJiN0ZuSTBlaGpCMmR4OEFSZWpOTzRrRU5yY2FDSk9MeVV5aFhyWnFPSVFKLTRuYmV0dw?oc=5"
   },
   {
    "title": "핀사이트랩스, '은퇴계좌 가꾸기 세미나' 개최",
@@ -690,8 +690,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 06:52",
- "news_updated": "2026-12-20 06:52",
- "bids_updated": "2026-12-20 06:52",
- "updated": "2026-12-20 06:52"
+ "retire_updated": "2026-12-20 07:15",
+ "news_updated": "2026-12-20 07:15",
+ "bids_updated": "2026-12-20 07:15",
+ "updated": "2026-12-20 07:15"
 }
