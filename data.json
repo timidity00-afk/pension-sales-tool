@@ -513,7 +513,8 @@
   }
  ],
  "notes": [
-  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
+  "기사 갱신에 실패해 이전 내용을 보여줍니다.",
+  "희망퇴직 현황 갱신에 실패해 이전 내용을 보여줍니다."
  ],
  "sample": false,
  "retire": [
@@ -723,6 +724,6 @@
  ],
  "retire_updated": "2026-12-20 20:53",
  "news_updated": "2026-12-20 20:53",
- "bids_updated": "2026-12-20 20:16",
- "updated": "2026-12-20 20:53"
+ "bids_updated": "2026-12-20 21:21",
+ "updated": "2026-12-20 21:21"
 }
