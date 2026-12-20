@@ -8,9 +8,9 @@
   },
   {
    "title": "\"안전한 은퇴 준비하려면 연금자산 절반은 TDF에\"",
-   "source": "매일경제 마켓",
+   "source": "매일경제",
    "date": "12.20 16:54",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZNUFqUjc5OVRyemdtYjFVTmZzX1VLV0ptcF9Mb1BWaUk5UzlsV3E1MC0tVXlTdDlVQ3plUk1WeXNpZXVrMmpmTVJCMU5fYUw5OEE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80NUVJUkxkcUNQTW44bHNBeHNYbndKUGJqYVFIbWJ5QjRkVEJJQ2pZdnI5a25ieWlTcU5QdGRGYmVFQXZ0b3c?oc=5"
   },
   {
    "title": "[배짱 편한 은퇴] 연금계좌로 '13월의 보너스' 타볼까 … 최대 900만원까지 세액공제",
@@ -29,6 +29,12 @@
    "source": "에너지경제신문",
    "date": "12.20 13:05",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5dVRwWUtRSzFmOXJfZ1pWY1p3UGt3bDdrRk1Qcm9BU09mUHRQQzhVNi1SX253Y0Nkb1pma2pEWWtIbDlwSlJrWlFWSDZzVHNjcEI1b2Nqa3N5Zm8?oc=5"
+  },
+  {
+   "title": "법정 정년 65세 연장 추진...청년 채용 위축·기업 부담 우려",
+   "source": "뉴스투데이",
+   "date": "12.20 11:24",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmdWNUWmcwa0xMc2NwTmtvWnJlOG1TbHpnVnV6ZVpWWnExZmJKTlR6YVExd3RGWTRtQnRiSVV1RGFreWdqRzNHWHNibnltcVJsTWU1dHo4RzRBdzhzeFE?oc=5"
   },
   {
    "title": "연금저축·IRP 12월 31일 마감…900만원 넣으면 세금 148만5,000원 돌려받는다",
@@ -506,9 +512,7 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [
-  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
- ],
+ "notes": [],
  "sample": false,
  "retire": [
   {
@@ -673,15 +677,21 @@
   },
   {
    "company": "기타 기업",
-   "count": 49,
+   "count": 50,
    "people": "",
    "latest": {
-    "title": "현대제철·한국GM 희망퇴직 칼바람에 인천 제조업 고용 ‘빨간불’…고용대책 마련 시급",
-    "source": "경기일보",
-    "date": "12.20 18:04",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGMkF2Qy14Y3lQODNuM1ZFYk1XZmN2WjVScnNMb0lXSlhqQzJGRXZUUU9WRUVZUkV2U29RdmdzUXRlN3VrWjE0TUhFV29xOFVDWVF1cUpRaFgtclE?oc=5"
+    "title": "AI·비대면 금융 확산에...30대까지 내려온 은행권 희망퇴직",
+    "source": "파이낸셜뉴스",
+    "date": "12.20 18:21",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iY2ZqclF4a3NiUDRMeDU4Skl1UlU5b2ptanlDNWxCTV84cDB6NEYtR29NX2MxYjVCUm5WZWZoV0RBSkhDYlY3UElIVWswc2FUUGNYVEQxNGtsUQ?oc=5"
    },
    "articles": [
+    {
+     "title": "현대제철·한국GM 희망퇴직 칼바람에 인천 제조업 고용 ‘빨간불’…고용대책 마련 시급",
+     "source": "경기일보",
+     "date": "12.20 18:04",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGMkF2Qy14Y3lQODNuM1ZFYk1XZmN2WjVScnNMb0lXSlhqQzJGRXZUUU9WRUVZUkV2U29RdmdzUXRlN3VrWjE0TUhFV29xOFVDWVF1cUpRaFgtclE?oc=5"
+    },
     {
      "title": "점포 줄고 AI 확산… 은행권, 희망퇴직 문턱 낮추고 보상 확대",
      "source": "Chosunbiz",
@@ -705,18 +715,12 @@
      "source": "TradingView",
      "date": "12.18 15:45",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vakhBNk95OUhPZ1RQbjU1OGQyRVF2NXhCNXdITUM2WlFRWHZLV0tSMFhKZHp6MWlBT0REbWNXdjJlOGhWb05zSkJMZ0hLVWx0YzhUWGJORy1idDJUOUxkMy1WWkFiLVNv?oc=5"
-    },
-    {
-     "title": "4대 은행 평균 근속 15년10개월…30대도 희망퇴직 대상",
-     "source": "프라임경제",
-     "date": "12.18 14:18",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZEZON0xMWkpsYXdfM1dlMWtmdXJGR2ttMDZrc2VYU0hyeHVTaWhPMzRUYndQdEtub3RlajJzNzRiTll2QkVZV0k1dW5OYWFPT0dDZXZVU2xScF9aLVFPUTJfNHpvYlpKRW0ydA?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-20 19:21",
- "news_updated": "2026-12-20 19:21",
- "bids_updated": "2026-12-20 18:56",
- "updated": "2026-12-20 19:21"
+ "retire_updated": "2026-12-20 19:55",
+ "news_updated": "2026-12-20 19:55",
+ "bids_updated": "2026-12-20 19:55",
+ "updated": "2026-12-20 19:55"
 }
