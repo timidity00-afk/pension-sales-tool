@@ -62,15 +62,15 @@
   },
   {
    "title": "“은퇴 후 월 300만 원, 어떻게 준비할까”… 노후 현금흐름 설계법",
-   "source": "유스연합",
+   "source": "한국공공정책신문",
    "date": "12.20 09:44",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lZmlQTV9xTEtBdjN4aXpyY3RJQ201OGNlTkZBLTRoalU4WnRBRG1ybnFlN3AwNUZ6WlNGTW9ub3owSy1DOU1IemswQko1UjZ6Q080?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pRU1QRlhwMHhrb2lSRUdoSWhrX0Z4dVZpQVZ1MXBTZGQzZ0VZTkJXcmkzNXMtYjlNbmlFOVJwWnprb3UxWVM3dHd3?oc=5"
   },
   {
    "title": "은퇴는 63.1세, 생활비는 공적 지원·연금이 65.8% 차지",
-   "source": "유스연합",
-   "date": "12.20 09:08",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91MENGNlJhcEtSMXMyMlYxMVNiX0tnRXRyRzVYWmd0T3FUVk4waU1CSFZVdHBsOUpqWDlqUS1HdzV6WU1DUTZJdmVkN3IwQ3dpSUVj?oc=5"
+   "source": "한국공공정책신문",
+   "date": "12.20 09:10",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA4b2t2Yk1LWTVxQ2pRenlma182QVNLVFRIWlNtUWZjUlpuay1zOGRmelFiMjFiTUFnQ3JQN1MyMVVQWTA?oc=5"
   },
   {
    "title": "′최대 148만 5000원′ 연말정산 막차 열흘 남았다…ISA·연금 막판 자금전과 ETF 쏠림의 명암",
@@ -175,6 +175,12 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85czM1czVYeFB3UWpHdWNSU1pyMVN2blp6eUdPR3J0MUNHSlk5TWxCZ1kxSnlVc29BZzhNcDJMYjJIaDdDNHhvNVc5N0NtRWxVM1hJcGVTSVM?oc=5"
   },
   {
+   "title": "직원이 계좌 안 만들어 늦어진 퇴직금, 사장 책임 아니다",
+   "source": "로톡",
+   "date": "12.18 22:22",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WTTR3dUdSdlRobWZjQzZoSGE2RnVpbk5RMnF1TlZGanZ2WHFxa1MzS3diSC13TEFkMHpzQ3FqbVlmYllXRjRhQlFKX0pZaUNsT1BzLS03bw?oc=5"
+  },
+  {
    "title": "퇴직연금 기능강화, 노사정 합의정신을 입법단계에서도 이어 나가겠습니다.",
    "source": "서울Pn",
    "date": "12.18 20:39",
@@ -275,12 +281,6 @@
    "source": "팝콘뉴스",
    "date": "12.18 15:01",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55V0Z1NEx4VDFjTWpqRmhGYVMyNmNHZkJxc3ZyOTAwYk9vU1NsWXI2M0ZrbG5zLUNYX2lrMEw4c0JRbVdPVWQ3bTVXWkQtUmNlQ2xsSzV5dnQtRnlmSU5OOEdoRnAwRUkxOHZWaUh30gFyQVVfeXFMTzRNN25kay1pSlFDR0RqNGJ0SXI2WmVhSlhlV015Z3RRZUI4aUlBZnVqY1hyZUF6Q1RFNWdvSkcyemlYYTZ5TWtuRjhPTjMwbURWWk1kYWkteWhMXzYydENhTHk2V2x1akVacUJSUElvVkhB?oc=5"
-  },
-  {
-   "title": "퇴직연금 500조 원 시대, 가입 못 한 중장년 왜?",
-   "source": "이투데이",
-   "date": "12.18 14:34",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwTXdySC0xQ29SY2RVWF90clduSlFrRFJqU1JTajlOMGtQdElHX3UwdDNobjNuY3pDZG03ZWRud21CLU1TN1RsMnVib2pyQnphZmhjeW9YMXc5UQ?oc=5"
   },
   {
    "title": "수익률·맞춤관리 통했다… 교보생명, 퇴직연금사업자 평가 보험업계 1위",
@@ -512,10 +512,7 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [
-  "기사 갱신에 실패해 이전 내용을 보여줍니다.",
-  "희망퇴직 현황 갱신에 실패해 이전 내용을 보여줍니다."
- ],
+ "notes": [],
  "sample": false,
  "retire": [
   {
@@ -698,8 +695,8 @@
     {
      "title": "점포 줄고 AI 확산… 은행권, 희망퇴직 문턱 낮추고 보상 확대",
      "source": "Chosunbiz",
-     "date": "12.20 06:06",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVdYWnJvcXhZTnlFVVdRM0tEMnQ3WUsyc0F6Ulh5Z3YzanozZFZreXp4bkdhQWJzel9zaWRFMlhaX3JuU1BCeFotY1J1dWFlYzJvTW5aaDU3RnlGMHl3UmI1LThsTE9pN1RCRWVPLS1Yd25CSmNnZXdHanE1QzZHMdIBlAFBVV95cUxOMGc4V3I2SEtsWGdlclNQeV9mYUt2eTJ6SWNyZUh4TmJ1cDB3UDdTcS1vbVhMNXNvSjFCUlpDVl9ad1dMU0dIS0I2SThpOUp5dmQ3Q0hIWHB4ZnNReGlnSU1SV29xRjhHeFVZbHBEdklTUUpUci1zSlNseUNXcU5hbEZpVm5pNDctUVpyY3hLMzRHSzlX?oc=5"
+     "date": "12.20 06:05",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMGc4V3I2SEtsWGdlclNQeV9mYUt2eTJ6SWNyZUh4TmJ1cDB3UDdTcS1vbVhMNXNvSjFCUlpDVl9ad1dMU0dIS0I2SThpOUp5dmQ3Q0hIWHB4ZnNReGlnSU1SV29xRjhHeFVZbHBEdklTUUpUci1zSlNseUNXcU5hbEZpVm5pNDctUVpyY3hLMzRHSzlX0gGUAUFVX3lxTE4wZzhXcjZIS2xYZ2VyU1B5X2ZhS3Z5MnpJY3JlSHhOYnVwMHdQN1NxLW9tWEw1c29KMUJSWkNWX1p3V0xTR0hLQjZJOGk5Snl2ZDdDSEhYcHhmc1F4aWdJTVJXb3FGOEd4VVlscER2SVNRSlRyLXNKU2x5Q1dxTmFsRmlWbmk0Ny1RWnJjeEszNEdLOVc?oc=5"
     },
     {
      "title": "MS 희망퇴직 선택한 한인 다이애나 김씨의 아름다운 무용가의 꿈 > 시애틀 뉴스/핫이슈",
@@ -722,8 +719,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 20:53",
- "news_updated": "2026-12-20 20:53",
- "bids_updated": "2026-12-20 21:21",
- "updated": "2026-12-20 21:21"
+ "retire_updated": "2026-12-20 22:17",
+ "news_updated": "2026-12-20 22:17",
+ "bids_updated": "2026-12-20 22:17",
+ "updated": "2026-12-20 22:17"
 }
