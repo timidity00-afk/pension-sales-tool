@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "연금저축·IRP 12월 31일 마감…900만원 넣으면 세금 148만5,000원 돌려받는다",
+   "source": "CBC뉴스",
+   "date": "12.20 11:13",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEUjI1U1VlSGZUY2FJYlA4cExqaFExbnZ0VzRFNUs0TEVkRENSaUwwUVR5cDVHTnFacG1lWVpkNmpJVWJoRU1RLUp1dTB2Rk1xb0pjYVljN0cxbnRSdHlyd1ljNnQwVDVE?oc=5"
+  },
+  {
    "title": "65세엔 얼마, 80세엔 얼마?… 내 연금 수령액 한눈에 확인하는 방법",
    "source": "위키트리",
    "date": "12.20 10:07",
@@ -49,22 +55,10 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2bU9JQUllWGpQeVZpQVJlTUFvbEFMR2N2d28zd25fdTZ4aE84Zlg2V3pLbmVITi1pMlltTzlBQ2Y2akF5aHI4QTQ5NW42blltYWk2VA?oc=5"
   },
   {
-   "title": "“내 퇴직연금 괜찮을까?” KB국민은행이 전한 해답",
-   "source": "브런치",
-   "date": "12.19 20:41",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GQXRnS255U1I4VmhDN2trLXd2a3VrSFBNdXpwaWFrOGlmdFFNUEVaZVp1eVhOM1NTSDVqTEF0UnozS29oREZIaUdqbw?oc=5"
-  },
-  {
    "title": "돈 다 잃고 퇴직연금까지...27세 아빠 죽음에 머스크 '피소', 무슨 일?",
    "source": "머니투데이",
    "date": "12.19 17:16",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XUjZSbnpCa0paMVhoSEIzcTFDOE9MRm9zUHhuUHlPMERWYUowbGhxQTVPNW5qUnp5MXVZeURaTXotQlBlbFNFbFRldllodzFFTXZHUDJzSWt0ekE0UWU2M0pQNVZUQ1FR0gFuQVVfeXFMTkNTb3A0RFRwVUVhMFBOTnBKT1RKQUVLMnRiMlhtNkxtZ0ZPSHNHM1M3eTlNNDdZUGtKX3hNZUxMQkZ4ZjM1ekFGeHNnQlIzT0hGQVY0ei03dEUyemx5enBGZEh6VDNxUU8zLWZkSWc?oc=5"
-  },
-  {
-   "title": "퇴직연금 60→62세로 늦어진 공무원…",
-   "source": "이투데이",
-   "date": "12.19 16:54",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XS1NOeFhaVVllcE14MHk0SFZCNWV4MlFVYUtPMGxZM2V5azEzODhzck9NYmtmMjE3NDFQUjNrZmNkUVpZLXFaRXNCcFBsSWpZV214X0tUZFJvZ29GUHpybUc4NGV0VjI3?oc=5"
   },
   {
    "title": "교보생명, 퇴직연금 운용 경쟁력 보험업계 1위",
@@ -269,6 +263,12 @@
    "source": "디지털데일리",
    "date": "12.18 10:13",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54YnBYN0x0TFBRSzh3RWU3Q09abk9BSW9QNVRUM0hLc2pWRjNVOXhMa1o5RjJ3QXdFMFc1UjBuZlJkak9XMzcxWlpFbG5PR2RuNjZ1V29TLUNCUEJFUU1BamtKeHE?oc=5"
+  },
+  {
+   "title": "[도전받는 제1금융권] ⑤ 보험업, 연금·시니어주거로 은퇴자산 공략",
+   "source": "스트레이트뉴스",
+   "date": "12.18 09:39",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMOF9tNGtHQUF4emNWM0hFVktKQlpGNDA0aXdXdVl6QXVXa2pXakp6RWt1OWdOUjBTYXdqNElYRGRBM3g0QVFmWGw2cW9fTnRFVGJjZTJJdl84VDZPUzBUdFBXMlVvS2FCSmpXd1pGNElHNXc?oc=5"
   },
   {
    "title": "교보생명, 퇴직연금 평가 보험업계 1위…10년 수익률도 선두",
@@ -486,49 +486,6 @@
  "sample": false,
  "retire": [
   {
-   "company": "신한은행",
-   "count": 9,
-   "people": "",
-   "latest": {
-    "title": "신한은행, 희망퇴직으로 청년 채용 여력 키운다",
-    "source": "PRESS9",
-    "date": "12.17 14:59",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbTJFMWZVNUd3aWloMUh5cjdwZFdmazNKbTZHVmpCSHBJOTFXT0p4OVRrajhUbk9nM2JQZlpxQ3M3cnU2b3pjRkpOYjN5VFc3d1VuVU55ZlNwcXNYZjhPRFlZSGJmdw?oc=5"
-   },
-   "articles": [
-    {
-     "title": "신한은행, 희망퇴직 실시…최대 31개월치 특별퇴직금 지급",
-     "source": "메디컬투데이",
-     "date": "12.17 11:57",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hREZPa3RrMHBOWFhsQV9OZWR6dTQtQUVNdnNCTnppamdhREd1VW9Ia3JObHlreTkwSUVUQVhzbzYyYm9HU1hVVHRwc2tHX04ydWE4T09STGpOOWZ5ejJHa0VvSHVHWWs2ME1GRA?oc=5"
-    },
-    {
-     "title": "신한은행, 근속 15년 이상 희망퇴직 시행 … 만 39세도 대상 포함",
-     "source": "뉴데일리 경제",
-     "date": "12.16 17:17",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mbjNVME9oSWFSbHVFeFZTc0ZheEJlejdTQUdCVEprLWJsa2thbVdueWxDeTB2bmQ0Yi15YW5fbEdvdEFuaUgwSUJVaGRhRy1mem9ZWUVYamZlZXQwOFJvNHM0N3FSbUdxbE91VnRqSlBnMUJPdjhfQUpLTdIBgAFBVV95cUxQT3dPQ28yTmUycHBidXByYkNOYkNNY2diTTl0N1FnT2xieXNRbEVLQUpvTkpVR0pIMW53dWdJeEdfb0pBWlp4bTlNdThBaHNjVzVBVzNEVkR3TE5BSWdDTUdka2Y3RGxJUHluMzZ4Vy1VNXVpMWs4QUJBb2pKUnVVdg?oc=5"
-    },
-    {
-     "title": "신한은행, 연말 희망퇴직 칼바람…1987년생까지 대상 확대",
-     "source": "이지경제",
-     "date": "12.16 17:14",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0TGNUclpGR1Y4dnVLMkhQelZMWk56dFh1VE1Nd1JOQ0V3MWN6MHdfYm5pRXBDbjBKcmVnQUs3cWgwaWdJMkNRN2l2NGpCOThwQTJGWmk3S280N29VNC0xT3VHalpOc09qN1ZpSzFn?oc=5"
-    },
-    {
-     "title": "신한은행, 연말 희망퇴직 실시…1987년생도 대상",
-     "source": "아주경제",
-     "date": "12.16 17:04",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yYklDQlNUdGNPMERGY25TUjJ1Mlp5c3M5VHdaYVN4VVBiZXdiejVzQ0RicExzZlYwcFl0YlRobjhpcVZ0SEZfYmhIcThZZFljRW1zV0Q2bTI0UdIBWEFVX3lxTFBXLTZucVh4bGJXVGNvbnlDT0RxWG8tcGVEOGY3Yy1Yekp0UkQxelhBMTh4NFNGWU05aHJIZ0MzLXdSQ0NaRUhZTzNYV3BPWEotckRnZGwyY2o?oc=5"
-    },
-    {
-     "title": "신한은행, 희망퇴직 실시…근속 15년 이상 직원 대상",
-     "source": "스마트투데이",
-     "date": "12.16 17:00",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aY28zb0xFc2J6WERuM2dXUUMxNmlaN054OE1oSEd5Vm9rbF9jMnRTMC0zY1d3a1VmVlJGb3FLMWtSb3U2UzM1eUZwazh0bnhSdE1Td1dnSkZNZlpRRE5Z?oc=5"
-    }
-   ]
-  },
-  {
    "company": "롯데",
    "count": 9,
    "people": "",
@@ -568,6 +525,49 @@
      "source": "메디컬투데이",
      "date": "12.11 17:46",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TcGw2ZFppdDRtYXRiMmE4LVNDZ2tBVHhDa0VFYzYxQjJldmVmOG91V25JTVBrQ3BpbzRIM2NKdXpoLWZrYlhBZmlXX0Vud0ZlenR5ZmJrY0xlQnd2c3I2X285UVF3NW1JY1RJWA?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "신한은행",
+   "count": 8,
+   "people": "",
+   "latest": {
+    "title": "신한은행, 희망퇴직으로 청년 채용 여력 키운다",
+    "source": "PRESS9",
+    "date": "12.17 14:59",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xbTJFMWZVNUd3aWloMUh5cjdwZFdmazNKbTZHVmpCSHBJOTFXT0p4OVRrajhUbk9nM2JQZlpxQ3M3cnU2b3pjRkpOYjN5VFc3d1VuVU55ZlNwcXNYZjhPRFlZSGJmdw?oc=5"
+   },
+   "articles": [
+    {
+     "title": "신한은행, 희망퇴직 실시…최대 31개월치 특별퇴직금 지급",
+     "source": "메디컬투데이",
+     "date": "12.17 11:57",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hREZPa3RrMHBOWFhsQV9OZWR6dTQtQUVNdnNCTnppamdhREd1VW9Ia3JObHlreTkwSUVUQVhzbzYyYm9HU1hVVHRwc2tHX04ydWE4T09STGpOOWZ5ejJHa0VvSHVHWWs2ME1GRA?oc=5"
+    },
+    {
+     "title": "신한은행, 근속 15년 이상 희망퇴직 시행 … 만 39세도 대상 포함",
+     "source": "뉴데일리 경제",
+     "date": "12.16 17:17",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mbjNVME9oSWFSbHVFeFZTc0ZheEJlejdTQUdCVEprLWJsa2thbVdueWxDeTB2bmQ0Yi15YW5fbEdvdEFuaUgwSUJVaGRhRy1mem9ZWUVYamZlZXQwOFJvNHM0N3FSbUdxbE91VnRqSlBnMUJPdjhfQUpLTdIBgAFBVV95cUxQT3dPQ28yTmUycHBidXByYkNOYkNNY2diTTl0N1FnT2xieXNRbEVLQUpvTkpVR0pIMW53dWdJeEdfb0pBWlp4bTlNdThBaHNjVzVBVzNEVkR3TE5BSWdDTUdka2Y3RGxJUHluMzZ4Vy1VNXVpMWs4QUJBb2pKUnVVdg?oc=5"
+    },
+    {
+     "title": "신한은행, 연말 희망퇴직 칼바람…1987년생까지 대상 확대",
+     "source": "이지경제",
+     "date": "12.16 17:14",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0TGNUclpGR1Y4dnVLMkhQelZMWk56dFh1VE1Nd1JOQ0V3MWN6MHdfYm5pRXBDbjBKcmVnQUs3cWgwaWdJMkNRN2l2NGpCOThwQTJGWmk3S280N29VNC0xT3VHalpOc09qN1ZpSzFn?oc=5"
+    },
+    {
+     "title": "신한은행, 연말 희망퇴직 실시…1987년생도 대상",
+     "source": "아주경제",
+     "date": "12.16 17:04",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yYklDQlNUdGNPMERGY25TUjJ1Mlp5c3M5VHdaYVN4VVBiZXdiejVzQ0RicExzZlYwcFl0YlRobjhpcVZ0SEZfYmhIcThZZFljRW1zV0Q2bTI0UdIBWEFVX3lxTFBXLTZucVh4bGJXVGNvbnlDT0RxWG8tcGVEOGY3Yy1Yekp0UkQxelhBMTh4NFNGWU05aHJIZ0MzLXdSQ0NaRUhZTzNYV3BPWEotckRnZGwyY2o?oc=5"
+    },
+    {
+     "title": "신한은행, 희망퇴직 실시…근속 15년 이상 직원 대상",
+     "source": "스마트투데이",
+     "date": "12.16 17:00",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aY28zb0xFc2J6WERuM2dXUUMxNmlaN054OE1oSEd5Vm9rbF9jMnRTMC0zY1d3a1VmVlJGb3FLMWtSb3U2UzM1eUZwazh0bnhSdE1Td1dnSkZNZlpRRE5Z?oc=5"
     }
    ]
   },
@@ -696,8 +696,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 10:59",
- "news_updated": "2026-12-20 10:59",
- "bids_updated": "2026-12-20 10:59",
- "updated": "2026-12-20 10:59"
+ "retire_updated": "2026-12-20 11:29",
+ "news_updated": "2026-12-20 11:29",
+ "bids_updated": "2026-12-20 11:29",
+ "updated": "2026-12-20 11:29"
 }
