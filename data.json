@@ -22,7 +22,7 @@
    "title": "65세엔 얼마, 80세엔 얼마?… 내 연금 수령액 한눈에 확인하는 방법",
    "source": "위키트리",
    "date": "12.20 10:07",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEZBT0hrMEFQamhqdjBac1NVcmVTLXpYQU5TVHFEY01UWkhvdV9nVGpqOVlzMUF4ZWxYMjBGVnI0TkZCRnNhY2I4LUtBaXdIZFZtS2dwMTlhMW5TWl95Z2dKbl9mUW83NHVGV3ZBMWZua1ZpMHc0NHZhTzBGSlZiMUkyc090am5HRnhKUGtSYktIV0lBTkt6SlktUW5NX3lCekVMYVhn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMWJMU1IxS3pMa2lCY2ZQNHhoRzcwNnpYaGtZSW1aTS0wREVwbE9qUjJyYV9xX0VMODFhd2hBbG9fazd3cFAycG1zb1dmUlpYVEpmZnpR?oc=5"
   },
   {
    "title": "일시금 퇴직연금 수령 시 홀수 달 계산 방식 변경: 근로자가 알아야 할 사항.",
@@ -482,12 +482,57 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
+ ],
  "sample": false,
  "retire": [
   {
-   "company": "신한은행",
+   "company": "롯데",
    "count": 9,
+   "people": "",
+   "latest": {
+    "title": "롯데손보 희망퇴직, 신한금융 '실질 인수가' 낮추기 포석",
+    "source": "뉴스토마토",
+    "date": "12.15 08:17",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aYXdRRFNWQnZPN1JVa25peGpSWkZCblZoNVBLTUlYRW5PWU5Pd0FXWEdIRlRvc1NYUlU3TVpVcHV6M1c3aE1aRDFaN25mdzlrQW1UdW50MWJMNjlJUENIWA?oc=5"
+   },
+   "articles": [
+    {
+     "title": "술도, 음료도 안마시더니…롯데칠성·코카콜라 등 도미노 희망퇴직[얼어붙은 유통가①]",
+     "source": "뉴시스",
+     "date": "12.12 12:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdzVBbW9VSGVBdDQwUTVWbk5lblFqYWNNNFFsVG1iRVk5Z2Y1NDJvRS1zZkZxZFRkYnRySzA5MENqWmZieXNEcVZ5WGlBclRqRGNoREczcnBGdml0aXBkRtIBeEFVX3lxTE1sVjdkbmVDRkc3NGhIWEVRT0dCRVdxaVFaczNJcGVhQVdIOS1jMHdSc3R6blVUU0t4cF9OZkNRb0dXbFAxSUs1Q2VFQjVlTVhIYmtHdzhILTZwZ1VZUlNsMnQ3VWRaTXhfblVJbDFoV0ZTY0lzTHZONg?oc=5"
+    },
+    {
+     "title": "롯데손보, 근속 7년차도 희망퇴직 대상에",
+     "source": "보험매일",
+     "date": "12.12 06:37",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTThHajctVnREOG5MMGhGeVp4SE5idlRVZWQyU0lBUTRnUEI3VElGUzF1TDNkZzdYNXcxLUVueTVlR3BSV0Qzend5YzgxN25DWnN6M3VaUW1mNWVPSDZfY083LU1ZYzIt?oc=5"
+    },
+    {
+     "title": "롯데손보, 희망퇴직 실시",
+     "source": "DealSite경제TV",
+     "date": "12.11 19:34",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTFJYWDk3OHVXMzdPV2ItY0ZwWTJ1SDFTUWt0cVpGMFdCX21tS2lSa1hpeFVVdzcyZ3pzSmZoTk1rYzJHbFQ0RGR4N19rRzFFUzhWRS1B?oc=5"
+    },
+    {
+     "title": "롯데손보, 신한금융 편입 앞두고 희망퇴직… 기본급 최대 40개월치 지급",
+     "source": "Chosunbiz",
+     "date": "12.11 17:59",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ09NcmxBR200eXNBYXB3TVQycWRpTjJZSlFRNlAzZ2w1TjFEY2pyMjJEVUVLUC1xVjZNM1pGeko5WlFIMVNvcGxZVTRMRlI4enI3aFhES1ZUZnNVM00yVUhaNjNmUTVTY0tmTWpncVBOeHp0eUU0aWdzdkY4clh1N9IBlAFBVV95cUxOdWYySXA3YkdPX0JHTzF3REYyRzlqdEJ4cFBZRVc5Q1Zja1h6Wjc0RmMxREFvX2xTaTJ3aVUtUVNrWHhrUmR3UTM0cGRwMDR0NENySmlLY091WDItZUFLMnF6SWpNSXVFQ0s2Rm83N2JmV1VhMkJYbllFV0E2YVdpXzhNQjBGMmlySURHRVkwTFlvckdf?oc=5"
+    },
+    {
+     "title": "롯데손해보험, 희망퇴직 실시...신한금융 편입 대비 효율화 조치",
+     "source": "메디컬투데이",
+     "date": "12.11 17:46",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TcGw2ZFppdDRtYXRiMmE4LVNDZ2tBVHhDa0VFYzYxQjJldmVmOG91V25JTVBrQ3BpbzRIM2NKdXpoLWZrYlhBZmlXX0Vud0ZlenR5ZmJrY0xlQnd2c3I2X285UVF3NW1JY1RJWA?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "신한은행",
+   "count": 8,
    "people": "",
    "latest": {
     "title": "신한은행, 희망퇴직으로 청년 채용 여력 키운다",
@@ -525,49 +570,6 @@
      "source": "스마트투데이",
      "date": "12.16 17:00",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aY28zb0xFc2J6WERuM2dXUUMxNmlaN054OE1oSEd5Vm9rbF9jMnRTMC0zY1d3a1VmVlJGb3FLMWtSb3U2UzM1eUZwazh0bnhSdE1Td1dnSkZNZlpRRE5Z?oc=5"
-    }
-   ]
-  },
-  {
-   "company": "롯데",
-   "count": 8,
-   "people": "",
-   "latest": {
-    "title": "롯데손보 희망퇴직, 신한금융 '실질 인수가' 낮추기 포석",
-    "source": "뉴스토마토",
-    "date": "12.15 08:17",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aYXdRRFNWQnZPN1JVa25peGpSWkZCblZoNVBLTUlYRW5PWU5Pd0FXWEdIRlRvc1NYUlU3TVpVcHV6M1c3aE1aRDFaN25mdzlrQW1UdW50MWJMNjlJUENIWA?oc=5"
-   },
-   "articles": [
-    {
-     "title": "술도, 음료도 안마시더니…롯데칠성·코카콜라 등 도미노 희망퇴직[얼어붙은 유통가①]",
-     "source": "뉴시스",
-     "date": "12.12 12:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdzVBbW9VSGVBdDQwUTVWbk5lblFqYWNNNFFsVG1iRVk5Z2Y1NDJvRS1zZkZxZFRkYnRySzA5MENqWmZieXNEcVZ5WGlBclRqRGNoREczcnBGdml0aXBkRtIBeEFVX3lxTE1sVjdkbmVDRkc3NGhIWEVRT0dCRVdxaVFaczNJcGVhQVdIOS1jMHdSc3R6blVUU0t4cF9OZkNRb0dXbFAxSUs1Q2VFQjVlTVhIYmtHdzhILTZwZ1VZUlNsMnQ3VWRaTXhfblVJbDFoV0ZTY0lzTHZONg?oc=5"
-    },
-    {
-     "title": "롯데손보, 근속 7년차도 희망퇴직 대상에",
-     "source": "보험매일",
-     "date": "12.12 06:37",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTThHajctVnREOG5MMGhGeVp4SE5idlRVZWQyU0lBUTRnUEI3VElGUzF1TDNkZzdYNXcxLUVueTVlR3BSV0Qzend5YzgxN25DWnN6M3VaUW1mNWVPSDZfY083LU1ZYzIt?oc=5"
-    },
-    {
-     "title": "롯데손보, 신한금융 편입 앞두고 희망퇴직… 기본급 최대 40개월치 지급",
-     "source": "Chosunbiz",
-     "date": "12.11 17:59",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ09NcmxBR200eXNBYXB3TVQycWRpTjJZSlFRNlAzZ2w1TjFEY2pyMjJEVUVLUC1xVjZNM1pGeko5WlFIMVNvcGxZVTRMRlI4enI3aFhES1ZUZnNVM00yVUhaNjNmUTVTY0tmTWpncVBOeHp0eUU0aWdzdkY4clh1N9IBlAFBVV95cUxOdWYySXA3YkdPX0JHTzF3REYyRzlqdEJ4cFBZRVc5Q1Zja1h6Wjc0RmMxREFvX2xTaTJ3aVUtUVNrWHhrUmR3UTM0cGRwMDR0NENySmlLY091WDItZUFLMnF6SWpNSXVFQ0s2Rm83N2JmV1VhMkJYbllFV0E2YVdpXzhNQjBGMmlySURHRVkwTFlvckdf?oc=5"
-    },
-    {
-     "title": "롯데손해보험, 희망퇴직 실시...신한금융 편입 대비 효율화 조치",
-     "source": "메디컬투데이",
-     "date": "12.11 17:46",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TcGw2ZFppdDRtYXRiMmE4LVNDZ2tBVHhDa0VFYzYxQjJldmVmOG91V25JTVBrQ3BpbzRIM2NKdXpoLWZrYlhBZmlXX0Vud0ZlenR5ZmJrY0xlQnd2c3I2X285UVF3NW1JY1RJWA?oc=5"
-    },
-    {
-     "title": "신한금융 편입 앞둔 롯데손보, 희망퇴직 실시…최대 40개월치 지급",
-     "source": "디지털데일리",
-     "date": "12.11 17:37",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MY2hwN3I0NWhua1BwLUdQU3NkdkFaa2VveXl2OGFGLVl6N3VNdE5mUXkxTG9QRDh1Z1pBSW1XZGJOZzAxRDBMZy05VXNlVFIzeUJiM0hqdkJoYkg0UTNnd0JB?oc=5"
     }
    ]
   },
@@ -696,8 +698,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 13:59",
- "news_updated": "2026-12-20 13:59",
+ "retire_updated": "2026-12-20 14:28",
+ "news_updated": "2026-12-20 14:28",
  "bids_updated": "2026-12-20 13:59",
- "updated": "2026-12-20 13:59"
+ "updated": "2026-12-20 14:28"
 }
