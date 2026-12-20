@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "제2회 연금포럼 | 기금형 퇴직연금, 어떻게 준비할까?",
+   "source": "글로벌에픽",
+   "date": "12.21 00:02",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WMFUwYl9Mc3hwVXlDT3RSTjhWVG4xQkg5UkNLNGFSRUE2X2NydDhRMTNPbk9PZzM3dEFieFZYOEx4M054b0xEZDE5djVEQmM?oc=5"
+  },
+  {
    "title": "iM뱅크, 한국산업기술기획평가원 주거래은행 협약",
    "source": "웹이코노미",
    "date": "12.20 22:32",
@@ -77,6 +83,12 @@
    "source": "유스연합",
    "date": "12.20 09:44",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lZmlQTV9xTEtBdjN4aXpyY3RJQ201OGNlTkZBLTRoalU4WnRBRG1ybnFlN3AwNUZ6WlNGTW9ub3owSy1DOU1IemswQko1UjZ6Q080?oc=5"
+  },
+  {
+   "title": "연금 데이터",
+   "source": "글로벌에픽",
+   "date": "12.20 09:40",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRTWVZeUx5cmZobmtqU0d0dEtmSEVkbmJQZkZCYTdMb1NDNGhXYlZPTUdoa3VjVnJSNTk5U1FhOVZzU1NiTHo0NGRWSGtxYTd3b0dUUWdBcw?oc=5"
   },
   {
    "title": "은퇴는 63.1세, 생활비는 공적 지원·연금이 65.8% 차지",
@@ -295,12 +307,6 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XV1hEa3FIa1RQMDdxdkV3dU1OSGFhZTZ5NVlxTTZHWDVqT0xJS1RILUJkRVIxRFZIalpTODFsZUNudWRjNVA5THo5Sm1zNVBWVS1OOV9XemV0NGF3VVdobUNic0VnbEI1Nm0yNllxTmzSAXRBVV95cUxOcXpBWE1HSzQ3TUhHSUQ3MWJicHc1TEhseHJzaGoyZVVhbmxPWEpsaDczOU8xWjdDaGtUaFo0c1ZQNlFqWExzb0xXUVhTdFFIdm9MOVlnbldObTlQUHRyQlRoMDJhM3dPaF83UHdSbExqVEd0Ug?oc=5"
   },
   {
-   "title": "KB국민은행, 연금 수령·신탁 가입 고객 건강관리…병원 동행·간병 지원",
-   "source": "파이낸셜투데이",
-   "date": "12.18 13:52",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16eFdCQmpDRUJITFVLVHZOTzdleENXeHNHOGJjUXpBR2UtWDBnUjB5YzVOUy15RXJVcHlzWXBtbmdBSjRyaXpEWHlqTm4zb2tidHdvakdyX2twei0tNlBaRlA2SFdCTmNncjhv0gFuQVVfeXFMTTI1M2dSWU5BTTdzdHdFVGxtcDlmNklfYmJ5a0NzUV9yem9PQXNTQWZpWGdNNUVvU3o2amFWUDhGVUsyRUVEdkwxQ0hxNmFlTGFhbDg4WjBPTTBMOS1tMlZnTy00ci10TVBoZWFvdWc?oc=5"
-  },
-  {
    "title": "교보생명, 고용노동부 퇴직연금 우수사업자 선정",
    "source": "로이슈",
    "date": "12.18 13:25",
@@ -311,12 +317,6 @@
    "source": "파이낸셜뉴스",
    "date": "12.18 13:23",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NYUZnVkpFa2tobHdIcWdTbUV4QUYzX3pWSkpqRDBVaXNGaFc5RUlyZkxCbVVyQW15ZDdwUW1JMW9mdE8xNDA1d2cwQTlHVk5heENrZEg3NWw0QQ?oc=5"
-  },
-  {
-   "title": "핀사이트랩스, 금융 콘텐츠서 오프라인 교육으로…자산관리 사업 확대",
-   "source": "팍스경제TV",
-   "date": "12.18 12:07",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYSVZBckk0M09VWEk5a1I3aHVtV3lteDdSOHg1clNJQlhnNmlsRDRwZG0wLWJydGtKVEFSVXZxZGhhUUwzQnJNQU1qV0tsVVF6UkRkRGM4NDl2a2FldTBhTUhmUS0yekNL?oc=5"
   },
   {
    "title": "우리은행 희망퇴직, 특별퇴직금 최대 31개월치",
@@ -719,8 +719,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 23:18",
- "news_updated": "2026-12-20 23:18",
- "bids_updated": "2026-12-20 23:18",
- "updated": "2026-12-20 23:18"
+ "retire_updated": "2026-12-21 00:04",
+ "news_updated": "2026-12-21 00:04",
+ "bids_updated": "2026-12-21 00:04",
+ "updated": "2026-12-21 00:04"
 }
