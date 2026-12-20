@@ -85,12 +85,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2bU9JQUllWGpQeVZpQVJlTUFvbEFMR2N2d28zd25fdTZ4aE84Zlg2V3pLbmVITi1pMlltTzlBQ2Y2akF5aHI4QTQ5NW42blltYWk2VA?oc=5"
   },
   {
-   "title": "“내 퇴직연금 괜찮을까?” KB국민은행이 전한 해답",
-   "source": "브런치",
-   "date": "12.19 20:41",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GQXRnS255U1I4VmhDN2trLXd2a3VrSFBNdXpwaWFrOGlmdFFNUEVaZVp1eVhOM1NTSDVqTEF0UnozS29oREZIaUdqbw?oc=5"
-  },
-  {
    "title": "돈 다 잃고 퇴직연금까지...27세 아빠 죽음에 머스크 '피소', 무슨 일?",
    "source": "머니투데이",
    "date": "12.19 17:16",
@@ -257,6 +251,12 @@
    "source": "로이슈",
    "date": "12.18 13:25",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZYURDbVRlajVheS1vSXVNNDFqdjFqaVJXUGhlNzJQNlI0cjNVcFlEV2pWc1VCcmR4OXBwWDNpT09LbWlOQlc1UHdsczF6MUxZNXVaU0pTeEdNWVdpdXNHcVN4c3czRGZXSHhabmlFc2pPUHdpLS13eW5n?oc=5"
+  },
+  {
+   "title": "우리은행 인니법인, 퇴직연금 대출채권 3조9070억루피아에 매각",
+   "source": "파이낸셜뉴스",
+   "date": "12.18 13:23",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NYUZnVkpFa2tobHdIcWdTbUV4QUYzX3pWSkpqRDBVaXNGaFc5RUlyZkxCbVVyQW15ZDdwUW1JMW9mdE8xNDA1d2cwQTlHVk5heENrZEg3NWw0QQ?oc=5"
   },
   {
    "title": "“당장 먹고 살 돈도 없는데 노후가 문제냐”…결국 퇴직연금까지 손대는 美 중산층",
@@ -437,18 +437,6 @@
    "source": "뉴스포스트",
    "date": "12.17 16:40",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kRVg2RVFaN1dYazcyZkhmdkRMdnNTWmp1U2syM2Vqb1FGYWgxNG5WZHc4TkJJb1NNZHpib0tKbGdDaTh1SXloQmJZNkREaG5ISjJHS2xhRUhodV85Z3pGd0pNWDdHdkN5?oc=5"
-  },
-  {
-   "title": "한국투자증권, 12월 퇴직연금 ELB 발행 일시 중단…공정위 조사 여파",
-   "source": "FETV",
-   "date": "12.17 16:21",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oWFlJUVpLM1ZGZ0lHcmNHdldlcjd3SkhDY3JrcTBtWTl5bndKbVJhdm56STN2YW1HOXlPaUZseExtUmdncElIdFpwR1VfWU5jZFlLUmd6SmRRa3BGZFZ3bG1fUV9zSkxi?oc=5"
-  },
-  {
-   "title": "중장년층, 집 사려고 퇴직연금까지 깬다…상급지 진입·갈아타기 나서",
-   "source": "자유일보",
-   "date": "12.17 16:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84a24zLUFvdUZZX0tfSlRQTFZvbkJpa3RXMGVLeFlsQ3NzM2ZDMzZhcUlQYmNkLTBZXzVpa1ZQTzY5S0FWRzRBWVdjZlFfVTRPMjg3VFU4c24yNC00MUtkNnJfM04tdUlCOWVR0gFvQVVfeXFMT29aM05aTlBFdkZjREE0WE9ZMTRwUnYyQjItdnREaW83SzgxTzd3dG5uN2lmdzdVTGdkZldrTDhfOHE1RnlVZnlRcldvc19fbXRab3JjM2M5YUtPZ05DVjE2V3locHdCZnV6enlGcjFF?oc=5"
   }
  ],
  "bids": [
@@ -492,49 +480,6 @@
  "sample": false,
  "retire": [
   {
-   "company": "롯데",
-   "count": 9,
-   "people": "",
-   "latest": {
-    "title": "롯데손보 희망퇴직, 신한금융 '실질 인수가' 낮추기 포석",
-    "source": "뉴스토마토",
-    "date": "12.15 08:17",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aYXdRRFNWQnZPN1JVa25peGpSWkZCblZoNVBLTUlYRW5PWU5Pd0FXWEdIRlRvc1NYUlU3TVpVcHV6M1c3aE1aRDFaN25mdzlrQW1UdW50MWJMNjlJUENIWA?oc=5"
-   },
-   "articles": [
-    {
-     "title": "술도, 음료도 안마시더니…롯데칠성·코카콜라 등 도미노 희망퇴직[얼어붙은 유통가①]",
-     "source": "뉴시스",
-     "date": "12.12 12:00",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdzVBbW9VSGVBdDQwUTVWbk5lblFqYWNNNFFsVG1iRVk5Z2Y1NDJvRS1zZkZxZFRkYnRySzA5MENqWmZieXNEcVZ5WGlBclRqRGNoREczcnBGdml0aXBkRtIBeEFVX3lxTE1sVjdkbmVDRkc3NGhIWEVRT0dCRVdxaVFaczNJcGVhQVdIOS1jMHdSc3R6blVUU0t4cF9OZkNRb0dXbFAxSUs1Q2VFQjVlTVhIYmtHdzhILTZwZ1VZUlNsMnQ3VWRaTXhfblVJbDFoV0ZTY0lzTHZONg?oc=5"
-    },
-    {
-     "title": "롯데손보, 근속 7년차도 희망퇴직 대상에",
-     "source": "보험매일",
-     "date": "12.12 06:37",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTThHajctVnREOG5MMGhGeVp4SE5idlRVZWQyU0lBUTRnUEI3VElGUzF1TDNkZzdYNXcxLUVueTVlR3BSV0Qzend5YzgxN25DWnN6M3VaUW1mNWVPSDZfY083LU1ZYzIt?oc=5"
-    },
-    {
-     "title": "롯데손보, 희망퇴직 실시",
-     "source": "DealSite경제TV",
-     "date": "12.11 19:34",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTFJYWDk3OHVXMzdPV2ItY0ZwWTJ1SDFTUWt0cVpGMFdCX21tS2lSa1hpeFVVdzcyZ3pzSmZoTk1rYzJHbFQ0RGR4N19rRzFFUzhWRS1B?oc=5"
-    },
-    {
-     "title": "롯데손보, 신한금융 편입 앞두고 희망퇴직… 기본급 최대 40개월치 지급",
-     "source": "Chosunbiz",
-     "date": "12.11 17:59",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ09NcmxBR200eXNBYXB3TVQycWRpTjJZSlFRNlAzZ2w1TjFEY2pyMjJEVUVLUC1xVjZNM1pGeko5WlFIMVNvcGxZVTRMRlI4enI3aFhES1ZUZnNVM00yVUhaNjNmUTVTY0tmTWpncVBOeHp0eUU0aWdzdkY4clh1N9IBlAFBVV95cUxOdWYySXA3YkdPX0JHTzF3REYyRzlqdEJ4cFBZRVc5Q1Zja1h6Wjc0RmMxREFvX2xTaTJ3aVUtUVNrWHhrUmR3UTM0cGRwMDR0NENySmlLY091WDItZUFLMnF6SWpNSXVFQ0s2Rm83N2JmV1VhMkJYbllFV0E2YVdpXzhNQjBGMmlySURHRVkwTFlvckdf?oc=5"
-    },
-    {
-     "title": "롯데손해보험, 희망퇴직 실시...신한금융 편입 대비 효율화 조치",
-     "source": "메디컬투데이",
-     "date": "12.11 17:46",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TcGw2ZFppdDRtYXRiMmE4LVNDZ2tBVHhDa0VFYzYxQjJldmVmOG91V25JTVBrQ3BpbzRIM2NKdXpoLWZrYlhBZmlXX0Vud0ZlenR5ZmJrY0xlQnd2c3I2X285UVF3NW1JY1RJWA?oc=5"
-    }
-   ]
-  },
-  {
    "company": "신한은행",
    "count": 8,
    "people": "",
@@ -574,6 +519,49 @@
      "source": "스마트투데이",
      "date": "12.16 17:00",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aY28zb0xFc2J6WERuM2dXUUMxNmlaN054OE1oSEd5Vm9rbF9jMnRTMC0zY1d3a1VmVlJGb3FLMWtSb3U2UzM1eUZwazh0bnhSdE1Td1dnSkZNZlpRRE5Z?oc=5"
+    }
+   ]
+  },
+  {
+   "company": "롯데",
+   "count": 8,
+   "people": "",
+   "latest": {
+    "title": "롯데손보 희망퇴직, 신한금융 '실질 인수가' 낮추기 포석",
+    "source": "뉴스토마토",
+    "date": "12.15 08:17",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aYXdRRFNWQnZPN1JVa25peGpSWkZCblZoNVBLTUlYRW5PWU5Pd0FXWEdIRlRvc1NYUlU3TVpVcHV6M1c3aE1aRDFaN25mdzlrQW1UdW50MWJMNjlJUENIWA?oc=5"
+   },
+   "articles": [
+    {
+     "title": "술도, 음료도 안마시더니…롯데칠성·코카콜라 등 도미노 희망퇴직[얼어붙은 유통가①]",
+     "source": "뉴시스",
+     "date": "12.12 12:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdzVBbW9VSGVBdDQwUTVWbk5lblFqYWNNNFFsVG1iRVk5Z2Y1NDJvRS1zZkZxZFRkYnRySzA5MENqWmZieXNEcVZ5WGlBclRqRGNoREczcnBGdml0aXBkRtIBeEFVX3lxTE1sVjdkbmVDRkc3NGhIWEVRT0dCRVdxaVFaczNJcGVhQVdIOS1jMHdSc3R6blVUU0t4cF9OZkNRb0dXbFAxSUs1Q2VFQjVlTVhIYmtHdzhILTZwZ1VZUlNsMnQ3VWRaTXhfblVJbDFoV0ZTY0lzTHZONg?oc=5"
+    },
+    {
+     "title": "롯데손보, 근속 7년차도 희망퇴직 대상에",
+     "source": "보험매일",
+     "date": "12.12 06:37",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTThHajctVnREOG5MMGhGeVp4SE5idlRVZWQyU0lBUTRnUEI3VElGUzF1TDNkZzdYNXcxLUVueTVlR3BSV0Qzend5YzgxN25DWnN6M3VaUW1mNWVPSDZfY083LU1ZYzIt?oc=5"
+    },
+    {
+     "title": "롯데손해보험, 희망퇴직 실시...신한금융 편입 대비 효율화 조치",
+     "source": "메디컬투데이",
+     "date": "12.11 17:46",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TcGw2ZFppdDRtYXRiMmE4LVNDZ2tBVHhDa0VFYzYxQjJldmVmOG91V25JTVBrQ3BpbzRIM2NKdXpoLWZrYlhBZmlXX0Vud0ZlenR5ZmJrY0xlQnd2c3I2X285UVF3NW1JY1RJWA?oc=5"
+    },
+    {
+     "title": "신한금융 편입 앞둔 롯데손보, 희망퇴직 실시…최대 40개월치 지급",
+     "source": "디지털데일리",
+     "date": "12.11 17:37",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1T0ZNZnZ5UE1SU3BYUzN1ZEg2MmllOWdMSThPaWt2VnI5TWdud0haQ2k0blZIS3dZM2ZwTUFWUTZMRmVIT0JCeFVEVWJuckNFNEZxa2pxS0ZsT2hWTUpBQ2lqV2w?oc=5"
+    },
+    {
+     "title": "[단독] 롯데손보, 희망퇴직 돌입…근속 7년 이상도 대상",
+     "source": "서울경제",
+     "date": "12.11 17:00",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zSkpsYjc3anZmVVZiSEptZkZXN3VYWmx4UUhIYXpHbDVmYktIcXkwdUdSbnVSRlA0c2pxclhwNjkwcFQwdFpIYUZTMFo3aW0xekHSAVNBVV95cUxQblk3aldUUGttOFloRDlxWDdwOXRla2tfckdWYXNUdWNIbXZ5WHUxUTNPUVdrNV9UbU85Z0JKYWhEOUJDTXZoN3RTclJMYWFOVDI1Yw?oc=5"
     }
    ]
   },
@@ -702,8 +690,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-20 15:37",
- "news_updated": "2026-12-20 15:37",
- "bids_updated": "2026-12-20 15:37",
- "updated": "2026-12-20 15:37"
+ "retire_updated": "2026-12-20 16:38",
+ "news_updated": "2026-12-20 16:38",
+ "bids_updated": "2026-12-20 16:38",
+ "updated": "2026-12-20 16:38"
 }
