@@ -247,12 +247,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fS2lzQTVkOGRVbzRoRVNEekNLYzdXLTFyZzdTRU8yZWdOMkhkU2xidUF3SkE1eHhmUi15NVNPTmxfcUZxRlRONGtkY0RNYTNVZktnSXNSV2oyX19jR0E2ai13VWE?oc=5"
   },
   {
-   "title": "신한은행, 퇴직연금 일임서비스 출시…포용금융 2개 부문 수상",
-   "source": "데일리팝",
-   "date": "12.21 12:44",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zOHF1Vk02ZUtDYzltZS0xdGFZQjhFMVR1LUpQNThFZGpuZXBUeFo5TFk1cThrblZEOGt3YWlQTlc0RXduR0x6T2k1Z0VwTi1Wb2dJbUdIdDlHVUN2V1Y2c3ZjR1UwN0Js?oc=5"
-  },
-  {
    "title": "퇴직연금 2028년 의무화…'과거 일한 몫' 사외적립 뺀다",
    "source": "한국신용신문",
    "date": "12.21 12:43",
@@ -287,6 +281,12 @@
    "source": "뉴스저널리즘",
    "date": "12.21 11:02",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuWmZLTld3OVE5TE10MGtIZnM0N0Zpb09aVDBqalI3RnlnVFNhanBxT1h3Nl8zUW9BWEY4X0RKVDJDWmhUeE01WGU0ODFTTF9naHdZd0NFRWYxMURsaGFRN3hKdlFPamtTYlRn?oc=5"
+  },
+  {
+   "title": "[한투證, 연금의 시간 ②] 대기업 뚫고 플랫폼 손질…연금 영업 '투트랙'",
+   "source": "뉴스저널리즘",
+   "date": "12.21 11:01",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTbmRKN0NubDlNWkVNaWFKdVVZYVV1bHlHV1NJcnZPY2xTNUtOSi1vYzJlZzdOQllKV2ZYNGxjRUlIcFl5blZxdjNXaGtNQmpzZFR2VGIyamMyTm54SmxkSTRFSnBEZkIxaG1F?oc=5"
   },
   {
    "title": "신한은행, 퇴직연금 로보어드바이저 일임서비스 출시…직접투자 병행 가능",
@@ -337,16 +337,16 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vMEZld0xOSlV0ZzR4Vm5OYVVoVmdpZHo0d0NHZWNFei12dXRNbFlCT1I0eE1hU2RlMkYyZEhUTVpUUVZYOXNmbzhaNXRpV09GNnVVTmtEVVdCVTZsamNzN3lZbHZaUnI3a2RHR0JXUQ?oc=5"
   },
   {
+   "title": "[원종현의 연금이야기]시장이 답할 차례다",
+   "source": "이데일리",
+   "date": "12.21 05:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSjhhWlZySkJ0SWFjNGFZY282VEdmRkRoZEFwUmhjZGV0V0FZRTBXUmp2NUg2dFF0Y0E4QXlQRENFbk9tcEh1a0FleTNQYnhlTnpQd3h1blBHZ3R4VkYzZVlnY1VuTmFHUVU0S2h3aGxCeWdvQUVDTl9rN09jUzN0Rw?oc=5"
+  },
+  {
    "title": "신한은행, 퇴직연금 로보어드바이저 일임서비스 출시-증권플러스",
    "source": "증권플러스",
    "date": "12.21 00:25",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2dGMxUkZYTkZreEFzVUJ5RldGWnN0bDNGeG9NX3NFU3pZc1UycS1fYWNDX3p6NGRZZ3kxRXYtaGpxYjNzN1gya05zQ3pkRk5lcDQ4UmowSQ?oc=5"
-  },
-  {
-   "title": "제2회 연금포럼 | 기금형 퇴직연금, 어떻게 준비할까?",
-   "source": "글로벌에픽",
-   "date": "12.21 00:02",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WMFUwYl9Mc3hwVXlDT3RSTjhWVG4xQkg5UkNLNGFSRUE2X2NydDhRMTNPbk9PZzM3dEFieFZYOEx4M054b0xEZDE5djVEQmM?oc=5"
   },
   {
    "title": "‘집 사려고’ 꺼낸 퇴직연금 2조원 돌파… 1인당 5540만원 인출",
@@ -404,9 +404,7 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [
-  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
- ],
+ "notes": [],
  "sample": false,
  "retire": [
   {
@@ -601,8 +599,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-22 07:58",
- "news_updated": "2026-12-22 07:58",
- "bids_updated": "2026-12-22 06:26",
- "updated": "2026-12-22 07:58"
+ "retire_updated": "2026-12-22 08:27",
+ "news_updated": "2026-12-22 08:27",
+ "bids_updated": "2026-12-22 08:27",
+ "updated": "2026-12-22 08:27"
 }
