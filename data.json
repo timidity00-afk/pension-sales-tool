@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "빚투 대신 퇴직연금 직접 굴리다가⋯ 마이너스 수익률에 ‘눈물’",
+   "source": "국민일보",
+   "date": "12.21 23:20",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DOWdtVzBTVThUTm1IWFdnSDJUQy05VEQ4ZjhJdDQxME9qcno5WmhnRGNyMDhHSG5HRnJMR1hfU3dfZDlRcGp0NEI4cGlXSmVRcGFpZUVTYWU?oc=5"
+  },
+  {
    "title": "신한은행, 퇴직연금 로보어드바이저 도입…맞춤형 자산관리 강화",
    "source": "여론과뉴스",
    "date": "12.21 23:07",
@@ -101,12 +107,6 @@
    "source": "한스경제",
    "date": "12.21 17:10",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nNXhmQkw1blVlVUlQWVBCQ1F0cnhwelh1WE56YldzSXlDMElOdXNaVjBVbUEtbEMtTkZTNkdCTllMZ292bXZ4My1tVzJ3aG9PdEl6WmV5MXB2aDRxSEhWakw5VFFzZEJoUzZHYtIBb0FVX3lxTE40MUNFTmtJdlNMUDZfQkRpWXFjdXNibkJOVXdLemtpZDU4cDk5NGEzWXJlZjl0VFJQc3o0UlhXcVYwTTIzazlUXzRiN3F5SzNLemJxa1lRSktJR1kxT3ljTU0yVGZqNWc3dzU5WUNaSQ?oc=5"
-  },
-  {
-   "title": "미래에셋자산운용·신한은행, 퇴직연금 AI 일임 서비스 손잡았다",
-   "source": "중앙이코노미뉴스",
-   "date": "12.21 17:08",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjdTUxV2hNbENsY2I1aUU3Q21mNUhjWWFRMUNwSGJIQnFadUg0aDg0eGpfM19ZMmQyT2FpbnhOLXBKWFNIXy1MOXl5UkZ0anFjQjAxMllYNVBnN0xOS0VxaVFYVTZHbmJ5VlY2WXktdnhwQQ?oc=5"
   },
   {
    "title": "미래에셋자산운용, 신한은행과 맞손…AI 기반 퇴직연금 자산관리",
@@ -593,8 +593,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-21 23:38",
- "news_updated": "2026-12-21 23:38",
- "bids_updated": "2026-12-21 23:38",
- "updated": "2026-12-21 23:38"
+ "retire_updated": "2026-12-22 00:33",
+ "news_updated": "2026-12-22 00:33",
+ "bids_updated": "2026-12-22 00:33",
+ "updated": "2026-12-22 00:33"
 }
