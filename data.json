@@ -489,7 +489,7 @@
   }
  ],
  "notes": [
-  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
+  "기사 갱신에 실패해 이전 내용을 보여줍니다."
  ],
  "sample": false,
  "retire": [
@@ -655,7 +655,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 53,
+   "count": 52,
    "people": "",
    "latest": {
     "title": "연말 대목인데 주류업계 눈물⋯ 근속 5년차도 희망퇴직",
@@ -697,8 +697,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-21 14:23",
+ "retire_updated": "2026-12-21 15:21",
  "news_updated": "2026-12-21 14:23",
- "bids_updated": "2026-12-21 13:20",
- "updated": "2026-12-21 14:23"
+ "bids_updated": "2026-12-21 15:21",
+ "updated": "2026-12-21 15:21"
 }
