@@ -428,7 +428,11 @@
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839753&bidPbancOrd=000"
   }
  ],
- "notes": [],
+ "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다.",
+  "희망퇴직 현황 갱신에 실패해 이전 내용을 보여줍니다.",
+  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
+ ],
  "sample": false,
  "retire": [
   {
@@ -626,5 +630,5 @@
  "retire_updated": "2026-12-21 20:34",
  "news_updated": "2026-12-21 20:34",
  "bids_updated": "2026-12-21 20:34",
- "updated": "2026-12-21 20:34"
+ "updated": "2026-12-21 21:37"
 }
