@@ -2,9 +2,9 @@
  "news": [
   {
    "title": "[기고] 푸른씨앗, 작은 일터에도 존엄한 노후를",
-   "source": "부산파이낸셜뉴스",
+   "source": "파이낸셜뉴스",
    "date": "12.22 18:15",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ERFhwb0NSbTU3akJVT05MakNrYUUwZzVHbTZnRkcyd3VGV2IzdmZBdXhUb25hdHRwc0dKT1NYNFNBLUFTbWVkaEllbUJjeUxVYTRvb2NZd2VJbHVh?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TOG9aZlY4SWFOeVN1c0JHVG5OMFQwS2huemEzdnNoSnJNYmx5X0s4UmNtUml1SVF2bVRFdUdKM1JPdFdldHdPLTJERXdmUVd5MTVDTTZNcGhpdw?oc=5"
   },
   {
    "title": "연금 일임사업 키우는 미래에셋·한투운용…76조 은행 IRP 공략 속도",
@@ -88,7 +88,7 @@
    "title": "[불평등 리포트④] 퇴직연금 501조원 시대, 누구의 노후가 보장되나",
    "source": "위클리서울",
    "date": "12.22 12:19",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uLTVNTVdQaHhFNlYtSm02TWRjb2FSVmQ4aTRvZ0dDelBZODM3UndTZ3hjY0dlTXBOcEhXNUhTa0hlOTlHcmE1dkNtVzFLdTNyZk0tc3c0R1ZBVXNrN2FTQ2JDSjlKU2FPSVpWbg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tYmJybGkxZF9JR3hJbnhvQVFSNzVGcWpCWk9XbUVHTGthQjI4SmVZd3l1eG5XTTVPbzZ4WUtKWWw2QmRYT0o4T09JNVg1bzJiWDZ2NmdMdFdwUTlVMFNTUzVqRUs3WGhOX0k1VGZn?oc=5"
   },
   {
    "title": "中企 직원 22만명 노후자금 모으니…2조원 '뭉칫돈' 됐다",
@@ -211,12 +211,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RQ0ZfWVlQU3dFX0hIc2VHSzgzV2ZWVWRjcDA1Qk5KOVFuNGFBZ295TDNuRG1wa0ZpWXBER2NXenNWdXVlVENGVkVoSGFBRzU2VTdaOWhMMnA?oc=5"
   },
   {
-   "title": "신한은행, AI로 퇴직연금 운용··· 로보어드바이저 서비스 출시",
-   "source": "그린포스트코리아",
-   "date": "12.21 18:30",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55M05Wd1R2T29oYzIybW5saERqM3JmdVhvTFN2NHQyNERHZndZWFZiTzB4QlQzUE9QQlZoTnZMYVVXOTNJdzRmVlFSdnByM2Y2dF92Q2FESW5ocGVpVEkzTGp3Qy1lVzNUcEJEMkhHMC1nUm9TOHfSAXpBVV95cUxOaUFuVWhjTUlrRWsyaWFUaU1nVnlBb2pPLWYzeHFPWnJ5SHEwbmctQmxwb0Jsb2V1djl4bkZXNGNhQmVSRzBxN3JqS0JocGc0cVJsTmF4UlJFMjBiMDRUVVdxTGhrVTNpLXVtUW1MLW5wci1FZnQ2VkdYZw?oc=5"
-  },
-  {
    "title": "퇴직연금 운용도 알고리즘으로…직접·일임 병행",
    "source": "포쓰저널",
    "date": "12.21 18:11",
@@ -301,6 +295,12 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fS2lzQTVkOGRVbzRoRVNEekNLYzdXLTFyZzdTRU8yZWdOMkhkU2xidUF3SkE1eHhmUi15NVNPTmxfcUZxRlRONGtkY0RNYTNVZktnSXNSV2oyX19jR0E2ai13VWE?oc=5"
   },
   {
+   "title": "신한은행, 퇴직연금 일임서비스 출시…포용금융 2개 부문 수상",
+   "source": "데일리팝",
+   "date": "12.21 12:44",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JNWV4SUJVRVZvT29Md09EbVpaWnhYRHBGWm5uUUwyUWotZU11eHp2WEkyV1F3Z1I0Vk9NLWlETFVFQ3lBOFNFSEU3NWtGSEFDV3dMWXotaVFLOWdSczg3YkE3X3Nva3R5alE?oc=5"
+  },
+  {
    "title": "퇴직연금 2028년 의무화…'과거 일한 몫' 사외적립 뺀다",
    "source": "한국신용신문",
    "date": "12.21 12:43",
@@ -383,12 +383,6 @@
    "source": "증권플러스",
    "date": "12.21 00:25",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2dGMxUkZYTkZreEFzVUJ5RldGWnN0bDNGeG9NX3NFU3pZc1UycS1fYWNDX3p6NGRZZ3kxRXYtaGpxYjNzN1gya05zQ3pkRk5lcDQ4UmowSQ?oc=5"
-  },
-  {
-   "title": "제2회 연금포럼 | 기금형 퇴직연금, 어떻게 준비할까?",
-   "source": "글로벌에픽",
-   "date": "12.21 00:02",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WMFUwYl9Mc3hwVXlDT3RSTjhWVG4xQkg5UkNLNGFSRUE2X2NydDhRMTNPbk9PZzM3dEFieFZYOEx4M054b0xEZDE5djVEQmM?oc=5"
   },
   {
    "title": "‘집 사려고’ 꺼낸 퇴직연금 2조원 돌파… 1인당 5540만원 인출",
@@ -599,7 +593,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 43,
+   "count": 44,
    "people": "",
    "latest": {
     "title": "[기획]정년연장 입법화…기업들, 희망퇴직으로 조기 대응",
@@ -613,6 +607,12 @@
      "source": "매일일보",
      "date": "12.22 14:47",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14T0xnSUpfdWlxVDktOEVLbURUWnJUZVRtb3VJQ2Q0NzlGY0JPQVBTTU5sNkxNcWZQMWZSQnJHdmtPVFdWRFloMkVEemhqbFpTUW5FNktJRmF6ODVGM1BsZWJ6WEo?oc=5"
+    },
+    {
+     "title": "SKT 희망퇴직 정규직 15% 몰렸다…인력구조 재편 속도",
+     "source": "문화일보",
+     "date": "12.22 11:57",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MeExuLVpqVDFRaUk4cmtxRHlKUlZwdmh4VzdWN01RbDZHS1BMVXh2M3VieERQTDdVRFNUejhQZlRmMDhyXzdUbDBPNE53NVpy?oc=5"
     },
     {
      "title": "[포토뉴스] 김은숙 강릉시 도시재생과장, 명예퇴직 맞아 고향 왕산면에 성금 100만원 기탁",
@@ -631,18 +631,12 @@
      "source": "파이낸셜뉴스",
      "date": "12.20 18:21",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iY2ZqclF4a3NiUDRMeDU4Skl1UlU5b2ptanlDNWxCTV84cDB6NEYtR29NX2MxYjVCUm5WZWZoV0RBSkhDYlY3UElIVWswc2FUUGNYVEQxNGtsUQ?oc=5"
-    },
-    {
-     "title": "현대제철·한국GM 희망퇴직 칼바람에 인천 제조업 고용 ‘빨간불’",
-     "source": "경기일보",
-     "date": "12.20 18:04",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGMkF2Qy14Y3lQODNuM1ZFYk1XZmN2WjVScnNMb0lXSlhqQzJGRXZUUU9WRUVZUkV2U29RdmdzUXRlN3VrWjE0TUhFV29xOFVDWVF1cUpRaFgtclE?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-22 19:33",
- "news_updated": "2026-12-22 19:33",
- "bids_updated": "2026-12-22 19:33",
- "updated": "2026-12-22 19:33"
+ "retire_updated": "2026-12-22 20:28",
+ "news_updated": "2026-12-22 20:28",
+ "bids_updated": "2026-12-22 20:28",
+ "updated": "2026-12-22 20:28"
 }
