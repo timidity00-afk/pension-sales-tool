@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "​NH아문디, '연금 세일즈맨' 신용인 대표 내정...하나로 TDF 날개?",
+   "source": "뉴스프리존",
+   "date": "12.22 17:02",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YUWlPVnNnRElhRnZCQnZzY3Zad2VmRElwdEktWno0WmljU2szd2pwQVlLeC1Pcy1sX3JleGFTVjFiYzlLcEtmd0lJNG81UHZiejE4Ri1rTVlCZFVIQTBFZUJOMmdJSDBDajFkd084Y21yNEXSAXdBVV95cUxQZ01DVFpvdUQtbVFEcnNnZk92a1FobzhiMkl3RWYwOEdRZnp1UHFUQjNpUWZsU2hJdTJ4QURhVHRmMndfUTlQb3hxUUVVTnRZQl9aZGlZVDRjNUFxNnZHLUtMRFlJYmc3Wkg5M3Y3SzJ6aFk2VGE0dw?oc=5"
+  },
+  {
    "title": "'비대면 특수' 한계 다다른 인뱅..법인뱅킹-M&A-퇴직연금 등 수익 다각화 '관건'",
    "source": "핀포인트뉴스",
    "date": "12.22 16:30",
@@ -113,12 +119,6 @@
    "source": "한국경제",
    "date": "12.22 11:05",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CTzZiLWdFUXpUQ2FOcW9fZWpzQkVZUWNmY2taMS1RVUNkMERkUmJ0UDc2WDhrV2JjdE5kNU1JTzJ3WGgwMVZwUVFYY1NtS09sc29MbzJieXJpdw?oc=5"
-  },
-  {
-   "title": "객관적인 평가로 퇴직연금사업자의 역량을 높이고, 퇴직연금의 신뢰를 더하겠습니다.",
-   "source": "서울Pn",
-   "date": "12.22 10:46",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0dDBESlVzaUw1UE5MVVVqVkhZSGVyQk0yeWRUa2phajJSZU10aG5fS3I1Q05GVXJndHpNZDN0WldqS3htT1RVYmpfbEl2bHF1cXVvT2gyNzBxXzNwVXJ4WVFR?oc=5"
   },
   {
    "title": "[2027 경제정책] 첫째 출산에 1천만원…소득하위 30% 기초연금 추가지원",
@@ -289,6 +289,12 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01c0V4bERUVk9lbHJKMUF1TEtkVU5CaXE2b1ROYWZlNzVRRkhaT3FkZHZSRHdRUW9yWWlFNEV4aUIweXp5VDl2Z0JiY3oxQ01sczZYMjRYUXFITUJUOURhdXBRX2VlS2R6NnNtdTFzbm3SAXRBVV95cUxQcUt6REdDMkwyUm1PS2l3Smx5TG1oT1AySkNEbHoxTUFmcUI1ZVduZF84ZnBVNllsdW5DX2JKNHpmaDlvdGZ4VFhrMXp6bzRwSTVmdXpROHRqaEdOc0U4M3ZCakRySVV5dEQzTEJ2VFExWkktOA?oc=5"
   },
   {
+   "title": "신한은행, 퇴직연금 운용 선택권 확대…로보어드바이저 일임서비스 도입",
+   "source": "직썰",
+   "date": "12.21 14:47",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nSmljZkh0RTNiWVpnS3lsWnRGV2J2eEY0YlMtc1B5SS1pMGczUGx0RS1iNVppUXNacG5GbHlnQUVwM3dKVVptU1ZoTmFBR2VWcWtfVUpRMVNkSnVWWnFySThjbEVmWnZi0gFsQVVfeXFMTmM4SzA2VXBhOS14aGpOOURmVGpFa1Eyb1FuQjhQX1ZQSkFmdVBoRWprRUxuU01iVEFsd3Z0WmJwcU9lMEhRYXFya2xtRHE2ZGlXazYyWVozdUlyamJ4ZlVoQWZXd3N6YzRtTVZG?oc=5"
+  },
+  {
    "title": "미래에셋자산운용, 신한은행과 퇴직연금 로보어드바이저 일임서비스 제공…AI 연금시장 경쟁력 강화",
    "source": "폴리뉴스 Polinews",
    "date": "12.21 14:22",
@@ -409,6 +415,12 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5dXpKOVgxT09jWFJLM3NsbjZlQkp3YmFwcy1zcGN4S2xKMVFYVjVqUENNUm4zQ2VzMFFfNlZaTE9XQkoydTZDTkZaNWZTNXZTZXJJbHM1bU5JSTc3RVRvSi1XUG5fcGpJejZF0gFvQVVfeXFMUGpoclp6ODFBZW5ZY1Fsd0I3TTQ2M1RpaXN4T3R2cTdkZldBR05sVTZFenY3YUVCZVlIUmFHVWdUSTlfTmtsSWIwM0dqSTFtNkc1RVRUbWZub3JRcUtJSjVfQ00tR0FTdGhlMklUWEVF?oc=5"
   },
   {
+   "title": "객관적인 평가로 퇴직연금사업자의 역량을 높이고, 퇴직연금의 신뢰를 더하겠습니다.",
+   "source": "서울Pn",
+   "date": "12.20 12:44",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0dDBESlVzaUw1UE5MVVVqVkhZSGVyQk0yeWRUa2phajJSZU10aG5fS3I1Q05GVXJndHpNZDN0WldqS3htT1RVYmpfbEl2bHF1cXVvT2gyNzBxXzNwVXJ4WVFR?oc=5"
+  },
+  {
    "title": "\"전문가가 알아서 굴려준다\"…퇴직연금 '운용 경쟁' 시대 [김연지의 연금빌드업]",
    "source": "한국경제",
    "date": "12.20 09:00",
@@ -457,7 +469,7 @@
  "retire": [
   {
    "company": "롯데",
-   "count": 9,
+   "count": 12,
    "people": "",
    "latest": {
     "title": "하이트진로·롯데칠성음료 희망퇴직…술 소비 외환위기 후 최저",
@@ -479,22 +491,22 @@
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdzVBbW9VSGVBdDQwUTVWbk5lblFqYWNNNFFsVG1iRVk5Z2Y1NDJvRS1zZkZxZFRkYnRySzA5MENqWmZieXNEcVZ5WGlBclRqRGNoREczcnBGdml0aXBkRtIBeEFVX3lxTE1sVjdkbmVDRkc3NGhIWEVRT0dCRVdxaVFaczNJcGVhQVdIOS1jMHdSc3R6blVUU0t4cF9OZkNRb0dXbFAxSUs1Q2VFQjVlTVhIYmtHdzhILTZwZ1VZUlNsMnQ3VWRaTXhfblVJbDFoV0ZTY0lzTHZONg?oc=5"
     },
     {
+     "title": "팩트Y｜롯데손보, 7년 만에 7년차까지 희망퇴직",
+     "source": "OBC 뉴스",
+     "date": "12.12 17:00",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xcnhhUm9DTmRzUUdCQlpIRTlRMWxnUjYyMXVRN0R3R3ZMZXNRY25WN2VKREt6Y1NzWlpSV2NvX2hMNkIwakhxMk1jQ0Z6YjNqTXJHd0h5Mlg3N2lhV3hGTWhZdnVZUGFvOVE?oc=5"
+    },
+    {
      "title": "롯데손보, 근속 7년차도 희망퇴직 대상에",
      "source": "보험매일",
      "date": "12.12 06:37",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTThHajctVnREOG5MMGhGeVp4SE5idlRVZWQyU0lBUTRnUEI3VElGUzF1TDNkZzdYNXcxLUVueTVlR3BSV0Qzend5YzgxN25DWnN6M3VaUW1mNWVPSDZfY083LU1ZYzIt?oc=5"
     },
     {
-     "title": "신한금융 편입 앞둔 롯데손보, 희망퇴직 실시…최대 40개월치 지급",
-     "source": "디지털데일리",
-     "date": "12.11 17:37",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MY2hwN3I0NWhua1BwLUdQU3NkdkFaa2VveXl2OGFGLVl6N3VNdE5mUXkxTG9QRDh1Z1pBSW1XZGJOZzAxRDBMZy05VXNlVFIzeUJiM0hqdkJoYkg0UTNnd0JB?oc=5"
-    },
-    {
-     "title": "롯데손해보험, 희망퇴직 실시...신한금융 편입 대비 효율화 조치",
-     "source": "메디컬투데이",
-     "date": "12.11 17:00",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TcGw2ZFppdDRtYXRiMmE4LVNDZ2tBVHhDa0VFYzYxQjJldmVmOG91V25JTVBrQ3BpbzRIM2NKdXpoLWZrYlhBZmlXX0Vud0ZlenR5ZmJrY0xlQnd2c3I2X285UVF3NW1JY1RJWA?oc=5"
+     "title": "롯데손보, 희망퇴직 실시",
+     "source": "DealSite경제TV",
+     "date": "12.11 19:34",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wTFJYWDk3OHVXMzdPV2ItY0ZwWTJ1SDFTUWt0cVpGMFdCX21tS2lSa1hpeFVVdzcyZ3pzSmZoTk1rYzJHbFQ0RGR4N19rRzFFUzhWRS1B?oc=5"
     }
    ]
   },
@@ -571,16 +583,16 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0TGNUclpGR1Y4dnVLMkhQelZMWk56dFh1VE1Nd1JOQ0V3MWN6MHdfYm5pRXBDbjBKcmVnQUs3cWgwaWdJMkNRN2l2NGpCOThwQTJGWmk3S280N29VNC0xT3VHalpOc09qN1ZpSzFn?oc=5"
     },
     {
+     "title": "신한은행, 연말 희망퇴직 실시…1987년생도 대상",
+     "source": "아주경제",
+     "date": "12.16 17:04",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yYklDQlNUdGNPMERGY25TUjJ1Mlp5c3M5VHdaYVN4VVBiZXdiejVzQ0RicExzZlYwcFl0YlRobjhpcVZ0SEZfYmhIcThZZFljRW1zV0Q2bTI0UdIBWEFVX3lxTFBXLTZucVh4bGJXVGNvbnlDT0RxWG8tcGVEOGY3Yy1Yekp0UkQxelhBMTh4NFNGWU05aHJIZ0MzLXdSQ0NaRUhZTzNYV3BPWEotckRnZGwyY2o?oc=5"
+    },
+    {
      "title": "신한은행, 희망퇴직 실시…근속 15년 이상 직원 대상",
      "source": "스마트투데이",
      "date": "12.16 17:00",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aY28zb0xFc2J6WERuM2dXUUMxNmlaN054OE1oSEd5Vm9rbF9jMnRTMC0zY1d3a1VmVlJGb3FLMWtSb3U2UzM1eUZwazh0bnhSdE1Td1dnSkZNZlpRRE5Z?oc=5"
-    },
-    {
-     "title": "신한은행, 연말 희망퇴직 실시… 최대 31개월치 기본급",
-     "source": "IT조선",
-     "date": "12.16 16:38",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxOXpnNDRueGFOLVQxZlV6V1Q3UFJjU3FVb0UxaG45VVNiUkdPSXRqUmFyQTQ4UjZaVzlFeXZNVzJKRjBVTGoybm9jRXg0eUJ0WDBMQ0pEbVZscVpLYXZyNUMtc1lPS1VwcGJfZ1lPcUfSAXRBVV95cUxQSldsTzM5UGYtbDlnVTVoUUdURGNqUFpSRnM0SzltWVNqUXE2RVNNcEtfUC1hNGhHdXppejA2TzZaV09GanBQdWRnLU9GUmxrMVdBTmNzR192S2tBYktlNVpZelNxai13TnRVUTdJZnI1ZnZPMw?oc=5"
     }
    ]
   },
@@ -605,7 +617,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 50,
+   "count": 43,
    "people": "",
    "latest": {
     "title": "[기획]정년연장 입법화…기업들, 희망퇴직으로 조기 대응",
@@ -619,6 +631,12 @@
      "source": "매일일보",
      "date": "12.22 14:47",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14T0xnSUpfdWlxVDktOEVLbURUWnJUZVRtb3VJQ2Q0NzlGY0JPQVBTTU5sNkxNcWZQMWZSQnJHdmtPVFdWRFloMkVEemhqbFpTUW5FNktJRmF6ODVGM1BsZWJ6WEo?oc=5"
+    },
+    {
+     "title": "SKT 희망퇴직 정규직 15% 몰렸다…인력구조 재편 속도",
+     "source": "문화일보",
+     "date": "12.22 11:57",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MeExuLVpqVDFRaUk4cmtxRHlKUlZwdmh4VzdWN01RbDZHS1BMVXh2M3VieERQTDdVRFNUejhQZlRmMDhyXzdUbDBPNE53NVpy?oc=5"
     },
     {
      "title": "[포토뉴스] 김은숙 강릉시 도시재생과장, 명예퇴직 맞아 고향 왕산면에 성금 100만원 기탁",
@@ -637,18 +655,12 @@
      "source": "파이낸셜뉴스",
      "date": "12.20 18:21",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iY2ZqclF4a3NiUDRMeDU4Skl1UlU5b2ptanlDNWxCTV84cDB6NEYtR29NX2MxYjVCUm5WZWZoV0RBSkhDYlY3UElIVWswc2FUUGNYVEQxNGtsUQ?oc=5"
-    },
-    {
-     "title": "현대제철·한국GM 희망퇴직 칼바람에 인천 제조업 고용 ‘빨간불’",
-     "source": "경기일보",
-     "date": "12.20 18:04",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGMkF2Qy14Y3lQODNuM1ZFYk1XZmN2WjVScnNMb0lXSlhqQzJGRXZUUU9WRUVZUkV2U29RdmdzUXRlN3VrWjE0TUhFV29xOFVDWVF1cUpRaFgtclE?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-22 16:53",
- "news_updated": "2026-12-22 16:53",
- "bids_updated": "2026-12-22 16:53",
- "updated": "2026-12-22 16:53"
+ "retire_updated": "2026-12-22 17:40",
+ "news_updated": "2026-12-22 17:40",
+ "bids_updated": "2026-12-22 17:40",
+ "updated": "2026-12-22 17:40"
 }
