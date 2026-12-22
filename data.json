@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "공무원연금공단, 퇴직공무원 공동체마을 확대 추진…내년 60개 마을·960세대 규모",
+   "source": "로이슈",
+   "date": "12.22 20:36",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pT0J4YjlmclZSX05oc01PX25PTURPYU9FRGVRcXpmZWJZWlhwN090M203TVFVcTJaT2tpSDZQRHRITGFwNmp3WU4yc192YlRMR0l5VHRCZmlROVRmNHRBTHpicUp2bHQtWl83Zl9fLUwxLTR5LUhMamhR?oc=5"
+  },
+  {
    "title": "[기고] 푸른씨앗, 작은 일터에도 존엄한 노후를",
    "source": "파이낸셜뉴스",
    "date": "12.22 18:15",
@@ -159,7 +165,7 @@
   {
    "title": "“AI가 내 연금 굴려준다”…널뛰는 증시에 증권사 ‘로보 연금’ 경쟁 본격화",
    "source": "조선일보",
-   "date": "12.22 08:31",
+   "date": "12.22 08:37",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU3F3dnB3ZkYzS3RTV2wyYXV3dHpsUm5ELTlLRXEyQVRhUzg2WU9qbmxFeE14SHczM3VHSHh6ZXBIbm9KaURRS3pTVFU2cDVyQW1qQk1HaDY0cjJwN0V1dHd1TnZJLXhuMUhpNFhwOV9ZOUowOUFvY0d2S29PbGR1Sw?oc=5"
   },
   {
@@ -205,10 +211,22 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VSkhXTHo2Y0ltNklOOENUVTljeFhteERGbUV3endMaEpYbkhYcGJON2lSNVNsTllSbm5sZlAwcXZxRElxSU9YS1lsYkY1ZXFfYmduUjZBWjhkczJKTl94blRxR1IzSEhj?oc=5"
   },
   {
+   "title": "미래에셋자산운용, AI 알고리즘 활용 퇴직연금 문화 선도",
+   "source": "경향신문",
+   "date": "12.21 20:31",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02R29ickNmTEI1dkZ6ZExoUmFuS0dJNjY5N1BhMEJQQ3FZc095OWI2bVVxNTVDY2RIUE54ejNBNkhqSWQyVDFTSXJYR3R6LTZ0WjZ1SVFCTFd1UdIBX0FVX3lxTE1YbWNLc0RPcG4xMHh3d2N5OWN2emNhTDB2cy1tYlM0bzZ3QXgzSklLUjlOekZWODg2SS16Uk9MMzZtR2ZhNVJBN3FSZkl2NzI5VlVyVmFpd3EtS1hMZThN?oc=5"
+  },
+  {
    "title": "지난해 ‘집 사려고 꺼내 쓴 퇴직연금’ 역대 최고치",
    "source": "국민일보",
    "date": "12.21 18:54",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RQ0ZfWVlQU3dFX0hIc2VHSzgzV2ZWVWRjcDA1Qk5KOVFuNGFBZ295TDNuRG1wa0ZpWXBER2NXenNWdXVlVENGVkVoSGFBRzU2VTdaOWhMMnA?oc=5"
+  },
+  {
+   "title": "신한은행, AI로 퇴직연금 운용··· 로보어드바이저 서비스 출시",
+   "source": "그린포스트코리아",
+   "date": "12.21 18:30",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55M05Wd1R2T29oYzIybW5saERqM3JmdVhvTFN2NHQyNERHZndZWFZiTzB4QlQzUE9QQlZoTnZMYVVXOTNJdzRmVlFSdnByM2Y2dF92Q2FESW5ocGVpVEkzTGp3Qy1lVzNUcEJEMkhHMC1nUm9TOHfSAXpBVV95cUxOaUFuVWhjTUlrRWsyaWFUaU1nVnlBb2pPLWYzeHFPWnJ5SHEwbmctQmxwb0Jsb2V1djl4bkZXNGNhQmVSRzBxN3JqS0JocGc0cVJsTmF4UlJFMjBiMDRUVVdxTGhrVTNpLXVtUW1MLW5wci1FZnQ2VkdYZw?oc=5"
   },
   {
    "title": "퇴직연금 운용도 알고리즘으로…직접·일임 병행",
@@ -445,7 +463,7 @@
  "retire": [
   {
    "company": "롯데",
-   "count": 12,
+   "count": 11,
    "people": "",
    "latest": {
     "title": "하이트진로·롯데칠성음료 희망퇴직…술 소비 외환위기 후 최저",
@@ -609,10 +627,10 @@
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14T0xnSUpfdWlxVDktOEVLbURUWnJUZVRtb3VJQ2Q0NzlGY0JPQVBTTU5sNkxNcWZQMWZSQnJHdmtPVFdWRFloMkVEemhqbFpTUW5FNktJRmF6ODVGM1BsZWJ6WEo?oc=5"
     },
     {
-     "title": "SKT 희망퇴직 정규직 15% 몰렸다…인력구조 재편 속도",
-     "source": "문화일보",
-     "date": "12.22 11:57",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MeExuLVpqVDFRaUk4cmtxRHlKUlZwdmh4VzdWN01RbDZHS1BMVXh2M3VieERQTDdVRFNUejhQZlRmMDhyXzdUbDBPNE53NVpy?oc=5"
+     "title": "SK쉴더스, 순손실 1542억…대주주 인수금융 부담에 희망퇴직까지",
+     "source": "산경투데이",
+     "date": "12.22 09:55",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEaHJCT2Zsay1SdUNqV2o2LUxFYUVMMkxzRmdhRlFRSk04X2pvcUMzY1dKVTQ5dXd4c09CS281UU9WUjlJcG03Z2o2aGlZT0x6cjRHdkIwVVF2ZUpNMTMyWEE1SUdudnphd3RSYWpFWEPSAXRBVV95cUxNNVpXTm13dFl2aDRYSFBHdjJRRXhMX3MtRXBFY3Z1MUpTZVFPTnZOQ3RJNEs3ak1IWGVNRFE2OHBoMHNGRVJHb2M0RTdaMmRScDVtOEZRaDN3REpjOGxwY1VPYS1IN0s3MFFMVEFNLTctdEZtRQ?oc=5"
     },
     {
      "title": "[포토뉴스] 김은숙 강릉시 도시재생과장, 명예퇴직 맞아 고향 왕산면에 성금 100만원 기탁",
@@ -635,8 +653,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-22 20:28",
- "news_updated": "2026-12-22 20:28",
- "bids_updated": "2026-12-22 20:28",
- "updated": "2026-12-22 20:28"
+ "retire_updated": "2026-12-22 21:06",
+ "news_updated": "2026-12-22 21:06",
+ "bids_updated": "2026-12-22 21:06",
+ "updated": "2026-12-22 21:06"
 }
