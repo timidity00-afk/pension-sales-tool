@@ -548,13 +548,14 @@
   }
  ],
  "notes": [
+  "기사 갱신에 실패해 이전 내용을 보여줍니다.",
   "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
  ],
  "sample": false,
  "retire": [
   {
    "company": "롯데",
-   "count": 13,
+   "count": 14,
    "people": "",
    "latest": {
     "title": "하이트진로·롯데칠성음료 희망퇴직…술 소비 외환위기 후 최저",
@@ -588,53 +589,10 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rUkZ0YVM2dEZDejgxc2FJdWdrWTZiak5LeGRRUGlGbnVNSDI1YjYyWG5PQzVMSG0tdGtjdkpxcFdYb05Tb0ROYjhRRFJBMlpwVEF6N094NlNLc0pPcHAtd1MzXzhnb0hL?oc=5"
     },
     {
-     "title": "롯데손보, 근속 7년차도 희망퇴직 대상에",
-     "source": "보험매일",
-     "date": "12.12 06:37",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTThHajctVnREOG5MMGhGeVp4SE5idlRVZWQyU0lBUTRnUEI3VElGUzF1TDNkZzdYNXcxLUVueTVlR3BSV0Qzend5YzgxN25DWnN6M3VaUW1mNWVPSDZfY083LU1ZYzIt?oc=5"
-    }
-   ]
-  },
-  {
-   "company": "우리은행",
-   "count": 9,
-   "people": "",
-   "latest": {
-    "title": "우리은행, 희망퇴직 실시…기본급 최대 31개월치 특별퇴직금 지급",
-    "source": "메디컬투데이",
-    "date": "12.18 13:55",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBORk9aTFlXUU5WOGF6X1dRZ0tITXlWQlRXMGlSNThwa2lfaFk2X1FoRTdHeVRnaUV1VlpLUWZyb1lqWUUwVjNURUxPYjhKMm42eG1STjVwSFhYbkFzcVdGMkRMb2kxQlZqU0hNZQ?oc=5"
-   },
-   "articles": [
-    {
-     "title": "우리은행, 희망퇴직 실시… 81년생도 대상",
-     "source": "IT조선",
-     "date": "12.18 10:53",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YcllJRmlJRTd0VHRnSWU3cVA1SzV5R0hRS1ZxeS10ZW5fT0VRaGk1ZmRrM2ZIN1JLQUJlNVp0WGszQzF3VnhsQVVJYXdsZlFPU2hWdU5iaGUycDV4NHEtN2ZienlRS3JaYWx2TkhEcXTSAXRBVV95cUxQQUlBWGZ6Q0dUczNnM2sxYjlmYzZLTVR1ZzlrU2hKT3VVdC0xMWtmb05rWnlGc2tqeEo3d2kxTXpWdWd4b3dhT25YUDdaYmdEZDNpNTZUMlg2aXV2cUlFVW9qRllFQlRmd1dPaDVlTTFOcGFMYw?oc=5"
-    },
-    {
-     "title": "우리은행, 45세 이상 희망퇴직…특별퇴직금 최대 31개월분 By 알파경제 alphabiz",
-     "source": "Investing.com 한국어",
-     "date": "12.18 10:42",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43TElXeGtJWVRsUGhjTmZHdU1RSTZidTBwNVJOMDAxSFNFckxQaUF3ay1JVHQ4LVUwbWo0b2YxaXBaNkxwYlRYb0NuSkdUb1JXRGVWckd3Qi1xcG5NTDhBdnM4TVljcTVhcFEtRzdXeEo?oc=5"
-    },
-    {
-     "title": "우리은행, 희망퇴직 접수…최대 31개월치 기본급 지급",
-     "source": "뉴시안",
-     "date": "12.18 10:34",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWmFycGkyclY2TmtoMVlKSjRsejh1WEdCY2V3ZVo0ZVFIenJPOVh3LWxqWWVMS0VuTU5QLVE3S1RaTkUyMVo2c1lqT0dkbkdQZUtNUHhRazdiM0lTUWExNkhCamRWSkhXZloxdA?oc=5"
-    },
-    {
-     "title": "우리은행, 28일까지 희망퇴직 신청 접수",
-     "source": "시사 앤 뉴스",
-     "date": "12.18 09:07",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPQzJ0WFZ0SFZSYjIwMW1ReVM4WnA2ZDNPV3hjTkRLNWxvanFROHFSdC04YTVsbHVFWnZBRWNpWkRNc1NYNW9keXkzNkY?oc=5"
-    },
-    {
-     "title": "우리은행, 40대도 희망퇴직…2.4조 순익에도 인력 재편",
-     "source": "OBC 뉴스",
-     "date": "12.17 23:54",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcjc5QVZnTWQwMk0tSG1tQVlZV215YjlPWjY3M1IzVWhKeGxsMTE1ZE96UGxvV0pXTzlvUWZNOGJEYmVfN2UyQ3oycFFwU3h3NXRTNnFJMkttZlFzTlhMOU5xTFJQd0YtLUE?oc=5"
+     "title": "술도, 음료도 안마시더니…롯데칠성·코카콜라 등 도미노 희망퇴직[얼어붙은 유통가①]",
+     "source": "뉴시스",
+     "date": "12.12 17:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCdzVBbW9VSGVBdDQwUTVWbk5lblFqYWNNNFFsVG1iRVk5Z2Y1NDJvRS1zZkZxZFRkYnRySzA5MENqWmZieXNEcVZ5WGlBclRqRGNoREczcnBGdml0aXBkRtIBeEFVX3lxTE1sVjdkbmVDRkc3NGhIWEVRT0dCRVdxaVFaczNJcGVhQVdIOS1jMHdSc3R6blVUU0t4cF9OZkNRb0dXbFAxSUs1Q2VFQjVlTVhIYmtHdzhILTZwZ1VZUlNsMnQ3VWRaTXhfblVJbDFoV0ZTY0lzTHZONg?oc=5"
     }
    ]
   },
@@ -652,7 +610,7 @@
     {
      "title": "신한은행 근속 15년 이상 희망퇴직...39세도 포함",
      "source": "디지털데일리",
-     "date": "12.16 16:44",
+     "date": "12.16 17:00",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NWUlGYU9hVDBiLXE3N09kNmlyeW56Y1BYRV94ZUt3c3R6ZVNUb2tPU1g4Zm9UeURpazhpbFVLbWRCTHk3MzBFWUdmcmhGNmpYaG5BalRDeVVaWFY2SEFRMThn?oc=5"
     },
     {
@@ -682,6 +640,49 @@
    ]
   },
   {
+   "company": "우리은행",
+   "count": 7,
+   "people": "",
+   "latest": {
+    "title": "우리은행, 희망퇴직 실시…기본급 최대 31개월치 특별퇴직금 지급",
+    "source": "메디컬투데이",
+    "date": "12.18 13:55",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBORk9aTFlXUU5WOGF6X1dRZ0tITXlWQlRXMGlSNThwa2lfaFk2X1FoRTdHeVRnaUV1VlpLUWZyb1lqWUUwVjNURUxPYjhKMm42eG1STjVwSFhYbkFzcVdGMkRMb2kxQlZqU0hNZQ?oc=5"
+   },
+   "articles": [
+    {
+     "title": "우리은행, 45세 이상 희망퇴직…특별퇴직금 최대 31개월분 By 알파경제 alphabiz",
+     "source": "Investing.com 한국어",
+     "date": "12.18 10:42",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43TElXeGtJWVRsUGhjTmZHdU1RSTZidTBwNVJOMDAxSFNFckxQaUF3ay1JVHQ4LVUwbWo0b2YxaXBaNkxwYlRYb0NuSkdUb1JXRGVWckd3Qi1xcG5NTDhBdnM4TVljcTVhcFEtRzdXeEo?oc=5"
+    },
+    {
+     "title": "우리은행, 희망퇴직 접수…최대 31개월치 기본급 지급",
+     "source": "뉴시안",
+     "date": "12.18 10:34",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWmFycGkyclY2TmtoMVlKSjRsejh1WEdCY2V3ZVo0ZVFIenJPOVh3LWxqWWVMS0VuTU5QLVE3S1RaTkUyMVo2c1lqT0dkbkdQZUtNUHhRazdiM0lTUWExNkhCamRWSkhXZloxdA?oc=5"
+    },
+    {
+     "title": "우리은행, 28일까지 희망퇴직 신청 접수",
+     "source": "시사 앤 뉴스",
+     "date": "12.18 09:07",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPQzJ0WFZ0SFZSYjIwMW1ReVM4WnA2ZDNPV3hjTkRLNWxvanFROHFSdC04YTVsbHVFWnZBRWNpWkRNc1NYNW9keXkzNkY?oc=5"
+    },
+    {
+     "title": "우리은행, 40대도 희망퇴직…2.4조 순익에도 인력 재편",
+     "source": "OBC 뉴스",
+     "date": "12.17 23:54",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcjc5QVZnTWQwMk0tSG1tQVlZV215YjlPWjY3M1IzVWhKeGxsMTE1ZE96UGxvV0pXTzlvUWZNOGJEYmVfN2UyQ3oycFFwU3h3NXRTNnFJMkttZlFzTlhMOU5xTFJQd0YtLUE?oc=5"
+    },
+    {
+     "title": "우리은행 희망퇴직 28일까지 접수…1972년 이후 출생자 ‘기본급 31개월치’ 지급",
+     "source": "세계일보",
+     "date": "12.17 18:07",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jbWNabkw1YjFpU0tSenRKdXVBaEdXWngzSk5JX25YWlZWWG80anpiUUVxTS1XMC12dXVYQUJiZHBsbzB3N29FSldSVVZVdkMzZzdZanNXano?oc=5"
+    }
+   ]
+  },
+  {
    "company": "NH농협은행",
    "count": 2,
    "people": "",
@@ -702,7 +703,7 @@
   },
   {
    "company": "기타 기업",
-   "count": 48,
+   "count": 47,
    "people": "",
    "latest": {
     "title": "희망퇴직 줄 잇는데 배당 잔치라니 [취재수첩]",
@@ -744,8 +745,8 @@
    ]
   }
  ],
- "retire_updated": "2026-12-24 23:29",
+ "retire_updated": "2026-12-25 05:09",
  "news_updated": "2026-12-24 23:29",
  "bids_updated": "2026-12-24 15:52",
- "updated": "2026-12-24 23:29"
+ "updated": "2026-12-25 05:09"
 }
