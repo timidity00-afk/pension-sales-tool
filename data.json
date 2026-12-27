@@ -1,28 +1,94 @@
 {
  "news": [
   {
+   "title": "퇴직연금 IRP 세액공제 한도 900만원 환급액 총정리",
+   "source": "재경일보",
+   "date": "12.27 14:39",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwNHFfZ2pHYnJNczVGZ2VhWlhlalYtbjdld2VlYWJQUXVMYVJTdE1nelNqSmZQVkMzT2RPWFZpYVJOUjZkcWFzbkNYSQ?oc=5"
+  },
+  {
+   "title": "퇴직연금 2조원 푸른씨앗, 벤처투자 출자 허용 추진",
+   "source": "재경일보",
+   "date": "12.27 14:04",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82bGVVYzVqaGs3YVhPM0ZaQnZOanl0QjNBUkxTVVdHa0M4V1B6WXlzTWwzRkZUWFI4bDJYQ1kzajBiWC1sMHlXSEhTbw?oc=5"
+  },
+  {
+   "title": "정부, 2조원 퇴직연금 벤처투자 허용…모태펀드 민간자금 확대",
+   "source": "일간투데이",
+   "date": "12.27 14:01",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CcDVCLTc4OXVlU1plRmtKN1A2cHQwQnlfUVNzVEoxMGlFZEtPY1A2TFl4TWo5Zm5KYmpxbDluU3A1YVY1N2ZCZzJxS3MyWUtGOVRKY1RvcHhFVVpkTFhnXzFmS1E1d2trVmxB?oc=5"
+  },
+  {
+   "title": "정부, 2조 규모 중기퇴직연금기금 벤처투자조합 출자 허용",
+   "source": "글로벌경제신문",
+   "date": "12.27 12:47",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtME9Ya0Zia3RZWjBVSjZBMF9HU0R6OFJ6ZldGNXdvaU5sZXNDMXpPcjhvbGZqMm1zek5vcGZOQXh5RXdXcnZwWG1EdUhoOHNiejFlSjFXYzVFd2NGblBMZ1NLamFRakVhQU9sVdIBcEFVX3lxTFB1WnNGMEV4VnVCdFM3ejY1LXV2TDBaQWhBbXJhSXRqNGtYQ2Z6NEJmcll0TjZqWkgzMk51dmdHZ2VEaTBXc3NIZ0dSY05waWcyN3dDZFFTNVNYcDA0UTByOTZ3LUN3a1JRZk84OWxzUks?oc=5"
+  },
+  {
+   "title": "'1.9조원' 중기 퇴직연기금, 벤처투자 빗장 푼다",
+   "source": "뉴시스",
+   "date": "12.27 12:22",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWlg2SC1RN0YzNEZLRU5ZaTh5Vmx6cVg3MlQtMnpSVlVteVJfSXFDYjhIZG9XbkRoSnExb1p1OU9HNHc4WERkVWs3c05YZG9kZzZVY1Jsb3lQMF9kTnY0V9IBeEFVX3lxTE9NWEN1VzJ2YWMtWGkxTXVYVGJnbTZSeXhaa3JZb2w2ZEJTbWI4SG9nSW92dzZYR3lmV29GRkc3eFVHSy1zT0dGWklZTloxbnVRMDZMbUIxdmxUcmRsckZHZVNJZGU3SmlnSkJQSklKcTNadFR0clhrWA?oc=5"
+  },
+  {
+   "title": "수년간 자발적 사회 보험을 꾸준히 납부한 후 연금 수령의 기쁨",
+   "source": "Laodong.vn",
+   "date": "12.27 12:16",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjFPcGhJMlRhR0kzakoweThzUGFkU3FYb2dHUjVndTVEOVhNUW1MQ3o0eDh2bURDLTZJZ1F1TmozZjFzWTJWYldCY3Fmcjk4enZveGdvNDlvUDZESlRIQkxzX01ZdEdqRUJTM19JSnJFX2ZxUG1kRDVYNm8wVU1lcWpoT25oaTdaT25qZzF2cFhWcWZZMXdWZ00zaVhXRFF5VHBTaEVWYlQ?oc=5"
+  },
+  {
+   "title": "보험사서 빠져나간 퇴직연금 4300억원…낮은 수수료도 못 막은 ‘수익률 격차’",
+   "source": "보험저널",
+   "date": "12.27 12:05",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UUHRjZkhvYVZyVEFMeloxaHRNU0V5UVJRNU1aY3lFZDJndU9GeUpNeGVVc1RHUmM5Zk9WS0tFQjJ6bTV2Z3dheXYtZjZ0QWJwRi10V3k2MmNLVXZLa2Z5MXR5eVIxWVZRdFhOLXdjaw?oc=5"
+  },
+  {
+   "title": "연금 머니무브, 보험사 이탈률 은행보다 높았다",
+   "source": "보험매일",
+   "date": "12.27 12:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6UndieGczOWJLTi1BcFNtbzdORjZ4SDZLdG4zYUJGN0NMVy1hWE12Z2s4ZzUwNVc0b095TUhvS3A4RkpKRTZBaFduYV9NbzI2Tkg0UTZHQ0lfcU9HUlBNM3M0SU5wV1pR?oc=5"
+  },
+  {
+   "title": "성년 이후 ‘우리아이자립펀드’는… 보험사 장기 운용 역량 주목해야",
+   "source": "한국보험신문",
+   "date": "12.27 12:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5reFNGQUJqcmF3d203ZVVNblpqSEpyYWhlekdVamVLLWtpa0l0NXZrM2hoN1BsZmhJRlNjeXpfb0ZFVXo0Nm5QZTJ5Nkt0V2dVZzk0Slppc1FvSldFNnNRel81cFdpczl3RWVv0gFvQVVfeXFMT0duV2dnMkxSYVZORnZKUklhRzdTSXp6NVZJVnV3cE5KU3dLLUFnMS1MRU9Xa3NRSHlmNlRWbUQ3U0NEZEhjVlh6bnR2d1dxMVBSSy1jVDFHLUQtdEg0T3d2TlRzOTltaVJSQUN5OGNJ?oc=5"
+  },
+  {
+   "title": "'우리아이자립펀드' 노후 자산까지⋯\"개인연금·IRP 연계해야\"",
+   "source": "아이뉴스24",
+   "date": "12.27 12:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lVWJCakhWaVBOVkoxXzIxNmdZUWl4QmlrVno3ckdpdmN3YlNweEZnSjlJXzg5RnE0NlFOT005YmVTZkJXX1A1NlRiWQ?oc=5"
+  },
+  {
+   "title": "신한투자증권, ‘연금은 일찍 시작하고 정기 납입’…노후자산 키우는 연금투자 십계명 공개",
+   "source": "나눔경제뉴스",
+   "date": "12.27 09:57",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvUlp2WkU2MjdTSmxXcU91eXREYWRFZjZvaDhMXzFCZ1hMeFBxeTZybkJMNEFfOVpuTF9wMTdLQ3VYRExBS1p4ZVJfQWhMb3cxdkVBbWF2LWV2U2dRVW54VzFLb0Y1UUhfaVdmNQ?oc=5"
+  },
+  {
+   "title": "2조원 ‘푸른씨앗’ 벤처투자 빗장 푼다…연기금·금융권 유인책 총동원",
+   "source": "글로벌에픽",
+   "date": "12.27 09:53",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JemFFZ1dRQi1WdVJXWXU5U1BuMXZ3Tzl6a1l6b1dWRS1kanFsdURNUTRycEpnclNTV19JLXB0c1ZxYlhoQlMxTlJVdm9RbDZIZDUxdEUxVkpxMktVVWNGeVBLZFdkUFVwZWtHb2VSQ1NXNjU0bjc0ck1Eb28?oc=5"
+  },
+  {
+   "title": "더 일하고 싶은 고령층 vs 일자리 찾기 힘든 젊은층…‘정년 연장’ 해법은 없나",
+   "source": "서울경제",
+   "date": "12.27 09:51",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJOUpoc2JnRGc1dUFDRjJhNTZBdXRQVmhBZ29nZFN0UkFrLVpfcVl4TTZud0dzaW5qNjZiaEQzM3FrUlRYWmN1aUdqQTVEWjNNY2fSAVNBVV95cUxQUWx5WjAzY041NzR5RGhtMjRiakpFQlZreldOa1h2Q0FsQjFvMTVUSDctb2VyNW1aanVDOEIwZVNoZkRNWXdpSGlqdmd0ZHFweG9hQQ?oc=5"
+  },
+  {
    "title": "퇴직금 없는 프리랜서·전업주부, '셀프 연금' 어떡하죠",
    "source": "비즈워치",
    "date": "12.27 09:00",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kU0ZweE1mUXZnMThoY0Y5b25DTFl4Smw4eUlnNlpRRmRMQi1KSWFtakpOZk5aNnJpVVFuQ3dXdFVRbUdfUWNPUnNsR053N3hvS2ZpSmp2X29wNk9sOFhVLUJ0d1p4S2pERjZR?oc=5"
   },
   {
-   "title": "“AI가 대출금리 잘못 알려줬어요”…실시간 검증으로 ‘오답’ 잡는다",
-   "source": "헤럴드경제",
-   "date": "12.27 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HbllfSkF6cjBYN1VJTE9zTHdCQUJNdWtoWWlwWDZ5ekhZb25ZZjQ5LTlGeUhKVjhrd1k4cTFUSmhKM2sxNWFxeXU2Q0ZwUW95N0d5Qmdn?oc=5"
-  },
-  {
    "title": "지난해 연금저축에 더 넣은 400만원…추가 납입 없이 66만원 절세",
    "source": "대한데일리",
    "date": "12.27 08:20",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HYV9XSzhMemUyck1NdEM1UXM2a1AyaXM0V0JVZkxWbVI3QktzTDA4S1ZFeTR5cV8wOUhiU2Yxb09MMTVDSEFjdmJ3Q1Fwak1SS1kyNzktS3N4NmxPU2xqUTR1b3FLRWk0bnBV?oc=5"
-  },
-  {
-   "title": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
-   "source": "한국경제",
-   "date": "12.27 08:10",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wR0JBalRaVXNtN0tEWGVhYmZrOWJBX3VDMTQ4OXU2Q0VqZmh6OGFKcWk1SEZuemRKck5rWjB4cUhBcEFpajIza0dCWUFpNUpXb01vYTJaNFlMZw?oc=5"
   },
   {
    "title": "한국투자증권, 퇴직연금 ELB 발행 중단…만기 자금 이동하나",
@@ -53,6 +119,12 @@
    "source": "공감신문",
    "date": "12.27 07:57",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54ZERzS1dEdTdMNFlOZ2ltTGxvQjlRWlJzdExNeGJ6TUlGdFg1eHpiUXhZR29idndZOWhJdDd2Z0JXSzNUUXFlM1ZJRVp4Q2I0UnB3OGpFQjJxbWx0YzA3dllYamxSc24y?oc=5"
+  },
+  {
+   "title": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
+   "source": "한국경제",
+   "date": "12.27 07:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wR0JBalRaVXNtN0tEWGVhYmZrOWJBX3VDMTQ4OXU2Q0VqZmh6OGFKcWk1SEZuemRKck5rWjB4cUhBcEFpajIza0dCWUFpNUpXb01vYTJaNFlMZw?oc=5"
   },
   {
    "title": "[만화로 보는 시니어 뉴스] 2026년을 돌아보며",
@@ -91,16 +163,34 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9od3pyR0lIR0NWQnA3S2tSQnRaQVJuZm1MTHdvMm4tYWQ1dzZCQm0wSUR4OFQyNnBsQzVLN3pITEY3RXlrRlNFZkZPOWt3NTk0WGJ3VGwyT2dwUQ?oc=5"
   },
   {
+   "title": "[금상소] 연말 IRP 절세 막차⋯은행보다 가입 방식부터 따져야",
+   "source": "이투데이",
+   "date": "12.26 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oTlpJTXpWbmhrVXJ3dEVCY2c1eHRWVUwwNjJteXk4ZTV3TVhWTUdmRnlEanhtcUdiNm45b1ZRaTlVMUVBdDNWQTgwd0UwTFN6STVkTw?oc=5"
+  },
+  {
    "title": "‘묻지마 존버’, 장기 투자 아닌 위험의 방치다 [김병철의 연금술]",
    "source": "시사저널",
    "date": "12.26 17:00",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51ZTZHSVhjT0hMUHhKdXkxODN5YTFzT3FDN1luQUg1MlZhS2JEcnY2enB6Q096ZW9tWnNjMld2MlZvMlh0MlJSbE5sVzVqVGVhellCSDhnd0VsUVI1SEJzQVlBV1FVb001bXZUVnp5MNIBc0FVX3lxTFBlX0w2VUM5MlRrbC1NcmZaTnMybWVLdGJWSlctSm1GbzJaS24tUkQ3NHNsV2MxeFNRUTZNc0RXM1ZjNnpLRWhwd0FKbnVrM1I5aFA5ZGVJVnVJNWNaRmJQNWZLenZ4N18zRlR1dTQySVRvQm8?oc=5"
   },
   {
-   "title": "[금상소] 연말 IRP 절세 막차⋯은행보다 가입 방식부터 따져야",
-   "source": "이투데이",
-   "date": "12.26 17:00",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oTlpJTXpWbmhrVXJ3dEVCY2c1eHRWVUwwNjJteXk4ZTV3TVhWTUdmRnlEanhtcUdiNm45b1ZRaTlVMUVBdDNWQTgwd0UwTFN6STVkTw?oc=5"
+   "title": "국내 ETF 순자산 첫 500조 돌파…개인 85조 순매수",
+   "source": "Dosya Haber",
+   "date": "12.26 16:06",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSOS1NLTFLSGlNV3YtNWtVOXNuRmRic0t0WE9KdFdHb2dHbGhpYUFyYWxZejk5RkNkRVBzeHZfQkxwUFhJUDQ0R2ZJd3NLTXNRUjdudTNtLTYwZW05dXk4bzZkTEJCMzdFd3hKUWROWQ?oc=5"
+  },
+  {
+   "title": "연금저축·IRP, 12월 31일 전에 채울까",
+   "source": "브런치",
+   "date": "12.26 15:55",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zaGZ4ZUMzSUVhODJXVm9vcUpDS1VyQkpsNHd4ZGJWeFVYVDJJOTdQcU1uOTZrTGgyMU8xdy16b0I5TjBlcEZ3MkRpMWthUUQ0ZUE?oc=5"
+  },
+  {
+   "title": "휴장일 12월 31일, 연금저축과 IRP 마감",
+   "source": "브런치",
+   "date": "12.26 14:13",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMLVEtM2ppdE9PQkZCbDhwREc1dTl5Tlk2VlBfX3Ezd3Q2MmQybi1hRVhIMFEzeDE2RDBuWlFGRjVkMUY1RHdNLXF3?oc=5"
   },
   {
    "title": "\"올해 안에 만들어야 유리하다\"…5060 세금·건보료 줄이는 절세 계좌는",
@@ -169,6 +259,12 @@
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JY2dnMkZoMGZTaXp3UWpPNW9YaVZhTHB2SDhJMTB0bFJPSWVMNnJuMlpMdU93RFI4YkNCTkRURERoMHRyal9uYnNPUGU1VzQ?oc=5"
   },
   {
+   "title": "“은퇴 후에도 월 10만 원 국민연금 납부하면 이익입니다”[은퇴 레시피]",
+   "source": "동아일보",
+   "date": "12.26 01:40",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52NjI4UXl5M2RqaFZ4aG5FT1JSLXhWX0ZCT1ZFVEptZTRiZ0Y2bU1aSnd0RHdwcUdpTEtDZ0t4bHVJUmNiUUZWbE5iaVpIT21obF9CbE1aVHY0RWpiTURBXzdVdTdRSjQzV21kc1RrajdoTjhCSHfSAWZBVV95cUxQMzdMeXBfeUpYMFVBSVRsMjFtSUNIOFZBeTQ2RXlCOWtNRV9QMUZmTDJDaDFHX2VGRFZRZDZJUThhTUtuaVhOemhpN3FjU3VvMU5MTGVrQ2g1WVhmMHlTRWRwSlFDZ3c?oc=5"
+  },
+  {
    "title": "제2회 연금포럼 | 기금형 퇴직연금, 어떻게 준비할까?",
    "source": "글로벌에픽",
    "date": "12.25 22:09",
@@ -211,6 +307,12 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NZGdZQmxSRzJxYjd1Vi1mdkh3Mnc5T01lZkhwZ3hYSHIzRVhzMzlwV0ZXb0tjdkplU3NEaUhJZWt1dHR4d3Uta1pBN282bHdveGd6MGdYcHd2ekNZd0Z6YVRZcW5vM2F2UjBDd3BiUUk?oc=5"
   },
   {
+   "title": "인천환경공단, AI 전환 성과·중기 전략 보고회 개최",
+   "source": "글로벌에픽",
+   "date": "12.25 12:55",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TdmtfbHpXWkVTaTNkUFp6ZHhIUXVzaEhaeHRyZ05VcTh4c1ZPaUotSWoxY2I3ZWo0d2dsLVo4emNzc0x0LW5CdEl6UW54S203QXp0TWkxaU85WFduRUlQZmpJUGd5a2ViNDhuVVA4QXVEU3dUenVHVmVFQXE?oc=5"
+  },
+  {
    "title": "시흥시, 산하기관 6곳과 ‘해로·토로’ 공공브랜드 공동 활용",
    "source": "글로벌에픽",
    "date": "12.25 12:48",
@@ -235,10 +337,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05akJlUTY5cWNWNHQzN0ctRWRDMUxVRlhnQTVEWXF1SWJ6OW4tZ0dZRkp2M0IyQjVGODFHck5aTHdRZGpPQ1lrQmkxT2U4TDJtc1Nhbm5BUHFXRXVFX0F5Uy1EUUYtdw?oc=5"
   },
   {
-   "title": "광명시, 전국 지방재정분석 최우수…재정인센티브 5억원 확보",
-   "source": "글로벌에픽",
-   "date": "12.25 09:55",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tR2c4VHlrRVNBN3lOeEFmVV84ZU1UeWExUlpXSl9UdFNSTmFpM0lLQS1qUEJkdnloNFdscmVtVE1KMjN5MmhOQXIzNzFYSXJVQThFakhTbjBNZ25Ka1UzM1BVa1pVTDNnVnNwY3lGMFJLMC1NQ1Qtd0RCNGo?oc=5"
+   "title": "한국교직원공제회 전북 이전…운용자산 500조 집중",
+   "source": "재경일보",
+   "date": "12.25 10:51",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TQWZheWRMbWJXV0pWbURocGlNZFM2MHVCcVMxSkZ1UU1hRVFQenM4U1NYNzRDYlBYRzI2cVZxS3NueUhiOWpGWFNvYw?oc=5"
+  },
+  {
+   "title": "집을 사기 위해 노후를 꺼내 쓰는 사람들",
+   "source": "브런치",
+   "date": "12.25 10:08",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCYURRb3BFQnJMYXhRN0dqZGpfRmZHRUZ6eVZ2T0I0TzZqVjRTNlJCRVQ3ZGNQMnZzblUxWVl5RlJYdTJMajUyWmtESElsUQ?oc=5"
   },
   {
    "title": "'연말엔 연금 넣어야지', 증권가가 추천한 연금관리법은...투자일임 서비스도 주목",
@@ -260,9 +368,9 @@
   },
   {
    "title": "\"아직 늦지 않았다\"…최대 198만원 돌려받는 연말정산 꿀팁[연말 절세 막차①]",
-   "source": "파이낸셜뉴스",
-   "date": "12.25 08:01",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41ZnN2dXdFTWxzNm55VE9NbkdvVlZhVk1oTzNQTVdKVFlVZzhqck44U0F1dU9MYUE2amFPM0I1dVZrUkNNR0cyYVBKdnhUV3R6NE5ISk0xdU5LZw?oc=5"
+   "source": "뉴시스",
+   "date": "12.25 08:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQLW1xZXBuT1BucVFEYU52TVA2RERpcnNleUNnWVpXZGZKYk1EeWx0dTlGMVhyUnRQYmZHSml6THF1Ql9IM1NDVWVSeGExVXR4VmdKREhLTnVYSjd5bnZ1c9IBeEFVX3lxTE01YUl5QkVQVHdkZjhBaG9ockJ1dlVENW9nbmpWUEdXa2JrOTFMTkotRWhEeU5qWjBEdDVnQXM5TmQ1YlNqZ1NoOEV4N05ISVNzTHVVRmpyOWxfRmNIVWRwMTJSUVNpYVVvNFBSRlQwLXR2LTc0Q2taLQ?oc=5"
   },
   {
    "title": "내년 1월 개인투자용 국채 2800억 발행…월간 기준 역대 최대",
@@ -277,6 +385,12 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53VWlvLXVMSHJiZkJpbEUzLVViNWVpUjRlMzlWZlg1TmtUM1laX253Q2Q1S29JS2pvdVVHRkszZ2lsbFdUWmVuRQ?oc=5"
   },
   {
+   "title": "토스증권 \"연금저축 가입자 20∼40대 집중…미국 지수투자 선호\"",
+   "source": "라디오코리아",
+   "date": "12.25 02:15",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52UUVMVEZVeTF5SUM1ajVsNXRnS3RoRFVRRExxTUpWNk5Va29HdGlWaHNHelpXbTFCOFRTQkl3OHF1Q0tqNzktX1JYc0xadWlYbmRURHpXQ3BxNExQU3pjelZpY0g?oc=5"
+  },
+  {
    "title": "신한證, 정상혁 영업 지휘봉…이선훈 운용·관리 집중 : 네이버 블로그",
    "source": "Naver Blog",
    "date": "12.25 00:20",
@@ -289,28 +403,16 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhcEV4aF9ud0FFYmUwN3hIbVFkcklIRFBDVFpWUmZBRk01c1l2aU13aVl2UWlPMjBVUFNHMDlHVkdWUjhqS1VnaEdJSGpWX3FqRzB3RC1mN1Ywak5BdEY1N1hDdkR4a0VEM1NMT2g4ZVNXMjA0Y25VWnFrRjk?oc=5"
   },
   {
-   "title": "토스증권 연금저축 가입자 20∼40대 집중…美 투자 선호",
-   "source": "SBS Biz",
-   "date": "12.24 17:55",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80a1pkamxpTGpnbmc0Wkl2NmhoeHM5NENOWUw0bHNKSjg1amRGWko4ZnF5Z05vVEVKZGRzWDJza3RlR3h6U21vMWs3cWJ6Y05NUzFn0gFYQVVfeXFMTm9qcGZQVFI1UWxxMW5ENlNDVGk0eHAxSWtKbW9BRDJMTkJ6aThxUVVnaklMYkx6eUdkQ0x4OGlyTzJqRnVaeU0ydFhHX2FLbnlzUWNQRzZ2TQ?oc=5"
-  },
-  {
-   "title": "정부, 2조원 규모 중기퇴직연기금 벤처투자 허용 추진",
-   "source": "연합뉴스",
-   "date": "12.24 17:54",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BcUM5LVBQSHNxblVtM3FETTRtSUpFZnR1NjRhUV9qM29fbFRNQi1Nck9QNHNrLXNWa08tdVVZMEh0OEV6cDBEckhiOFBpZl8teE9qTG9uYUQ3VlnSAWBBVV95cUxNQnNDRDROTVFoSV9pNk15VzNTSG5EZjU4cFowMFV2YkYtTVVqTU40d1JYRWhsb2gtUmdnY1NTRC1KOGI4OFg2OVZkVEpfRDhEMjE4NWZuRVU2YVVrWm1vbDc?oc=5"
+   "title": "밀양 청년 기준 45세로 확대…20~34세 1년 새 388명 순유출",
+   "source": "글로벌에픽",
+   "date": "12.24 19:07",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14b2VmRDVVT3JMWC0wdG5sQzlDbEl1ZkZzQ2pXVzNGOFR6YmhKRHZXUlg0eWZBSHBPMDFEYmtfTFdxR2ZUUFByQ2Nhck9aVk91aVhQdV8xTEhsQ1o5d2pGNTVRcFoxaUYwejdtaDBzWFN5TnZDWVVTRlVBUW0?oc=5"
   },
   {
    "title": "\"성과급도 퇴직금에 포함\"…증권가 번지는 법정 공방 [이슈 더보기]",
    "source": "뉴스저널리즘",
    "date": "12.24 17:53",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhVC1ldnFWSDdEZUNvS25ETmt5Yk5kbjlqTkFEdDJIcFdaZEJWT3BFcmFYZGdKX0JVejdab29lRVc3N2VaMXduWGZ2d1VWbGxZNU1yWkE3eXJvQklXV0Uya1lCcEJtczNOblRJ?oc=5"
-  },
-  {
-   "title": "베트남 법인서 10억대 펌뱅킹 사고…우리은행, 지급정지 후 현지 조사",
-   "source": "글로벌에픽",
-   "date": "12.24 17:41",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HQzF0UklqSnNlLTZKeENGamxsTEFoZEJSaTRSMjNjSUtVck45ckZrYW5uRFpXWHFiSkZfS3BtZDlnNkRYUU9IVUFqMHE2aFdLalg1ZU1Bc1lMS21fdG9LTk4tanFtOXBMZjAtaThaYzRNTHhFZzdWaElmd3Y?oc=5"
   },
   {
    "title": "[증권사 CEO 전광판] 순익 1조 시대 연 엄주성 키움증권 대표…리테일 강자의 성장판 넓히다",
@@ -329,72 +431,6 @@
    "source": "글로벌에픽",
    "date": "12.24 15:37",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RNklTcTVEVlgyRHBwNExhcGJKeG11M2NOb1dNVFhqZFFpbS1nSkY1WHZhWXVRR1EwM01QU0lydEZZcm5pOFJuVlVGNldpX1VRV04zejRRSlREbkdoSzRySTZZOFdhRUFoLWpBa1dQWHJFMl9LS21OSmVzRTY?oc=5"
-  },
-  {
-   "title": "냠냠숯불두마리치킨·완미족발, 미국 진출 목표로 뉴욕 타임스스퀘어 광고",
-   "source": "글로벌에픽",
-   "date": "12.24 14:31",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BN2pLOFpCWVRYc3ozOWlVaWdZSHlpUmtCN3ZOXzJ3TkxnbDR4YXNKUW5pY2p4SV9CblBfZ1ptZjJVbGlodDROTjBhMFBkWDAxREpEeHRnX01NQmVLVXFmLUhGLUg5MnNjYVBoU19HdVE0emhzd1ZPVFlOc1A?oc=5"
-  },
-  {
-   "title": "강문화관, 지역사회 연계 강화...복합문화공간으로서 역할 확대",
-   "source": "글로벌에픽",
-   "date": "12.24 14:23",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uWnZ5UnVmbjdZQ0ctY2pkRTN2UnVHYUVjb1BOU0c5RjZ4TW1iSF9Eb09WRmt1dzBxOGVjNFNPM1lSb0dnTV9xQVV6b3NaNnF0cnl6SllkdmdyYldaWmJVLWdqNWNUX1gybkxidE1EMFJWcmNQb0pyZ0RhTUs?oc=5"
-  },
-  {
-   "title": "\"퇴직했는데 더 낼 수 있나요..\" 60대 국민연금 임의계속가입, 조건과 보험료 확인",
-   "source": "Daum",
-   "date": "12.24 14:05",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE81V1JydTk0TWs0MjByQ1BUQ09fN09QYnhzZUt2R3VQbjF4dUk1cDR1VlIzcC1iYjVVamw0WHF4eWNaS2JsdGc?oc=5"
-  },
-  {
-   "title": "[2026 금융권 10대 뉴스] 생산적 금융 닻·AI 해킹 비상…명암 엇갈린 한 해",
-   "source": "PRESS9",
-   "date": "12.24 14:00",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03MTFOb3EyN0xEaG1UVDZFdWUzeDhjcVNJcnhyWWt1RDNOaTFGYjJ2QkNKZ0VYOEdqVWlvM3lLVkNnVGo0bjI0S0phY3ljVXdGVnVRRjloVUpBQ2xxZFFRXzJ0aVk0QQ?oc=5"
-  },
-  {
-   "title": "국민연금 '퇴직연금 등판론'에 소환된 증권가 담합 의혹",
-   "source": "연합인포맥스",
-   "date": "12.24 13:58",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tZHpGWFJua2VDVV82ajhjVk05TVNWV0E3ZlYzMW1lRGFEV3ZlSG44MWpkRVpyTTgzQlF4QUItNldfMGdEVzBSdmdJRlNzV2JIaF93T1ZpOGRrMTNGYjZGYTJDSmZDbFJjRDhDN1A4alc?oc=5"
-  },
-  {
-   "title": "하나증권, 각자대표 책임경영 중심 조직개편",
-   "source": "코리아리포트",
-   "date": "12.24 11:21",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41cGVpeTJsQU5mTjViV1VmejNvMk1oY2pTTko2Rmk5dDJYSXJ2Ymh2UnNYdk1RMVUxeUl2T1pUVUlTcVVpMjFhdjZmX1VwOVZnWm8zckFEX3FORU5PUlFwV0pnVzh0T3B3STVJMmFCVEw?oc=5"
-  },
-  {
-   "title": "정부, 내년 개인투자용 국채 3조원 이상 발행…20년물 만기 수익률 162.8%",
-   "source": "현대경제",
-   "date": "12.24 10:38",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vMUdpWHBJTk8wU0c1Wjg5aGV1bTlFZThHVWlKdUhJTm50WC03ZjlnYVl3U1JaRVFjeFU1Z0V2Tjhad245eWVPQm91OTRIQlczaUNFSjk5amVCMHJmZlZQcFZEZlB1YU05TlA4?oc=5"
-  },
-  {
-   "title": "[기자수첩] 133조 퇴직연금 덮친 규제 충돌…공정위 조사에 시장 혼선",
-   "source": "센머니",
-   "date": "12.24 10:17",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EcmlFc0dpNDRnd28zeGxtYWg5bHA0N19yaDdMU3F1WnJKUm15RzNxeWFlTGpOZEJxcEQzb2VFZVFTWTNZZHlxYWdwQ1ZtdlU3VVM2cE9kbUpRZXNBWGVRRmJxLWNyVlRfYkVveQ?oc=5"
-  },
-  {
-   "title": "퇴직연금 미도입 사업장 119만 곳…2030년까지 사외적립 의무화 추진",
-   "source": "대전인터넷신문",
-   "date": "12.24 10:02",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mei1GTW1kVDdUUFNIT2lzNHBVclAzbWU3YVdZXzU1Sk8wbkp5S2ZfUGFRdzc0MTJGTHpSQ1FhZGduNUM3aEE2WWFMVEFWQkRYOUZZ?oc=5"
-  },
-  {
-   "title": "퇴직금에서 퇴직연금으로... 2030년까지 사외적립 전면 의무화",
-   "source": "시장경제신문",
-   "date": "12.24 09:45",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQ0lLOUFBd0xNd0N1azViellfUGlVTWw3QnppZGpqc1RhbTRqemlweFJxUkNGTWY0V19rQkZ0WkVlcHladEp5c0RkQlpaWDRCd2V3OW9Uek82Rmp6M3N4S0wzdkZWS1hocjJCSEMtYTc?oc=5"
-  },
-  {
-   "title": "\"12월 31일까지 넣으면 됩니다\".. IRP·연금저축 세액공제, 60대 최대 148만원",
-   "source": "Daum",
-   "date": "12.24 09:44",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45T3JTcWh0WDNvSkNwTUctQkdqTHNGaF83OTgxdk9IUk53X09zMHUwWjZiVTczbTBHNHRrQ3lzTV9KeGZBdGc?oc=5"
   }
  ],
  "bids": [
@@ -435,10 +471,10 @@
    "count": 6,
    "people": "",
    "latest": {
-    "title": "우리은행, 희망퇴직 접수…최대 31개월치 기본급 지급",
-    "source": "뉴시안",
-    "date": "12.18 10:34",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWmFycGkyclY2TmtoMVlKSjRsejh1WEdCY2V3ZVo0ZVFIenJPOVh3LWxqWWVMS0VuTU5QLVE3S1RaTkUyMVo2c1lqT0dkbkdQZUtNUHhRazdiM0lTUWExNkhCamRWSkhXZloxdA?oc=5"
+    "title": "우리은행, 희망퇴직 접수…최대 31개월치 특별퇴직금 지급",
+    "source": "연합인포맥스",
+    "date": "12.18 17:00",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdWZWX0J4MXcxSkhPd3FUZS1QS1llLTg4NHZIV1kwWGRsTGdrWVhCeW5rTWVkUEY2ZkwzN2l1Mm9RVnFHN3J0ZHI3N0FUbWRyZjVFOGh1UzJsUkpwWUtJNGpVbnRqWU9DcVZteGstTHY?oc=5"
    },
    "articles": [
     {
@@ -466,10 +502,10 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XaTQ5UlJDRGc1OUpKMHBrc01wdFdQMkw4S3dxd2tYNzdXN2VwYzRKai0zUURJaDNxY2xuUmh2YmlVZHYyNXVjMm9yUHZGMkxFTk9OMTNxU21TZXBx?oc=5"
     },
     {
-     "title": "우리은행, 희망퇴직 실시…기본급 최대 31개월치 '특별퇴직금'",
-     "source": "싱글리스트",
-     "date": "12.17 17:21",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZNEx5Z1dKWEJnbFFSdDBDMEkyc3RwUjFGTDBKYWVrdGwzc0VNajBLeHNoajFZZkxCVkdzdS1qUGt4bjJidkRRMzZGZDFLZ3RfRXMzOU5rTEFxRFV2YnQ0RHVpQkVGUQ?oc=5"
+     "title": "우리은행, 45세 이상 희망퇴직 실시…최대 31개월치 기본급 지급",
+     "source": "머니투데이",
+     "date": "12.17 17:00",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uaU45MnZFdTZGNWdqa2kwY3h4Q05Ba0dpWDM2aHUwVFhZTjlKNno5SFp6cFdxUGlFY2NSaW5jaHBNUHkwdEdKbWJhV3NkNHgyMXRkcS1mekM4b1ZuVGlleFdRSmdjemh6dHdJ0gFwQVVfeXFMUFB4UEg0TnBKeEtlMHU5Z2M0M2luNklzV0F0RXlUZmZoNFNLMnUzS3ZhbWdHVF8yMnRfMXF0ZFppa1J4Y21XLXJ4dFl1UWkzcS1rX2pNb0lSQ0hTRWUta0dXUzczSU03bTQxdmkwb1pMWQ?oc=5"
     }
    ]
   },
@@ -503,17 +539,17 @@
    "count": 3,
    "people": "",
    "latest": {
-    "title": "신한은행, 근속 15년 이상 직원 희망퇴직 접수...만 39세도 신청 대상",
-    "source": "Chosunbiz",
-    "date": "12.16 17:00",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLU8yanlFOGg1cXBkZVhjbjI3djdSdUdFUVBzUUxrS2VlWm9pQlV3QmNXOVN6M29BU1AwSUtENUtTbFhlcDMtUnR1bklDNnRsdkNqczNCSkxkeUlWeDZXWlM2OXQ4YUFTa0dOXzZPWWQ0ZzY0dUtHUzBVUWQ5cUZoRdIBlAFBVV95cUxPX0RuN3h2OTM1WEluM3MyeWk5ejEwRkNYSlV0c3luUmtYSWFGbUZIZlFKUXI2cnE4Ul81c19YdzBwX1RZcUxxUThfdld3NGIxRjdHdDhaR2kxRm92SkJRYS15aWFwX0lOZHd3NDVMNlRLS1M4cXpuRUhIVmlZdHg5b1NERGR6cDIxb1VhNGxuaE9FQnlX?oc=5"
+    "title": "신한은행, 근속 15년 이상 희망퇴직 시행 … 만 39세도 대상 포함",
+    "source": "뉴데일리 경제",
+    "date": "12.16 17:17",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mbjNVME9oSWFSbHVFeFZTc0ZheEJlejdTQUdCVEprLWJsa2thbVdueWxDeTB2bmQ0Yi15YW5fbEdvdEFuaUgwSUJVaGRhRy1mem9ZWUVYamZlZXQwOFJvNHM0N3FSbUdxbE91VnRqSlBnMUJPdjhfQUpLTdIBgAFBVV95cUxQT3dPQ28yTmUycHBidXByYkNOYkNNY2diTTl0N1FnT2xieXNRbEVLQUpvTkpVR0pIMW53dWdJeEdfb0pBWlp4bTlNdThBaHNjVzVBVzNEVkR3TE5BSWdDTUdka2Y3RGxJUHluMzZ4Vy1VNXVpMWs4QUJBb2pKUnVVdg?oc=5"
    },
    "articles": [
     {
-     "title": "신한은행 근속 15년 이상 희망퇴직...39세도 포함",
-     "source": "디지털데일리",
-     "date": "12.16 17:00",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NWUlGYU9hVDBiLXE3N09kNmlyeW56Y1BYRV94ZUt3c3R6ZVNUb2tPU1g4Zm9UeURpazhpbFVLbWRCTHk3MzBFWUdmcmhGNmpYaG5BalRDeVVaWFY2SEFRMThn?oc=5"
+     "title": "‘39세도 희망퇴직’…신한은행, 최대 31개월치 기본급 지급",
+     "source": "이데일리",
+     "date": "12.16 16:30",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObUJaYVFza0RpaG03bGc1Zy1tM1ZiTm1JR1hFdXpQM0VTNUhfNW5wcVBsQUpIamtFTHhQMXZUZGxmc2o2ZklYVUlNaVNvV0RRRmxvYVpnSnVaa1hsLTh2dERoUm90N29EVHRTclVSekVDTl9vOXRfZzlzNFVtVlFNOQ?oc=5"
     },
     {
      "title": "정상혁 신한은행장, 역대 최대 이익에도 희망퇴직 접수",
@@ -552,18 +588,12 @@
    "count": 41,
    "people": "",
    "latest": {
-    "title": "희망퇴직 이어 직무전환 나선 코오롱생명과학…깊어지는 고민",
-    "source": "m.edaily.co.kr",
-    "date": "12.27 08:06",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmtaOEllQzloeU50cXhmcFNCWThDVWZnakc4NWk4X3B5cGllNjk1cVZlRTh4NEU4MjRjZThYcndEWXRianFYdkZoM2VIc3VjYVlXYzE2djhsZnlBWXdIRkFDY1NTYXhJM1lzUXhIMEtPc3luaFpqTy1FOFdFV1VGXw?oc=5"
+    "title": "명예퇴직 경업금지 각서, 경쟁사 재취업만으로는 명예퇴직금 반환 사유가 되지 않는 이유",
+    "source": "로톡",
+    "date": "12.26 22:57",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFRDFtaEltWE5vQmN1Nkl4Z3J2Zlc0TElQSERWS0lCaWZPcElwT1d1SVZzaTc5M1MxQUh3cWllWlg0ZjlJX1BPSFUtR1hiV0k?oc=5"
    },
    "articles": [
-    {
-     "title": "명예퇴직 경업금지 각서, 경쟁사 재취업만으로는 명예퇴직금 반환 사유가 되지 않는 이유",
-     "source": "로톡",
-     "date": "12.26 22:57",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFRDFtaEltWE5vQmN1Nkl4Z3J2Zlc0TElQSERWS0lCaWZPcElwT1d1SVZzaTc5M1MxQUh3cWllWlg0ZjlJX1BPSFUtR1hiV0k?oc=5"
-    },
     {
      "title": "AI 전환에 희망퇴직 확대하는 시중은행···11년째 문 닫힌 국책은행, 인사 적체",
      "source": "스마트비즈",
@@ -587,12 +617,18 @@
      "source": "이뉴스투데이",
      "date": "12.23 18:00",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zT05qMnJhUFFNRnZUdUhhb2hQQnRuNUFEcTFDa01nRXpMY21naGJXR3pqOXNzMHlKX0VyNTJlZUQyRlVUbVBjb3pGMmZPLXI2UHRqRmd4bzh6c18wVk1UQTU4VFgxUmFETXNDZXJKSUjSAXRBVV95cUxQekRSR1hUU0NLdS1lVkZWYU5meDBsazNRbGI0dEpTTVNoQ2ZwVGNob01HU0x5bEE4aUJudW9qcjZhSXlYMXkxVUFzcXg5SGhlWWdKbTFyLTNNVS1fcTgtc3FxT1dOS2F2cUJjZ2VFZWU1TEUxRA?oc=5"
+    },
+    {
+     "title": "SKT, 희망퇴직·과징금 감안해도 투자 차질 없을 듯... 'AIDC 실탄' 8.4조 확보 전망",
+     "source": "리버티코리아포스트",
+     "date": "12.23 16:09",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSmZqS1VweDhJVXZ3U3poNDlkeFl2THlLVWlxZUlHTEpXZ0REQ2Utd05UNXFEVU0zbGFQS19jSmp1dW1aTDZOUlg1NjBlbEhGaGRESmVtUWJvN3pvOVlFRkxhQjHSAWdBVV95cUxOTm9EYzE5VkliWlZQSUZhVzYweXhOT0FuQVdYRks4N0U0OG1hcjFXdWdTa2J4ZmJFdmg3dWZtSjdmRzlfSkRFN2xGdmpEWEFxXzVkZlNSNDFFTjBaRFhCc0xyQ2dXYXRB?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-27 09:12",
- "news_updated": "2026-12-27 09:12",
- "bids_updated": "2026-12-27 09:12",
- "updated": "2026-12-27 09:12"
+ "retire_updated": "2026-12-27 15:09",
+ "news_updated": "2026-12-27 15:09",
+ "bids_updated": "2026-12-27 15:09",
+ "updated": "2026-12-27 15:09"
 }
