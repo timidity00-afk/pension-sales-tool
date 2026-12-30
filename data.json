@@ -1,10 +1,22 @@
 {
  "news": [
   {
+   "title": "공무원연금 퇴직수당·유족급여 총정리… 2027년 퇴직자 63세부터",
+   "source": "뉴스클레임",
+   "date": "12.31 00:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SUmphZjhFTnNzOWc1UHZESXRGVXpuSXVBRFlpLURrbm8wc0Y5QWRIb2xudXF6T0hLUlNWaGhaWEc3U25aY1pzeXZxYUh1bFl1Zjd0Y0JRM2FQY3hSdU5jQTdMSlhHU0xkSExuaHBSSnLSAXRBVV95cUxNUzh1ZlBTUlN5TEZqaEY0UlRsYXVTTDdwZmstNV9FQklwMUpTbTNPVmp2d213TlBhWndaZnMtSHlSZ1hRTjVPdWg0bzFCQ25XejJRNHE1SURyaWk1ZjBLWGdiejhBTjVfNkZfeWdwQl9feUxfcQ?oc=5"
+  },
+  {
    "title": "[금융·노후소득] 퇴직연금사업자 평가 전면 개편…정량평가 75%로 확대하고 전체 순위 공개",
    "source": "전국뉴스",
    "date": "12.30 22:30",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhSlp1T21mUkstZnJVSHRhRmM3SWYtakMzYWFFQ2w1dHdoY3NPUUxPYVhNd1hHWjFaNmpBUl8yb0U0b2FlM2h1cjdDcGdoQkhDMmlBY3lrcEF5UThqZ3lmd3EwMFIwTDRWWV9uT1ZrR0w?oc=5"
+  },
+  {
+   "title": "신한은행, 2027년 조직개편으로 퇴직연금사업단·신한Premier추진단 신설",
+   "source": "빅데이터뉴스",
+   "date": "12.30 22:25",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZVnJ0dHdrZVhFSHFPODd5MEx5N08wcDZRbENtOF92a2QwY2NLLUE2NFkwcktvQjdNRkJNeTBodHRMVjhnaHA2ZzBPVldHTDkyal9LMTB3cEVIMVlOaDVNU2RvMGpiYm5EZ2NqSVpQN2xzRVh4anRnbm1KRQ?oc=5"
   },
   {
    "title": "퇴직연금 사업 힘 싣는 은행권…증권사로 향하는 자금 잡는다",
@@ -145,12 +157,6 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5taWtLcWJCa18tZnhKWHhhVURBU2tBekVRdEMtUVhnSVhsMFRYTG5nNXRJTXVwY0x3SDl2LWxLR1dQcjlhYm9PVlpBdHpQY0IwdTRwb1RHQUItOEVFVldTYkJmRHhsNGxVWW5CbnlteGhQZHBWQ1E?oc=5"
   },
   {
-   "title": "퇴직연금사업단·신한Premier추진단 신설…신한은행, 핵심 성장사업 추진력 강화",
-   "source": "뉴스티앤티",
-   "date": "12.30 13:45",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9obXFDS3IyTnk4SzZQekJPcHB0cWxXTFdwM0JhQmU4alBKZ09aMHNtMnRoMkl0YjRvWER1TkJZSTlrZk95WnhQdlBJY1Q4d25yd014ejBZQU1na2o3RmdkcFpHQ2Zpamx0N2c?oc=5"
-  },
-  {
    "title": "퇴직연금 평가, 수익률·유지율 중심으로…2028년 전체 순위 공개",
    "source": "글로벌에픽",
    "date": "12.30 13:45",
@@ -161,12 +167,6 @@
    "source": "이즈보험",
    "date": "12.30 13:42",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zbzJDZFUyck1OLVV0OGNoMkFUa2FTaHRBc2JTblJlYUxqTTVJVXpJQmpuOHJkYkFBV21UUnhvWGhJN2t3RGpTQXYzNzZxcXN5Wlp1S1FGR2ZDSmV4eWVzYzE2UkFCLXlmWXc?oc=5"
-  },
-  {
-   "title": "2027년 달라지는 노동제도… 고용보험·퇴직연금·연차휴가는",
-   "source": "한국IT산업뉴스",
-   "date": "12.30 13:27",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XZGdrblE2cGVINThlRmpoZnplb2ttejFZcjRObGRlc0NVQU9LckxFZkF2bHR6bmk4ZEg3VE9HTXM3bjhLSXNjRmR2em9Udw?oc=5"
   },
   {
    "title": "신한은행, 최연소 임원에 퇴직연금사업 맡겼다",
@@ -265,18 +265,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yUi1OTWVOUTZiS2lXT2twa3lHVFFac2c0aXJKNndoTXlaa2pYYWN0Y1JmZ3dSSUJLWmRTd21JeHgtVVotdWlFZm5UeC1lSWxISTJXTVVtdWk1Zkc3Wi1qV25RNkd5UQ?oc=5"
   },
   {
-   "title": "집을 사기 위해 노후를 꺼내 쓰는 사람들",
-   "source": "브런치",
-   "date": "12.30 11:17",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCYURRb3BFQnJMYXhRN0dqZGpfRmZHRUZ6eVZ2T0I0TzZqVjRTNlJCRVQ3ZGNQMnZzblUxWVl5RlJYdTJMajUyWmtESElsUQ?oc=5"
-  },
-  {
-   "title": "농협파트너스, 계열사 농협은행에 퇴직연금신탁 74억100만원 예치",
-   "source": "디지털투데이",
-   "date": "12.30 11:02",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkQjY2aEZkM09VcHZmOVlvSld2cDJPZjhFRElzR0NOR3dfbnloV1daNUJWM3Bndmc0U1BtQkJhVWJlU2o2UVRObUdOMXMwUXRiMEpJaUN2VXlVWHRwZUZpNzd5UU92eHJHdzE3bjR4S081LU1yRzFZYWYyTQ?oc=5"
-  },
-  {
    "title": "[비바100] 60세 퇴직해도 국민연금은 65세부터⋯‘소득 크레바스’ 넘으려면",
    "source": "브릿지경제",
    "date": "12.30 10:35",
@@ -287,18 +275,6 @@
    "source": "시장경제신문",
    "date": "12.30 10:30",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Weml6SExqYU5ueWQ5SHFQbmdMWnVKZlZzMW40TWQ5Y3YtM3NqUkhieVZfdEdoYWJyTmlTOVRiaS1yaTdqTmoycS05cU9wRHR3WHVQTS1jLVVZV0gwZTJnbEpXWGNvUXdQdVhyVGl6UXk?oc=5"
-  },
-  {
-   "title": "신한은행 영업추진그룹 3개로 확대…퇴직연금 전담조직 신설",
-   "source": "자본시장뉴스",
-   "date": "12.30 10:30",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xZ3ByNnBLYUdxN3NrZ3VlVnl4dGpXN016ZHZYWW5nMXZyVFJiV2JvRXUzR1FscTlERTB3OUxhcS1aYlJtOHlMSjlFVmpRYVVXV3Y0czUzcHZRWHpYSHhIR0FjNnYxUWdl?oc=5"
-  },
-  {
-   "title": "신한은행, 고객·성장사업 중심 조직개편...퇴직연금사업단 신설",
-   "source": "국제뉴스",
-   "date": "12.30 09:51",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5INTZZOTdrT2RESzh6eElBTW5fWUhGSmpvRUhXSlpCM2tZU3hqSERUZThOMTc2bG1xYTlUQnFNdi1UNGkyV1hicDFDbl9JSHc3QnB5bkpBMGhObkRkdHE1SHFJRU93OVluTmJVOHZ3?oc=5"
   },
   {
    "title": "신한은행, 개인·기업 고객그룹 분리···퇴직연금사업단 신설",
@@ -317,36 +293,6 @@
    "source": "더트래커",
    "date": "12.30 09:33",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mYXA0RFdUZHdGU2ZEc0tMSEdSendKbnZMc2RaN3VCclhOdkIwUktZeFRremI3WXg3eFpMWWozenAxNTVOaDBtaEtiLXdmNDd4dDV5OENVYTM?oc=5"
-  },
-  {
-   "title": "신한은행, '연금·자산관리' 격상...'김정남' 보다 '정상혁' 역할 주목",
-   "source": "데일리브리프",
-   "date": "12.30 09:30",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyN2IwS3JkZVhYWmVoeERSc1NxNGxqSjItbHVwMklwQTlYTWlQR1RXR0tXRzA5Z0h3RlpRNnJwZmxFekVTYTVZVHlialJaMWVjTDNzNUR0RlZXbWhSVFllTjlZWVJjY18za0F6dE1R?oc=5"
-  },
-  {
-   "title": "신한은행 퇴직연금사업단·프리미어추진단 신설…영업추진 3개 그룹으로 확대",
-   "source": "SR타임스",
-   "date": "12.30 08:58",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5cXZBLXpQNGRONkNoZnMxWlh0eFVRd3FwSmFnc0FocnpaOTB3dXdXWXhQbm05bzVWOTl2aXhkSzNXYzQ5SXVVcDZueVR3SGp5dHVuZUI3ZjZYc2YzalkwN19mQjVRdkJv0gFrQVVfeXFMTldXSnpzSlZ2OXN1a1lwU0ZjUzR3emxwSkpiVkxWNFg3b3dWd19NNzY1d0psbGVwMlhGRTRBcl9TN01SQTN4OWFQekh4X1hrTE9GVEVydXI1N2doamswdXZHckZudXgwVjVNZms?oc=5"
-  },
-  {
-   "title": "신한은행, 퇴직연금·자산관리 강화…미래 성장사업 조직 신설",
-   "source": "컨슈머타임스",
-   "date": "12.30 08:49",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrTEZnSmlucXRUZTE2TWFWMlpXUG9lUlRoR3YybUE3OGx3dHQzWWlIUU1NT0pQVnBWZFdPVkdKQ3JkOXh4eEM3M05aTU51LWdwc1RJM2J5QXVBR0NTOFpIckJnLXV3T0R2YWc?oc=5"
-  },
-  {
-   "title": "AI가 노후자금 굴린다…금융권 ‘로보 연금’서비스 잇따라 출시",
-   "source": "데이터뉴스",
-   "date": "12.30 08:48",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUlhxMmJmYy1rNEhSSUVDR1MwN2R4Q2VwcGRvZUJUeWhpM2kwU19SdUdfcmpaVDNQTGhTb1o4c0FoNDJiTm1oV0xBcndWSUVtaTJqZ1BrdDgzZEI4UFdz?oc=5"
-  },
-  {
-   "title": "신한은행, 조직개편 단행…자산관리·퇴직연금 전문조직 신설",
-   "source": "핀포인트뉴스",
-   "date": "12.30 08:46",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjYXRBZzN1M0tpanlESENGU3MxX1hlWE9EVHlGTXMydXZOeWhfcHFBcFZGaTRUdThtOERHUzJGY2MtQXBBS01oXzNYMldRY3p6VDNRa1dubVlwSzhIY1pvMjRIb3RhXzZJLTBWTWphbmNwcEE?oc=5"
   },
   {
    "title": "[퇴직연금, 누가 굴리나(下)] 기금형, 전문가가 굴려도 투자손실 책임은 가입자",
@@ -381,8 +327,8 @@
   {
    "title": "\"내 말대로 사\" 가족에 유언 남긴 버핏…그대로 퇴직연금 굴리려면[실전재테크]",
    "source": "아시아경제",
-   "date": "12.30 06:54",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLVDJpNGlId0l3WmtpNFFaVzA5SGdvQWJCM2lzMFVPSVBPd0otUTVnOUh1SjdVTEZxZXRDOUJXSVlURHhPdFBtTFlJOVd5ekxJRVM3YmhCNUh6YW9rNmxsYw?oc=5"
+   "date": "12.30 06:24",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd2p2TWRETmV1TnpOUkNud3BWNnJPTXBQMHZCbk1ha21qZmZxN01DZUczWlljazQ5UjQzdmhzM2VIR3dUamR4U0x3V1ZfYmxKTzdsTFNKWWFwUGdUVUNsb3FVSlpjdW50bEd0MXdMOWViUnJHU3JTNldIZFR0cU1BWGJn?oc=5"
   },
   {
    "title": "[N2 포커스] 퇴직연금 ELS 시장 넓어진다…NH투자·키움證 상품 전략은",
@@ -415,10 +361,34 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QSzhLb3Z2cjNrUXljWEtLc19fMVQxRmxPTzA5WEpuQnlfa3hjUkctZVlqbFN2YkVDblpsclpJakVWUVNvc1NuUEZ5cjY2RHYzSlFIUm9kV2N3Q2RvOTBqSnN3SU1IbXE5SDVza0V3?oc=5"
   },
   {
+   "title": "내 퇴직연금 맡긴 은행, 몇 등일까…2028년부터 전체 순위 공개",
+   "source": "헤럴드경제 미주판",
+   "date": "12.29 20:02",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84aml2cTV4YVpiUnRMNHNMZHZtQl82YkFlZWY4bTVKYWRHM2s4RUxMQmJxVUd6ejZrUUV3a0Mzc2NRSDl6c1VreXZXZlowT0s1ZllCQU9vVVE5X0R1OFBiag?oc=5"
+  },
+  {
+   "title": "조직개편 나선 신한은행…퇴직연금·자산관리 전담 조직 신설",
+   "source": "데일리포스트",
+   "date": "12.29 19:55",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxQzNGbEhWMzExLTRiNGV1U192UVhaeWQtYWhUZnREeHZ4ZlE1VXROTFI0UC1VU1lobEV4T01HMHZQdi03d1RBZlZMajhlbWM4M0Q2N0ZRWUwyUXRPN3NRaEJxRm8tUHRUZ3lkY2N3UdIBc0FVX3lxTE5kSXByNU1FZjV5aHZaM015VnJ6WGlieFdENTVCRW1rNDNYNkpkUkxDX3VBbjhJOTB6QUJyQ3F0WVpSNmxRV3czdDRIN3VFdEpBczBxMExIQjRROXFxemhZaFRvOEtIS1lBQmF5Q1lhRlktS3M?oc=5"
+  },
+  {
+   "title": "신한은행, 고객별 영업조직 재편…퇴직연금·자산관리 전담조직 신설",
+   "source": "뉴스락",
+   "date": "12.29 19:50",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySnlqN2tnclJfTVNTUXN4Sll0VDZoOU5CSU4tNEZFRjNlcW8wYThqeTlKZnV3Y2pfUUxqWUQxaEdheTdJYXJBQjdXOHpMQjd4eUZLSC1ienZUYzhRNzVCM01BWnp5R0lVQjFLVg?oc=5"
+  },
+  {
    "title": "신한은행, 2027년 조직개편…퇴직연금사업단·금융사기예방센터 신설",
    "source": "뉴스핌",
    "date": "12.29 19:12",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQQ3BFMW1ydkJoTGE5dUtqVm1ONVRvak16TG9aVmF2U0U5UlAxQ2NrRmhZVTJMVFg2MXpPZGttdm4yRWR3ZUp6NnM2QVk3eGZCOUZNSnBCeGE0UDdv?oc=5"
+  },
+  {
+   "title": "신한은행, 영업추진그룹 2개서 3개로 확대…퇴직연금·WM 조직 신설",
+   "source": "연합인포맥스",
+   "date": "12.29 19:07",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xNjNEOElBNXQ2cmhxd0x1MHM5bkZvOVZOX0JVRk9ZT0VMQlVTUy1sa3lKOTNYeWVHWE1pYWlRNzhuY3VPM2w5bUlrQXdtQlZjQ2dTeEJFTzctMk9pRHRTV21GdS1NUWZ1M1A1NXpiamw?oc=5"
   },
   {
    "title": "같은 2억 넣어도 노후자산 1.6억 차이…퇴직연금, 운용방법 관건",
@@ -461,6 +431,12 @@
    "source": "Chosunbiz",
    "date": "12.29 18:03",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3NicnFld3RuM2JVek10OWZEcS1GUGcxWFhyU3N2S1RESGV3S1d2WTVfdm1sdWpaZGxveTRhRnRKckhjNGkzbEJoT2FQUXRfX0hTTnZmSWdydUdjNjdVUzVNV1NhVkdtN2xUcUFjQjE4RmpOdEQxa0NxT1ZfNXoxZtIBlAFBVV95cUxONGM3NnZUNlJWZVhGblNWU3AxeXZsRXRmblZMd29SbHN0alNVWVpNLVdjR0lCdnBQclRpT0RZYUw0ZnZFS1lFRmRxeFY4Vl8xM2dPTkxtREV6eGRfTmkxMGZMdXBhZ1E5ME5xb2FSQ3NiTG9YMkV5ZGF3NUpHMXAxZEx1cDI3ZXd3Vzk4VDV3Qi1mb0RJ?oc=5"
+  },
+  {
+   "title": "‘김정남 체제’ 신한은행, 자산관리·퇴직연금 독립 조직 신설",
+   "source": "주간한국",
+   "date": "12.29 17:59",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43ZGpZMG1kTER2U2RHTzI0Rkt3a3dPaV9Mdmp6N0U3UVlOY01falNMTE9yQUloZnJ1akhIWVpXWTIyMVI3dVRTVDFqR2xxbWxOam1NN1g4bFRDRTA3a29Sa1hCX3JIZEZCLTNjMkRzSXLSAXRBVV95cUxNa2ZadjVFd3JqanMtcXc0OVVhXzB5ajNqLUduVEFlMEc0NGUtYTR4WlNzVVVQTkg4b0NqeW9TM2RqTjNKYjQwcFFGeGV2QzliUWRXVVMyQ3ZLcTVFSVpHX0UzZGNkSTVycE95dllMbDV4Q3VGWQ?oc=5"
   },
   {
    "title": "신한은행, 김정남號 출범 앞두고 조직개편…퇴직연금·자산관리 강화",
@@ -517,6 +493,18 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sWURQdkpoTXpqQUU1Ykc1RHAxQVdNbTVWamdMT2xvZ3BIN3pacHhweDRFdHJUQXZHc1JRUjU1UWRGUXJrU3pIZFktZ09nTGZIaEE?oc=5"
   },
   {
+   "title": "하락장에 퇴직연금도 ‘손절’…가장 회복 빠른 투자처는",
+   "source": "이데일리",
+   "date": "12.28 17:44",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjZaNmk2d2xuMWNYc1MtY0ZNVmtNZmlsYjB1OXgwYTFFN0ZFUmNNcGdQS3I1bU1zMC04Y2VwNWp6VWkzQmpQVERLa0ZockY5OVNvNHpIYk5LWC1mWHBnTVcxQ0FjN3lQTHYwN0F5VkpXN2xsT19qejJGbTFQakVjaQ?oc=5"
+  },
+  {
+   "title": "퇴직연금, 하락장에도 장투 유리…美 증시 회복에 평균 5.4개월",
+   "source": "뉴스투데이",
+   "date": "12.28 17:35",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KSGR1T1NUNjJPcmJkWldLR3JaQzlZOXBKU1h2TDh4U0c3RHVMZXh2bjY5RWRkVGRJTlQ2Q05OdGlfN2E4b1E1VmR4OEtvQTU1VVBfRnpPeEhxcG5LMmc?oc=5"
+  },
+  {
    "title": "국내형 퇴직연금펀드 1336억 감소…KCGI \"패닉셀링 금물\"",
    "source": "넘버스",
    "date": "12.28 14:41",
@@ -542,18 +530,9 @@
    "posted": "2026-11-27 15:05:26",
    "close": "2026-12-08 12:00:00",
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862274&bidPbancOrd=000"
-  },
-  {
-   "title": "한국해양수산개발원 퇴직연금(DC형) 사업자 선정",
-   "org": "한국해양수산개발원",
-   "posted": "2026-11-26 06:29:06",
-   "close": "",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857385&bidPbancOrd=000"
   }
  ],
- "notes": [
-  "공고 갱신 실패(이전 내용 표시): BidPublicInfoService02: <urlopen error timed out> | BidPublicInfoService: <urlopen error timed out>"
- ],
+ "notes": [],
  "sample": false,
  "retire": [
   {
@@ -592,10 +571,10 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcjc5QVZnTWQwMk0tSG1tQVlZV215YjlPWjY3M1IzVWhKeGxsMTE1ZE96UGxvV0pXTzlvUWZNOGJEYmVfN2UyQ3oycFFwU3h3NXRTNnFJMkttZlFzTlhMOU5xTFJQd0YtLUE?oc=5"
     },
     {
-     "title": "우리은행, 1981년생까지 희망퇴직…기본급 최대 31개월치 지급",
-     "source": "뉴스인사이드",
-     "date": "12.17 20:14",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CeGlEZWR5VjNRa1hrRFlTZ0Q3ODY4VWpSQklHdzlhcTFlZUlmaGxYSUVhdm82Qnd0djZLRkltdGt1aVFJQXV5Q3BfbUxhWlIydUxlemFJQjhFMFM0NG9ZeC1lb0w0WVl2T1hyNEJB?oc=5"
+     "title": "우리은행 희망퇴직 28일까지 접수…1972년 이후 출생자 ‘기본급 31개월치’ 지급",
+     "source": "세계일보",
+     "date": "12.17 18:07",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jbWNabkw1YjFpU0tSenRKdXVBaEdXWngzSk5JX25YWlZWWG80anpiUUVxTS1XMC12dXVYQUJiZHBsbzB3N29FSldSVVZVdkMzZzdZanNXano?oc=5"
     }
    ]
   },
@@ -626,7 +605,7 @@
   },
   {
    "company": "NH농협은행",
-   "count": 1,
+   "count": 2,
    "people": "",
    "latest": {
     "title": "강태영 농협은행장, 48~53세 희망퇴직에 40개월치·1000만원",
@@ -634,23 +613,18 @@
     "date": "12.28 09:57",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1samJTRHNkdV9jejNIM1oxeFQ5Q2w3QTUyVnhCbmYxYjJFb3Rmbldtb1RnQ2IxOVJEX0hCckx4WV9HYjViTTlkckZFclZsX0pYNzVLQjl2ZjdjWUw1b25VQ3J3cEhNeXfSAWtBVV95cUxOcGJXWVk4YjJnV2t3c3RYRHVlXzBlX1E5UE43emQ3eW84M1otZ3dEZFRoRmRQaDc5eUJkQmU4MUI5ZjZuektabmRVY3ViRlQ2X21lQ0VwWTdyVXljWXFHMVdwQk9tS0lNME5PSQ?oc=5"
    },
-   "articles": []
-  },
-  {
-   "company": "신한카드",
-   "count": 1,
-   "people": "",
-   "latest": {
-    "title": "신한카드 올해 두 번째 희망퇴직…인력 구조조정 속도 낸다",
-    "source": "TradingView",
-    "date": "12.24 08:35",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xcDhLeEg0aUF2Z1hwMW4zUWhwd0o0OE5Tbkd3dmJDb0M2Q0hMTjd5bXh6bHltR3ZORjFpUU1tRXp1RmtkOUNIcGE5ZEtOTTI0Z05jVmlsQVFZVnlVSlhhellhN3NJWnNW?oc=5"
-   },
-   "articles": []
+   "articles": [
+    {
+     "title": "우리·신한·농협은행 연말 희망퇴직, 30대도 대상이라고? 🏦",
+     "source": "뉴닉",
+     "date": "12.18 18:54",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IRHdUdU0yVTA3b0wxUW5GdGVHQW9tZGUySjY2Y29TY2FHeDlpa3hvbHlVWVg1dzdVekQxZHNDRXR2RGYyb25LVG5qT1hNLWIxOVhv?oc=5"
+    }
+   ]
   },
   {
    "company": "기타 기업",
-   "count": 34,
+   "count": 35,
    "people": "",
    "latest": {
     "title": "‘끝 안 보이는 추락’ 희망퇴직 750억·순손실 1249억…LG생활건강, ‘로레알 출신’ 첫 외부 CEO 이선주의 시험대",
@@ -672,12 +646,6 @@
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FbGgwNE1zM2dCVlhYT2hxYkt2ZmQ3bmFZOUpDVlZGRG45QWFwU2VhamlzSUdWYVNIYW9OWE9MeTRrTFJEeC04?oc=5"
     },
     {
-     "title": "[예천인터넷뉴스] 이럴수가! 전 군수와 명예퇴직 약속 난 못 지켜",
-     "source": "예천인터넷뉴스",
-     "date": "12.30 01:00",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOZGlOc09IZG1sb2ZpZ2hzSHVTaXFmUUFTZzRTZ1ZVRjd1SUlSdDJBcWMycVZBVHpiSVd0LUpFV2tZcUgyNS0wTkZfcERFZndDeTRfRGl6QXZpYXRpOG5OV2cxMF8xVUdkeDE4cHJhR2RHNlRJ?oc=5"
-    },
-    {
      "title": "03화 희망퇴직 뒤 첫 월요일, \"오늘 뭐 해요?\"",
      "source": "브런치",
      "date": "12.29 22:00",
@@ -688,12 +656,18 @@
      "source": "뉴스통",
      "date": "12.29 19:17",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkZmdHBJcWJLQVdwaFJyLU5VOXlnSmdNbV9kQTRVUTl3WW1Ndm00SzZaczhnVVJxUmJFdnRSTDFqVmJobE1COFB3MGhXY3VLYVlWTTdOd1dWWVNxd3pNdUtuRW1FNDlNYWV5aVVCeVZZcjE1cGt6QXhZc0Q5MldjMGh6RFdJREtSOWltR0lxYW1ZMHc5eWtfbmVfWklZZEU4bmJGZlB3Qy01MHllUGVPNlVUSmJwdEo0VVVVcW9ua2g?oc=5"
+    },
+    {
+     "title": "시중은행 줄줄이 희망퇴직…지방은행은 인력 유지 방점",
+     "source": "아시아투데이",
+     "date": "12.29 18:13",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11b1ZJbWRobnVkZDdyZDBTWVZ0bW1NZEtmWTZGbVlfNTFuMTllQXc2ZDUza2p1a2xfbWotdG05SkxJR1FBY1NlcVRud3I0elZiWFQ4eHNZZmFhYUdBUmYwVFk5c1RkalUzd1RmY1J3?oc=5"
     }
    ]
   }
  ],
- "retire_updated": "2026-12-30 23:48",
- "news_updated": "2026-12-30 23:48",
- "bids_updated": "2026-12-30 15:55",
- "updated": "2026-12-30 23:48"
+ "retire_updated": "2026-12-31 05:57",
+ "news_updated": "2026-12-31 05:57",
+ "bids_updated": "2026-12-31 05:57",
+ "updated": "2026-12-31 05:57"
 }
