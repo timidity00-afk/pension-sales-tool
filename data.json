@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "title": "\"20대로 돌아간다면 IRP부터\"…한 살이라도 빨리 만들어야 하는 이유",
+   "source": "뉴시스",
+   "date": "01.03 00:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PenJIM0pzcHNXNnlhdXNib3NMU2V0bHVBWWdOQW1uU2dUNUotV3BQdVRpMHhhQW9TWEZid3E3Q1JlMDludkZOX2I2Q1NrNTZQbjhwQXY2djFsUmZfajdXWdIBeEFVX3lxTE1jUFQtQXZvTTM0YkFWYlVzQktRd1lCYzJLMjFnZzktR2pNaE9pWVhBTVBEOU9vMUYzNGhCNFVfOHU2dWNfRDExQzgwSmRXM1lGcV9EQ3lsOFNJMEFfMjZjcVlBaElkaWRza2hWSFdJN2Z5R3Vfb2RpbQ?oc=5"
+  },
+  {
    "title": "신한은행, 자산관리에 증권 출신 임혁…퇴직연금엔 임범준",
    "source": "웹이코노미",
    "date": "01.02 18:37",
@@ -11,6 +17,12 @@
    "source": "네이버페이 머니스토리",
    "date": "01.02 16:55",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XWWlfWEFIaDQ3eVN3aDB6bVBHZkphX0cyVHFpMTJHd0RHUHdJdmpueVpnajhZTjlCSFhZTTRvd0ZiaTI0TnA4RVp2WVpmOU5RcWc?oc=5"
+  },
+  {
+   "title": "퇴직연금 적립금 500조 첫 돌파…IRP",
+   "source": "이투데이",
+   "date": "01.02 16:46",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52emxwQkdMWVB0TWhldHFTcTBZR3FzZDhEMUktQ1FjYmFwdV9tSXdkTldpZVVGSk5TSWQtbjU3bFFYM0I3RHBxbDlsM2xkTXVFZ0hpV3VrQXBHU3RsYmZCNUVIX1E2djhr?oc=5"
   },
   {
    "title": "퇴직연금사업자 평가 27년 3등급 공개, 28년 순위 공개…정량평가 75%",
@@ -31,12 +43,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tVUsxRlR2cHZVNVlZV2lRS0xOTGlscW5KTG14b3R6ZE5KWV94WDQxZ0NxaElKVl9wS2xfWmdBam9LSTNnYU1ZUTZ6b1VTSzZ1YkFGcUhldDY3MnVGWmZlNGItMHNteFhOanVj0gFvQVVfeXFMUERtMUNYWE1kLTB6Z0F2OUdhQ1ZoZ0V6cERyTnpMNW1ZeW1LaTlxWXY4dUZXdENLZmUtYmtJTHA1QkdhY1BVWGpVZjBHOUFNLUhQZExyWFdkT1RMby1sbTd1TXBRYU9sR040ckxBcmxV?oc=5"
   },
   {
-   "title": "희망퇴직 위로금 2억원, 생각보다 빨리 사라지는 이유",
-   "source": "한국IT산업뉴스",
-   "date": "01.02 11:27",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvbk5kR3otd1c1X0Z3OHVKekhZakJKTUJid2x1eXN0UFlWNmRSMUVhd0hmd3VDT0RXYkNEaDFnbmx4U1kzT3EwX2NOSjVtQQ?oc=5"
-  },
-  {
    "title": "황성엽 금투협회장 “증권사 법인지급결제 허용·퇴직연금 제도 개편 추진”",
    "source": "매일일보",
    "date": "01.02 10:28",
@@ -53,6 +59,12 @@
    "source": "스페셜타임스",
    "date": "01.02 08:53",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nNVZRSk1iLUdVN2lPeF9uNzlKVldlQmVWWFpYN3AzTThXV1h4YVQtX2Y5akd5NzJfbmNRdmZJY3U4QkdYYlVhRWNZa29maHVIYzZoek83OUFSTzY3a1RUdll5UTRBOEo3NUJhNmdHVDJrRjA?oc=5"
+  },
+  {
+   "title": "2027 기초연금 38만원 4월 시행 목표… 기초연금 신청방법·수급자격",
+   "source": "뉴스클레임",
+   "date": "01.02 08:07",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40UjdaUkl1eU1iS25aNElnUlVNb09FTkJ5Z3dtOHNNSW5yd0wybnNQcDVBWUo4T3RDa0VZNE5pa2NOYUQ0V2RPMFlQOGVfdDg5TFUyMnI2ajB6Y2FHcGp5V2xOME1xNlJpM05CLVRpcFrSAXRBVV95cUxQTGFOVHdHd3RsbWlLT1czOHJzRlJuYURQczhscjlFT3F4MDN3UmpxY09VdDdaTng0U3JYV09RQTVXWm9FOXVHcXpBbDB0dE0tc0RKUmZraGh4cE05QmFueUVYT3BHQmcwWm1zQ3FVZUJQNWZxUw?oc=5"
   },
   {
    "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’ 계산법",
@@ -175,18 +187,6 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpVHJwZGxGR0R2UkhQTWdxQmk5dU9NUDlXdTRFbnlSV0VISFpWLVZSbHpFWk1hbTVTVUpmRTFGSW1JU2l5NGF0MmFB?oc=5"
   },
   {
-   "title": "미국 연금 금융상품 거래 1904만달러…우선주·후순위 채권 강세",
-   "source": "핀포인트뉴스",
-   "date": "01.01 08:31",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kd2RnbW11QUpFcWs3TXpiek85N0U5NnBMNVo2YWk4M3lsRmR3eXVVUkFkRy1XbnUxajN1d1Fndkw4X1lPSW5LUUFUZlBQZFk2ajRLblFIZ1M5SHFsRnFYQ3lXRjRTZzlKbGs0MU4wcHRVMzA?oc=5"
-  },
-  {
-   "title": "정년보다 먼저 오는 퇴직",
-   "source": "브런치",
-   "date": "01.01 07:44",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02cW1lNXR0cGphWnducm1TekExYmJfYlExNGs2R2xRR2tBQlp6Vk1xbVc1TEQxSWJQRlNWQTlmTDRmZEtobjdn?oc=5"
-  },
-  {
    "title": "NH농협은행, ETF 확대 등으로 퇴직연금 투자지원 강화",
    "source": "매일경제 마켓",
    "date": "01.01 07:29",
@@ -211,16 +211,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3NUd5d2RCbkllZGt3enZBR21WRDBUZWltZXZVQ2lWUFZoUGFnZWJSS182UlpTdkVobUJJSnhRTE11TXBHbTVCUktZd2t5ajUxSENWMlhGeFA1TXgtel9WTzVFamVYUQ?oc=5"
   },
   {
-   "title": "[남인순 의원] 연금개혁특위 연금 구조개혁 과제 지속 추진",
-   "source": "한국시민기자협회 뉴스포털1",
-   "date": "12.31 20:59",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KUGVKRWhVd1ZsdV96RzRFajU3MlVFQS1fWUt1WFk4NENLMXMyS0htWmFLdGdWamVjU3BIOGhsbXN6MWNHUWtCdWVSbERQSWJaTUhrbWQ5YVFVdUZSQkl1RmFCSmx5cEdSLUh6UU9aX0JOZHfSAXdBVV95cUxPZm1OTG9lRFNudzg4VlJlZVd4enMzS3ZzeXVrZ295bmJvV0x2bVVlb1d2S1gxOWFvSmU2aHIxbWxtZVlYcnVTSHg1bVVPcl84eGxoa29kR3JrVGpUamExdXpnbHJyVnJQOWR3WnVvYXl3bEhNS013NA?oc=5"
-  },
-  {
    "title": "퇴직연금 500조원 시대…내 퇴직금 맡긴 금융회사 성적표 공개한다",
    "source": "미디어원",
    "date": "12.31 20:22",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTZ2TWFLWmRsMjlZaXBtb0dMM1l2dWNubEhxTmNBNlNYcmM0Z0R2U2VJZVNGSmZ1dDZhQmxuMEk0WmMzYmwxQnNNR1NJWGdKZjhFSFJWckI2MkxEQkc3UUNoTmY0UW5oRElGNEFQUDh0MnNhdjJSZmZCWC1Qb3JzSWpOd3BzRjg?oc=5"
+  },
+  {
+   "title": "'도약' 외친 여의도... 증권사 8곳, 1년 전 약속 얼마나 지켰나",
+   "source": "뉴스락",
+   "date": "12.31 18:57",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CWmV5OGVzNTU4OUVMMkNrdUZ2OWx6MGZCaGdWMHRLZzBacFNaMTJZVkZFcndHR1N4OWxnNkoxMXBiZ0g1Z2Q0QUtoNE5saldWTGR1UzVXT09lWWhDZXVvUXVpaDZDNlp5Y0xZbg?oc=5"
   },
   {
    "title": "은행권 퇴직연금 조직 강화…내년 시장 선점 경쟁",
@@ -251,6 +251,12 @@
    "source": "한국경제",
    "date": "12.31 17:00",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MWU9DRVJCckZuYlltTnV1TjJ1cXBHTTlkemxPUm04ZGtfS0VJQVlaNkwyYnFIS0dsbTVPVU95Z3BiNmNnWHJjUGpGcEItQVpsWXA4TUZUM1BXZw?oc=5"
+  },
+  {
+   "title": "'정미년' 금투업계 양띠 CEO 4人…리테일·디지털자산·퇴직연금 승부수",
+   "source": "뉴스투데이",
+   "date": "12.31 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IdHVySExQaG9kRG9iYmh6LTlWQUh2Y1ZyU2pVLUpLamZ6YmVyR1h5c19CdVhVME9uX3g4cUJwR3kzVFJPaEVRV0ZLOHF2QWlRVV9TYzhIY1NiYWt5d0E?oc=5"
   },
   {
    "title": "토스증권, 3년간 연금저축계좌 순입금액의 1%를 지원하는 이벤트 열어",
@@ -307,12 +313,6 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fcTh4T2JRTzJ6ZHJKMUdRcF9DTWJNZWM3eEZidGFRWnNYX1ZtWHo1VmZ3Q0ptclFSYkxtTFZKME5BUkdvdERmMXBocWpaclBIaHFDcTVMbW52N2dJX1RBMlJXTWYtVzk1M3lDb0l3?oc=5"
   },
   {
-   "title": "[신년사] 김철주 생보협회장 \"연금·요양 등 신사업 확대…미래 성장동력 확보\"",
-   "source": "미디어펜",
-   "date": "12.31 15:09",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lRUdiU3V5VG0yWmpsY0lKYUJpc1RNMGdVWkVmdVNEN2Vkc2tpRjdxc0xlS3M1ZE9VUVR6ZXROZUtINV9tMDdQQ3FNN19xWDhnbFc5VNIBWEFVX3lxTE55Z041WlFFWklHQ2pMLXQwVFpCUFYtV3RTZk11ekhTT2dvVVctSjNPdjFWckFsS181RUNXb3NHZjVFdE9VRFIxLTBJSXpVZVlUTWFlRnlpZWs?oc=5"
-  },
-  {
    "title": "22화 귀찮음에도 가격이 매겨진다",
    "source": "브런치",
    "date": "12.31 14:58",
@@ -329,6 +329,12 @@
    "source": "투데이신문",
    "date": "12.31 14:32",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YSUFhOHVma3E2S3pmZzZFX0dIU1M0WGNtaDRzblA0QW1QLWVaWFNYeU9tYkhYUlBNcFJSaXVSMFNlY0lUdTRZdWQ0bDJsOE0xenk1TTBzbC14YXlLTTFHbVVYNFBDM2JGaGNN0gFvQVVfeXFMT1RfT1pjb29rT2tiRFlHRHJkNUJwRlNLaHZBb2Z2OUdtTnRKNDZ3MG82MUFMMFFWenpKekIxZm02eVFYb002dW0tVE5vNXlPc0hfMnljTFpLbFhTR18xMXd1QzdDSnVPSlZ6Ym1CZ3ow?oc=5"
+  },
+  {
+   "title": "[2027 신년사] 김철주 생보협회장 “연금보험 활성화…미래 성장동력 확보”",
+   "source": "ER 이코노믹리뷰",
+   "date": "12.31 14:18",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Xa0tCUHg5S1YyNnpJWUw2X3hxSkMwc051dUU5SnYxNG94cFZPUUNUdjRpeDFPT3hNLW1BYVBXdklxWE94Mk50VXR6ZTFRc0NWWXVtU0RUVi1OZUhRc3JnM3RWMXRKSVVWY3NaMA?oc=5"
   },
   {
    "title": "김철주 생보협회장 \"연금보험 활성화에 역량 집중\" … 치매보험금 신탁도 추진",
@@ -367,12 +373,6 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jQ3F2TmgzTXRraVllSzVvaFRmMmZac2hvbmhSanJmeHdZblpnVXRyb3k3dEtDaXNLRkZ0bG9oanNRWDhwQngyZUxMY2J3MXBCQ1BXVXN3aTFPV2lCSzNZZEsyWWQxVmhJZEZUbg?oc=5"
   },
   {
-   "title": "김철주 생명보험협회장 “연금보험 활성화에 역량 집중…요양·신탁사업 확대”",
-   "source": "소비자가 만드는 신문",
-   "date": "12.31 11:36",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yeEZGbnFabDBveUFTaU1tdzVEcHFMVHR0R2FuNzRFbGU2bTZUQ2pvUnNpMjV1bi1acE1GWUFUNWY2MktGdFhuUnpzNDE4MjlzTVdkdXAwZkdxSllQNnpSRDZlUlh0b0E2M0tvenBWd1pKOG8?oc=5"
-  },
-  {
    "title": "[신년사] 김철주 생보협회장 “연금·요양으로 성장동력 확대”",
    "source": "이뉴스투데이",
    "date": "12.31 11:32",
@@ -395,6 +395,12 @@
    "source": "비즈워치",
    "date": "12.31 11:26",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SUnJtWl9fenJpRTE2YzNvN01QYmZsNzdxdGNXbjdVczJjSktfNkxReHFQSk5vZTFfbTUybVZ6SEZMbmJ0MGdOdVJCdkpvOW9uaTNZUXA0MEoyb29KWG1hQm1UdnZTYUpDMGc?oc=5"
+  },
+  {
+   "title": "40~54세 '서울형 낀세대 연금' 4월 도입…IRP에 월 8만 원 넣으면 2만 원 더",
+   "source": "한국IT산업뉴스",
+   "date": "12.31 11:24",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hZ0JvaDhGRlo2VHd6X0RhSzc1MnI1QnJ0ekJNNHkyclFCSGxXRW9yUnZZazlWOXBnVC0taEhoaXl5WnRRRVNEbDMtU2l0UQ?oc=5"
   },
   {
    "title": "퇴직연금 적립금 1위 신한은행…평가는 KB·하나에 밀려",
@@ -479,12 +485,6 @@
    "source": "인천일보",
    "date": "12.31 09:35",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ackQ5eWlmaVc5X1BtUUxBS09XVGo1Z1dQTFczNTk1a1Z1cHlVNEhTRG9xQ3oxUV82UEpBSXZoXzdhQTNHVDlwVDZVQldOajdQUkFWdmgzU0Z5LTNNZE9qLWpfSlo4bXhYZ3ljTFRMc04?oc=5"
-  },
-  {
-   "title": "약세장에도 암호화폐 사업 키운 월가…2027년 주목할 3대 분야는",
-   "source": "디지털투데이",
-   "date": "12.31 09:32",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ed0h2UGlRdzRocEdZVGtLNDlnQUxZVEF3Sll1cGpLNDdDdkhUTXBjYTdzSi1hYzBTS1AyQ3NwcC1tYVdmZXRXOUt6VXU5cjFJSnYtcGNPNGNpbGR1ZmZpS3R0WHE4cEJtaDZxeV8xUlVaLWs?oc=5"
   },
   {
    "title": "금감원·은행권 다 모였다…500조 연금·ETF '모두의펀드' 탄생",
@@ -614,15 +614,21 @@
   },
   {
    "company": "롯데",
-   "count": 2,
+   "count": 3,
    "people": "",
    "latest": {
-    "title": "한화투자증권 \"롯데쇼핑 목표주가 하향, 백화점 실적 부진하고 희망퇴직 비용도 영향\"",
-    "source": "비즈니스포스트",
-    "date": "12.29 09:42",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qSzlydGk3TFNNSS1pWDN6NFV2aWExMmxjVmtkd2NBS1N1TVJuVDhXUlpHakZoV0toT0NSaklGUVF1YW9hOWFrcnVyeXRiQjZUcW91RFJnVWxYQW9QRm40QjFNOGtkZlAxTzNFR0NHN3ZHMkU?oc=5"
+    "title": "롯데칠성음료, 희망퇴직 시행…만 45",
+    "source": "이투데이",
+    "date": "01.02 14:52",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2dTgyN2xkVGJnNG9UZ1ptNW1ZUWRUYlc2cGJweVlSVFBwb3lOZHFrazFyaXBmc3pVOEJUQzRrWEl5SWwweDlqUlhrWGZRcFN2QjdoYXZ6VXVPczhaRVRpZXktMUN6Mjhw?oc=5"
    },
    "articles": [
+    {
+     "title": "한화투자증권 \"롯데쇼핑 목표주가 하향, 백화점 실적 부진하고 희망퇴직 비용도 영향\"",
+     "source": "비즈니스포스트",
+     "date": "12.29 09:42",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qSzlydGk3TFNNSS1pWDN6NFV2aWExMmxjVmtkd2NBS1N1TVJuVDhXUlpHakZoV0toT0NSaklGUVF1YW9hOWFrcnVyeXRiQjZUcW91RFJnVWxYQW9QRm40QjFNOGtkZlAxTzNFR0NHN3ZHMkU?oc=5"
+    },
     {
      "title": "하이트진로·롯데칠성음료 희망퇴직…술 소비 외환위기 후 최저",
      "source": "자본시장뉴스",
@@ -675,8 +681,8 @@
    ]
   }
  ],
- "retire_updated": "2027-01-02 23:08",
- "news_updated": "2027-01-02 23:08",
- "bids_updated": "2027-01-02 23:08",
- "updated": "2027-01-02 23:08"
+ "retire_updated": "2027-01-03 04:32",
+ "news_updated": "2027-01-03 04:32",
+ "bids_updated": "2027-01-03 04:32",
+ "updated": "2027-01-03 04:32"
 }
